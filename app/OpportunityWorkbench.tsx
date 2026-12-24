@@ -1208,7 +1208,7 @@ function isUrgent(opportunity: Opportunity) {
 }
 
 function normalizedRadarStatus(record: FestivalRadar) {
-  if (record.status === "open" && record.deadlineDate) {
+  if (record.status !== "watch" && record.deadlineDate) {
     const deadline = new Date(`${record.deadlineDate}T23:59:59`);
     if (Date.now() > deadline.getTime()) return "watch" as const;
   }

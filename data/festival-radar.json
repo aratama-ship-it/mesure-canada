@@ -299,58 +299,58 @@
     "region": "Oceania",
     "family": "fringe",
     "participation": "open_access",
-    "status": "upcoming",
-    "deadlineDate": "2026-10-30",
+    "status": "open",
+    "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Ouverture des inscriptions le 8 septembre 2026; 30 octobre pour figurer dans le guide officiel imprimé. Le festival se tient du 19 février au 21 mars 2027. Le Fringe Fund interne ferme le 10 août à minuit ACST; les candidatures internationales sont admises, mais les volets les plus élevés exigent une équipe créative comprenant au moins 30 % de personnes d’Australie-Méridionale.",
-      "en": "Registration opens September 8, 2026; October 30 is the deadline for inclusion in the printed Official Guide. The festival runs February 19–March 21, 2027. The internal Fringe Fund closes August 10 at midnight ACST; international applicants are eligible, but the larger tiers require at least 30% of the creative team to be South Australian.",
-      "ja": "登録開始は2026年9月8日、印刷版Official Guide掲載締切は10月30日。開催は2027年2月19日〜3月21日です。内部助成Fringe Fundは8月10日深夜ACST締切で海外申請者も対象ですが、高額枠は制作チームの30％以上が南オーストラリア州関係者であることを求めます。"
+      "fr": "Les inscriptions ont ouvert le 8 septembre 2026. Selon le guide officiel, l’inscription elle-même n’a pas de date limite. L’échéance pour figurer dans le guide imprimé (30 octobre) est passée. Le festival se tient du 19 février au 21 mars 2027.",
+      "en": "Show registration opened September 8, 2026. The official guide says registration itself has no deadline. The deadline for the printed guide (October 30) has passed. The festival runs February 19–March 21, 2027.",
+      "ja": "ショーの登録は2026年9月8日に始まりました。公式の手引きは、登録自体に締切はないとしています。印刷版ガイドの掲載締切（10月30日）は過ぎました。開催は2027年2月19日〜3月21日です。"
     },
-    "nextCheckDate": "2026-09-08",
-    "sourceUrl": "https://avr.adelaidefringe.com.au/blog/events/key-dates",
-    "networkSourceUrl": "https://avr.adelaidefringe.com.au/blog/plan/2027-adelaide-fringe-fund-grants",
-    "verifiedAt": "2026-07-30",
+    "nextCheckDate": "2027-01-18",
+    "sourceUrl": "https://avr.adelaidefringe.com.au/support/articles/plan-register/key-dates",
+    "networkSourceUrl": "https://avr.adelaidefringe.com.au/support/articles/plan-register/what-is-adelaide-fringe",
+    "verifiedAt": "2026-12-24",
     "decisionGuide": {
       "access": {
-        "fr": "Festival open access: les artistes du monde entier peuvent s’inscrire, mais doivent trouver un lieu et produire leur saison. Le 30 octobre est l’échéance du guide imprimé, pas une garantie de place ni nécessairement la dernière date de participation.",
-        "en": "This is an open-access festival: artists worldwide may register, but must secure a venue and produce their season. October 30 is the printed-guide deadline, not a guarantee of a place or necessarily the final participation deadline.",
-        "ja": "世界から登録できるオープンアクセス型ですが、会場確保と公演制作は参加者が担います。10月30日は印刷版ガイド掲載締切であり、出演枠の保証や最終参加締切を意味しません。"
+        "fr": "Festival open access: les artistes du monde entier peuvent s’inscrire, mais doivent trouver un lieu et produire leur saison. L’inscription n’a pas de date limite, mais elle ne garantit pas une place.",
+        "en": "This is an open-access festival: artists worldwide may register, but must secure a venue and produce their season. Registration has no deadline of its own, but it does not guarantee a place.",
+        "ja": "世界から登録できるオープンアクセス型ですが、会場確保と公演制作は参加者が担います。登録自体に締切はありませんが、出演枠を保証するものではありません。"
       },
       "applicantCost": {
-        "fr": "Les tarifs d’inscription 2027, le lieu, le voyage, le logement, le visa, la technique et la promotion restent à budgéter; les montants définitifs ne sont pas encore publiés dans les sources vérifiées.",
-        "en": "The 2027 registration fee, venue, travel, lodging, visa, technical and promotion costs remain participant-borne budget items; final amounts are not yet published in the verified sources.",
-        "ja": "2027年の登録料、会場、渡航、宿泊、査証、技術、広報は参加者側の予算項目です。確認した公式情報では最終金額はまだ公表されていません。"
+        "fr": "Les frais d’inscription 2027, le lieu, le voyage, le logement, le visa, la technique et la promotion sont à budgéter par les participant·es. Les pages officielles vérifiées n’indiquent pas le montant de l’inscription.",
+        "en": "The 2027 registration fee, venue, travel, lodging, visa, technical and promotion costs are participant-borne budget items. The official pages checked do not state the registration fee.",
+        "ja": "2027年の登録料、会場、渡航、宿泊、査証、技術、広報は参加者側の予算項目です。確認した公式ページに登録料の金額は載っていません。"
       },
       "organizerSupport": {
-        "fr": "Plateforme d’inscription, guide et marché Fringe; le Fringe Fund peut attribuer 5 000 AUD aux candidatures internationales et prévoit des volets plus élevés ou régionaux sous conditions de contenu, de coproduction et de cofinancement.",
-        "en": "Registration platform, Fringe guide and marketplace; the Fringe Fund can award AUD 5,000 to international applicants and offers larger or regional tiers subject to content, co-production and co-funding conditions.",
-        "ja": "登録基盤、Fringeガイド、マーケット機能があります。Fringe Fundには海外申請者も対象となる5,000豪ドル枠があり、より高額または地方巡演枠は内容・共同制作・自己資金等の条件付きです。"
+        "fr": "Plateforme d’inscription, guide et marché Fringe. Les aides 2027 (Fringe Fund) sont closes. Pour les artistes de l’étranger qui seront rémunéré·es, le festival propose une lettre de soutien pour être exempté des frais de demande du visa de travail (408).",
+        "en": "Registration platform, Fringe guide and marketplace. The 2027 grants (Fringe Fund) have closed. For international performers who will be paid, the festival offers a letter of support to waive the application fee for the work visa (subclass 408).",
+        "ja": "登録基盤、Fringeガイド、マーケット機能があります。2027年の助成（Fringe Fund）は締め切られました。報酬を受ける海外出演者には、就労ビザ（408）の申請料が免除になるよう、支援レターを出すと案内しています。"
       },
       "quebecAssessment": {
         "state": "self_funded",
         "note": {
-          "fr": "N’inscrivez pas le spectacle avant d’avoir un lieu et un budget complet. Le Fringe Fund est une piste distincte et compétitive, pas une prise en charge automatique de l’inscription.",
-          "en": "Do not register until a venue and full budget are in place. The Fringe Fund is a separate competitive program, not automatic support attached to registration.",
-          "ja": "会場と全体予算が固まるまで登録を確定しないでください。Fringe Fundは別途審査のある制度で、登録に自動付帯する支援ではありません。"
+          "fr": "N’inscrivez pas le spectacle avant d’avoir un lieu et un budget complet. Le Fringe Fund 2027 est clos: établissez le budget sans cette aide.",
+          "en": "Do not register until a venue and full budget are in place. The 2027 Fringe Fund has closed, so build the budget without it.",
+          "ja": "会場と全体予算が固まるまで登録を確定しないでください。2027年のFringe Fundは締め切られたため、この助成を見込まずに予算を組んでください。"
         }
       }
     },
     "fundingReview": {
       "status": "suggested",
-      "verifiedAt": "2026-07-30",
+      "verifiedAt": "2026-12-24",
       "note": {
-        "fr": "Le modèle open access reste autoproduit et le fonds interne est concurrentiel. Le volet Circulation du CALQ n’est pas relié, car ses règles excluent l’autodiffusion; la piste ci-dessous exige une vérification explicite de l’admissibilité d’un projet open access.",
-        "en": "The open-access model remains self-produced and the internal fund is competitive. CALQ Circulation is not linked because its rules exclude self-presentation; the lead below requires explicit confirmation that an open-access project qualifies.",
-        "ja": "オープンアクセスの自主制作型で、内部助成も競争制です。CALQの州外作品巡回制度は自主興行を対象外とするため結びません。下記候補も、オープンアクセス企画が対象になるか明示確認が必要です。"
+        "fr": "Le modèle open access reste autoproduit et le fonds interne 2027 est clos. Le volet Circulation du CALQ n’est pas relié, car ses règles excluent l’autodiffusion; la piste ci-dessous exige une vérification explicite de l’admissibilité d’un projet open access.",
+        "en": "The open-access model remains self-produced, and the 2027 internal fund has closed. CALQ Circulation is not linked because its rules exclude self-presentation; the lead below requires explicit confirmation that an open-access project qualifies.",
+        "ja": "オープンアクセスの自主制作型で、2027年の内部助成（Fringe Fund）は締め切られました。CALQの州外作品巡回制度は自主興行を対象外とするため結びません。下記候補も、オープンアクセス企画が対象になるか明示確認が必要です。"
       },
       "fundingMatches": [
         {
           "fundingId": "cca-microgrants",
           "state": "verify",
           "note": {
-            "fr": "Après confirmation du lieu et de l’inscription, demandez une lettre du festival et vérifiez dans le portail si cette occasion de présentation autoproduite est admissible. Tenez compte du délai habituel d’environ quatre mois et excluez tout coût déjà couvert par le Fringe Fund.",
-            "en": "After venue and registration confirmation, request a festival letter and verify in the portal whether this self-produced presentation opportunity qualifies. Allow for the usual roughly four-month decision time and exclude any costs covered by the Fringe Fund.",
-            "ja": "会場と登録の確定後、フェスティバルの書面を取得し、この自主制作型の発表機会が対象かポータルで確認してください。通常約4か月の審査期間を見込み、Fringe Fundで負担される費目は除外します。"
+            "fr": "Après confirmation du lieu et de l’inscription, demandez une lettre du festival et vérifiez dans le portail si cette occasion de présentation autoproduite est admissible. La demande se fait avant le départ, mais la réponse arrive habituellement dans les quatre mois, donc peut-être après l’ouverture du festival, le 19 février 2027.",
+            "en": "After venue and registration confirmation, request a festival letter and verify in the portal whether this self-produced presentation opportunity qualifies. You must apply before departure, but results usually come within four months and may arrive after the festival opens on February 19, 2027.",
+            "ja": "会場と登録の確定後、フェスティバルの書面を取得し、この自主制作型の発表機会が対象かポータルで確認してください。申請は出発前までですが、結果の通知は通常4か月以内で、開幕（2027年2月19日）に間に合わない可能性があります。"
           }
         }
       ]
@@ -1456,22 +1456,22 @@
     "region": "North America",
     "family": "showcase",
     "participation": "selection",
-    "status": "upcoming",
+    "status": "watch",
     "deadlineDate": "2026-09-17",
     "deadlineLabel": {
-      "fr": "La période publiée va du 18 août au 17 septembre 2026, mais la page de dépôt affiche encore « à venir ». Le règlement vise les artistes professionnel·les résidant en permanence au Canada, avec une œuvre disponible en tournée et une présence à Québec du 14 au 18 février 2027.",
-      "en": "The published window runs August 18–September 17, 2026, but the submission page still says “coming soon.” Rules cover professional artists permanently resident in Canada, with tour-ready work and availability in Québec City February 14–18, 2027.",
-      "ja": "公表期間は2026年8月18日〜9月17日ですが、提出ページはまだ「準備中」と表示しています。カナダに永住するプロの舞台芸術家で、巡演可能な作品を持ち、2027年2月14〜18日にケベック・シティへ参加できることが条件です。"
+      "fr": "La sélection nationale RIDEAU 2027 a eu lieu du 18 août au 17 septembre 2026; elle est terminée. Les dates du prochain appel ne sont pas encore publiées. Elle s’adresse aux artistes professionnel·les résidant en permanence au Canada, avec une œuvre prête à tourner. La vitrine 2027 se tient à Québec du 14 au 18 février.",
+      "en": "National selection for RIDEAU 2027 ran August 18–September 17, 2026 and has closed. Dates for the next call are not yet published. It is for professional performing artists permanently resident in Canada with tour-ready work. The 2027 showcase runs February 14–18 in Québec City.",
+      "ja": "RIDEAU 2027の国内選考は、2026年8月18日〜9月17日の受付で終了しました。次の募集の日程はまだ掲載されていません。カナダに永住するプロの舞台芸術家で、巡演可能な作品を持つことが条件です。2027年のショーケースは2月14〜18日、ケベック・シティで開催されます。"
     },
-    "nextCheckDate": "2026-08-20",
+    "nextCheckDate": "2027-08-02",
     "sourceUrl": "https://www.evenementrideau.ca/depotcandidature",
     "networkSourceUrl": "https://www.evenementrideau.ca/_files/ugd/b3559a_7858857943824e5caeed22641e479eaf.pdf",
-    "verifiedAt": "2026-08-19",
+    "verifiedAt": "2026-12-24",
     "decisionGuide": {
       "access": {
-        "fr": "Artistes professionnel·les résidant en permanence au Canada, avec une œuvre prête à tourner et disponibilité à Québec du 14 au 18 février 2027.",
-        "en": "Professional artists permanently resident in Canada, with tour-ready work and availability in Québec City February 14–18, 2027.",
-        "ja": "カナダに永住するプロの舞台芸術家で、巡演可能な作品を持ち、2027年2月14〜18日にケベック・シティへ参加できることが必要です。"
+        "fr": "Pour 2027, le règlement visait les artistes professionnel·les résidant en permanence au Canada, avec une œuvre prête à tourner et une disponibilité à Québec du 14 au 18 février.",
+        "en": "For 2027, the rules required professional artists permanently resident in Canada, with tour-ready work and availability in Québec City February 14–18.",
+        "ja": "2027年の条件は、カナダに永住するプロの舞台芸術家で、巡演可能な作品を持ち、2月14〜18日にケベック・シティへ参加できることでした。"
       },
       "applicantCost": {
         "fr": "Adhésion Scène Pro: 65 CAD plus taxes; dépôt: 75 CAD plus taxes, non remboursable; après sélection: 330 CAD plus taxes. Transport et hébergement à la charge de l’artiste; aucun cachet.",
@@ -1486,19 +1486,19 @@
       "quebecAssessment": {
         "state": "verify",
         "note": {
-          "fr": "Piste locale pertinente sur le fond, mais attendre que le portail accepte réellement les dépôts avant de payer ou soumettre.",
-          "en": "A relevant local route in principle, but wait until the portal actually accepts submissions before paying or applying.",
-          "ja": "条件上は有力な地元候補ですが、提出ページが実際に受付を開始するまで支払いや送信を行いません。"
+          "fr": "La sélection nationale 2027 est terminée. Piste locale pertinente sur le fond: vérifier le règlement et les frais du prochain appel avant de se préparer.",
+          "en": "The 2027 national selection has closed. It is a relevant local route in principle; check the rules and costs of the next call before preparing.",
+          "ja": "2027年の国内選考は終了しました。条件上は有力な地元候補なので、次の募集の要項と費用を確かめてから準備してください。"
         }
       }
     },
     "fundingReview": {
       "status": "pending_terms",
-      "verifiedAt": "2026-08-19",
+      "verifiedAt": "2026-12-24",
       "note": {
-        "fr": "L’événement et la fenêtre de sélection sont confirmés, mais les modalités 2027 ne permettent pas encore d’isoler des coûts admissibles ni un besoin de mobilité. Réexaminer les aides dès l’ouverture du 18 août.",
-        "en": "The event and selection window are confirmed, but 2027 terms do not yet identify eligible costs or a mobility need. Reassess funding when the call opens August 18.",
-        "ja": "開催と選考期間は確認できましたが、2027年要項が未公開で対象経費や移動支援の必要性を切り分けられません。8月18日の公募開始時に助成接続を再確認します。"
+        "fr": "La sélection 2027 est terminée; aucune aide n’est reliée. Au prochain appel, vérifier quelles aides peuvent couvrir le transport et l’hébergement, à la charge des artistes.",
+        "en": "The 2027 selection has closed, so no funding is linked. When the next call opens, check which programs can cover travel and lodging, which artists pay themselves.",
+        "ja": "2027年の選考は終了したため、助成は結びません。次の募集が始まったら、自己負担になる交通・宿泊に使える助成を確認します。"
       },
       "fundingMatches": []
     }
@@ -1555,16 +1555,16 @@
     "region": "North America",
     "family": "showcase",
     "participation": "selection",
-    "status": "upcoming",
+    "status": "watch",
     "deadlineDate": "2026-10-21",
     "deadlineLabel": {
-      "fr": "La page officielle indexée annonce le dépôt du 8 septembre au 21 octobre 2026, 16 h. Certains accès à la même page affichent encore l’ancien cycle fermé 2025–2026: reconfirmer à l’ouverture. Profil, organisation et offre Scène Pro requis; une tournée se construit à partir d’au moins trois diffuseurs intéressés.",
-      "en": "The indexed official page announces submissions from September 8 through October 21, 2026 at 4 p.m. Some fetches of the same page still show the closed 2025–26 cycle, so reconfirm when it opens. A Scène Pro profile, organization and show listing are required; a tour starts with interest from at least three presenters.",
-      "ja": "公式ページの最新索引では2026年9月8日〜10月21日16時の募集です。同じページを開くと旧2025〜26年度の終了表示が出る場合があるため、開始日に再確認します。Scène Proのプロフィール・団体・作品登録が必要で、少なくとも3主催者の関心から巡回が組まれます。"
+      "fr": "L’appel pour l’automne 2027 et l’hiver-printemps 2028 a pris fin le 21 octobre 2026 à 16 h (ouverture le 8 septembre). Il n’y a qu’un appel par année pour la saison régulière; les prochaines dates ne sont pas encore publiées. Profil, organisation et spectacle validés sur Scène Pro requis; une tournée se monte à partir de l’intérêt d’au moins trois diffuseurs.",
+      "en": "The call for fall 2027 and winter–spring 2028 closed October 21, 2026 at 4 p.m. (it opened September 8). There is one regular-season call a year, and the next dates are not yet published. A validated Scène Pro profile, organization and show are required; a tour is built when at least three presenters are interested.",
+      "ja": "2027年秋と2028年冬・春の公演の募集は、2026年10月21日16時に締め切られました（受付開始は9月8日）。通常シーズンの募集は年1回で、次の日程はまだ掲載されていません。Scène Proのプロフィール・団体・作品登録が必要で、少なくとも3主催者の関心から巡回が組まれます。"
     },
-    "nextCheckDate": "2026-09-08",
+    "nextCheckDate": "2027-08-16",
     "sourceUrl": "https://www.roseq.qc.ca/circulationspectacles",
-    "verifiedAt": "2026-07-30",
+    "verifiedAt": "2026-12-24",
     "decisionGuide": {
       "access": {
         "fr": "Les agent·es, producteur·rices et artistes en autoproduction peuvent déposer une offre professionnelle via Scène Pro. La page publique n’énonce pas de condition de citoyenneté; une personne établie au Québec mais non canadienne doit toutefois confirmer les conditions complètes au lancement.",
@@ -1592,7 +1592,7 @@
     },
     "fundingReview": {
       "status": "pending_terms",
-      "verifiedAt": "2026-07-30",
+      "verifiedAt": "2026-12-24",
       "note": {
         "fr": "Le dépôt est un répertoire de programmation, pas encore une tournée confirmée. Aucun financement de mobilité n’est relié avant trois intérêts, des dates, un cachet et des conditions d’accueil écrites.",
         "en": "This submission is a programming catalogue entry, not yet a confirmed tour. No mobility funding is linked until there are three interests, dates, an artist fee and written hosting terms.",
@@ -3531,17 +3531,17 @@
     "region": "North America",
     "family": "fringe",
     "participation": "selection",
-    "status": "upcoming",
+    "status": "watch",
     "deadlineDate": "2026-10-31",
     "deadlineLabel": {
-      "fr": "Le dossier 2027 sera publié mi/fin août et ouvrira le 7 septembre; le site indique une fenêtre jusqu’à Halloween, soit le 31 octobre. Festival non juré, premier arrivé + loterie, 100 % de la billetterie; visa et droit de travail à vérifier.",
-      "en": "The 2027 preview is due mid-to-late August and applications go live September 7; the site says the window runs through Halloween, October 31. Unjuried first-come + lottery, 100% box office; visa and work authorization need checking.",
-      "ja": "2027年要項は8月中〜下旬公開、9月7日受付開始。公式案内ではハロウィーン（10月31日）までです。無審査の先着＋抽選、興行収入100％還元。ビザ・就労資格は要確認です。"
+      "fr": "Les candidatures 2027 sont closes et le tirage a eu lieu le 31 octobre 2026. Le festival se tient du 31 mars au 18 avril 2027. Les candidatures ouvrent chaque année à la fête du Travail américaine (premier lundi de septembre) et se terminent par un tirage à l’Halloween; le guide sera mis à jour pour 2028 en août 2027. Sans jury: premier arrivé + loterie; 40 USD de frais de candidature non remboursables, environ 1 450 à 1 850 USD de participation, 100 % de la billetterie aux artistes. Visa et droit de travail à vérifier.",
+      "en": "Applications for 2027 have closed, and the lottery was drawn October 31, 2026. The festival runs March 31–April 18, 2027. Applications open each year on Labor Day and close with a Halloween lottery; the handbook will be updated for 2028 in August 2027. Unjuried first-come + lottery; USD 40 non-refundable application fee, participation fees of roughly USD 1,450–1,850, 100% of box office to the artists. Visa and work authorization need checking.",
+      "ja": "2027年の応募は締め切られ、抽選は2026年10月31日に行われました。会期は2027年3月31日〜4月18日です。例年の受付はレイバー・デー（9月第1月曜日）からハロウィーンの抽選までで、2028年の要項は2027年8月に更新予定です。無審査の先着＋抽選で、応募料40米ドル（返金不可）、参加料は約1,450〜1,850米ドル。興行収入は100％アーティストに還元されます。ビザ・就労資格は要確認です。"
     },
-    "nextCheckDate": "2026-08-20",
+    "nextCheckDate": "2027-08-16",
     "sourceUrl": "https://frigid.nyc/festivals/new-york-city-fringe/",
     "networkSourceUrl": "https://fringefestivals.com/festivals/new-york-city-fringe/",
-    "verifiedAt": "2026-07-22"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "portfringe-next-watch",
@@ -5455,16 +5455,16 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "regional_conditions",
-    "status": "upcoming",
+    "status": "watch",
     "deadlineDate": "2026-11-15",
     "deadlineLabel": {
-      "fr": "Appel annoncé du 15 octobre au 15 novembre 2026 pour la 5e édition 2027. Le festival vise des compagnies ibéro-américaines de marionnette, objet et théâtre visuel; les règles et conditions financières seront publiées au lancement. Une compagnie établie au Québec doit vérifier si son lien artistique ou juridique avec un territoire ibéro-américain suffit.",
-      "en": "The 2027 fifth-edition call is announced for October 15–November 15, 2026. It targets Ibero-American puppetry, object, and visual-theatre companies; rules and financial conditions will be published when it opens. A Quebec-based company must verify whether its artistic or legal connection to an Ibero-American territory qualifies.",
-      "ja": "2027年第5回の公募は2026年10月15日〜11月15日と公式予告されています。イベロアメリカの人形劇・オブジェクト・ビジュアルシアター団体が対象で、規約と費用条件は開始時に公開予定。ケベック拠点の団体は、イベロアメリカ圏との芸術的／法的な関係で対象になるか確認が必要です。"
+      "fr": "L’appel pour la 5e édition (avril 2027, Elche, Espagne) a eu lieu du 15 octobre au 15 novembre 2026; il est clos. Il s’adressait aux compagnies professionnelles de marionnette, d’objet et de théâtre visuel de 17 pays, dont l’Argentine, le Brésil, le Mexique et le Portugal; le Canada n’y figure pas. Les dates du prochain appel ne sont pas encore publiées.",
+      "en": "The call for the fifth edition (April 2027, Elche, Spain) ran October 15–November 15, 2026 and has closed. It invited professional puppetry, object and visual-theatre companies from 17 countries, including Argentina, Brazil, Mexico and Portugal; Canada is not on the list. Dates for the next call are not yet published.",
+      "ja": "第5回（2027年4月、スペイン・エルチェ）の公募は、2026年10月15日〜11月15日の受付で終了しました。公式が参加を呼びかけたのは、アルゼンチン、ブラジル、メキシコ、ポルトガルなど17か国のプロの人形劇・オブジェクト・ビジュアルシアター団体で、カナダは含まれていません。次の募集の日程はまだ掲載されていません。"
     },
-    "nextCheckDate": "2026-10-15",
-    "sourceUrl": "https://lacarretateatro.com/v-calendureta-festival-iberoamericano-2027/",
-    "verifiedAt": "2026-07-22"
+    "nextCheckDate": "2027-10-01",
+    "sourceUrl": "https://www.festivalcalendureta.es/oficiales/",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "toyooka-fringe-selection-next-watch",
@@ -6948,18 +6948,18 @@
     "region": "North America",
     "family": "showcase",
     "participation": "international",
-    "status": "upcoming",
+    "status": "watch",
     "deadlineDate": "2026-10-14",
     "deadlineTimeZone": "MST (as published)",
     "deadlineLabel": {
-      "fr": "Ouverture prochaine; date limite le 14 octobre 2026 à 23 h 59 HNR. Résidences d’une à deux semaines entre le 5 avril 2027 et le 31 mars 2028.",
-      "en": "Applications open soon; deadline October 14, 2026 at 11:59 p.m. MST. One- to two-week residencies run between April 5, 2027 and March 31, 2028.",
-      "ja": "応募開始予定で、締切は2026年10月14日23時59分（MST）です。2027年4月5日〜2028年3月31日の指定期間に1〜2週間滞在します。"
+      "fr": "Les candidatures 2027–28 sont closes. En août 2026, la page officielle fixait la date limite au 14 octobre à 23 h 59 (MST). Séjours d’une ou deux semaines, à des périodes précises entre le 5 avril 2027 et le 31 mars 2028. Les dates du prochain appel ne sont pas encore publiées.",
+      "en": "Applications for 2027–28 have closed. In August 2026, the official page gave the deadline as October 14 at 11:59 p.m. MST. Residencies last one or two weeks, in set windows between April 5, 2027 and March 31, 2028. Dates for the next call are not yet published.",
+      "ja": "2027〜28年度の応募は締め切られました。2026年8月の公式案内では、締切は10月14日23時59分（MST）でした。2027年4月5日〜2028年3月31日の指定期間に1〜2週間滞在します。次の募集の日程はまだ掲載されていません。"
     },
-    "nextCheckDate": "2026-08-26",
-    "sourceUrl": "https://www.banffcentre.ca/programs/dance-independent-studios-leighton-artists-studios-opera-theatre/independent-residency",
+    "nextCheckDate": "2027-08-16",
+    "sourceUrl": "https://www.banffcentre.ca/programs/dance-independent-studios-leighton-artists-studios-theatre/independent-residency-theatre",
     "networkSourceUrl": "https://www.banffcentre.ca/independent-residencies",
-    "verifiedAt": "2026-08-19",
+    "verifiedAt": "2026-12-24",
     "decisionGuide": {
       "access": {
         "fr": "Ouvert aux professionnel·les et collectifs de 18 ans ou plus, au Canada comme à l’international. Les pratiques admises comprennent danse, théâtre, opéra et collaborations interdisciplinaires; les groupes peuvent compter jusqu’à six personnes. Le cirque n’est pas nommé explicitement.",
@@ -6967,9 +6967,9 @@
         "ja": "18歳以上の国内外のクリエイター／団体が対象で、ダンス、演劇、オペラ、学際的共同制作を受け入れます。団体は最大6人です。サーカスは明示されていません。"
       },
       "applicantCost": {
-        "fr": "Le montant des frais et les bourses seront publiés avec l’ouverture des candidatures. Les participant·es apportent leur équipement et leurs matériaux; aucun soutien au voyage n’est publié. Le tarif du programme comprend une chambre individuelle et un forfait-repas, mais son montant reste inconnu.",
-        "en": "Fee and scholarship information will be published when applications open. Participants bring their own equipment and materials, and no travel support is published. The program fee includes a single room and meal plan, but the amount is not yet stated.",
-        "ja": "参加費と奨学金情報は応募開始時に公開予定です。機材・材料は持参し、移動支援は掲載されていません。参加費には個室と食事プランが含まれますが、金額は未公表です。"
+        "fr": "Pour 2027–28, les frais de programme sont de 1 704,15 CAD par personne et par semaine; une bourse de 724,19 CAD ramène le coût à 979,97 CAD, taxes en sus, chambre individuelle et repas compris. Les frais de candidature, non remboursables, sont de 65 CAD, ou de 35 CAD pour les personnes qui s’identifient comme autochtones. Pour un groupe, 35 CAD d’inscription s’ajoutent par membre après la sélection. Équipement et matériel à apporter; aucune aide au déplacement n’est mentionnée.",
+        "en": "For 2027–28, the program fee is CAD 1,704.15 per person per week; a CAD 724.19 scholarship brings the participant cost to CAD 979.97, plus tax, including a single room and a meal plan. The non-refundable application fee is CAD 65, or CAD 35 for applicants who identify as Indigenous. Groups pay a further CAD 35 registration fee per member once accepted. Participants bring equipment and materials; no travel support is listed.",
+        "ja": "2027〜28年度は、1人1週間のプログラム費1,704.15カナダドルから奨学金724.19カナダドルを引いた979.97カナダドルが本人負担です（税別。個室と食事プランを含む）。応募料は65カナダドル（先住民と自認する応募者は35カナダドル）で、返金されません。団体は採択後、1人35カナダドルの登録料が加わります。機材・材料は持参し、移動支援は掲載されていません。"
       },
       "organizerSupport": {
         "fr": "Studio privé de répétition ou de danse, hébergement individuel et forfait-repas. Certains studios peuvent offrir plancher de danse, petite sonorisation, miroirs, piano ou matériel d’auto-enregistrement; la hauteur pour portés n’est pas disponible partout. Aucun mentorat, soutien de production ou technique.",
@@ -6979,9 +6979,9 @@
       "quebecAssessment": {
         "state": "conditional",
         "note": {
-          "fr": "Candidature directe possible depuis le Québec sans condition de citoyenneté publiée. Pour un projet de cirque, obtenir avant dépôt une confirmation écrite sur la discipline, la hauteur, les charges, l’accrochage, les tapis, l’assurance et tout équipement requis.",
-          "en": "A direct application from Quebec is possible with no published citizenship restriction. For a circus project, get written confirmation before applying about discipline fit, height, loads, rigging, mats, insurance and required equipment.",
-          "ja": "公表された市民権条件はなく、ケベックから直接応募できます。サーカス作品は応募前に、分野適合性、天井高、荷重、リギング、マット、保険、必要機材を書面で確認してください。"
+          "fr": "Les candidatures 2027–28 sont closes; voici les points à vérifier pour le prochain appel. Candidature directe possible depuis le Québec sans condition de citoyenneté publiée. Pour un projet de cirque, obtenir avant dépôt une confirmation écrite sur la discipline, la hauteur, les charges, l’accrochage, les tapis, l’assurance et tout équipement requis.",
+          "en": "Applications for 2027–28 have closed; these are points to check for the next call. A direct application from Quebec is possible with no published citizenship restriction. For a circus project, get written confirmation before applying about discipline fit, height, loads, rigging, mats, insurance and required equipment.",
+          "ja": "2027〜28年度の応募は締め切られました。次の募集に向けた確認点です。公表された市民権条件はなく、ケベックから直接応募できます。サーカス作品は応募前に、分野適合性、天井高、荷重、リギング、マット、保険、必要機材を書面で確認してください。"
         }
       }
     }
@@ -7174,17 +7174,17 @@
     "region": "Europe",
     "family": "circus",
     "participation": "regional_conditions",
-    "status": "upcoming",
-    "deadlineDate": "2026-10-15",
+    "status": "watch",
+    "deadlineDate": "2026-10-25",
     "deadlineLabel": {
-      "fr": "Ouverture le 15 septembre 2026 à midi; date limite le 15 octobre 2026 à midi. Le fuseau horaire n’est pas publié. Résidence d’un mois entre le 10 janvier et le 31 décembre 2027.",
-      "en": "Opens September 15, 2026 at noon; deadline October 15, 2026 at noon. The time zone is not published. One-month residency between January 10 and December 31, 2027.",
-      "ja": "2026年9月15日正午に募集開始、10月15日正午締切です。タイムゾーンは未掲載です。2027年1月10日〜12月31日の間に1か月滞在します。"
+      "fr": "L’appel 2027 est clos. Il était ouvert du 15 septembre à midi au 25 octobre 2026 à midi (fuseau horaire non publié). Résidence d’un mois entre le 10 janvier et le 31 décembre 2027. Les dates du prochain appel ne sont pas encore publiées.",
+      "en": "The 2027 call has closed. It ran from noon on September 15 to noon on October 25, 2026 (time zone not published). The one-month residency takes place between January 10 and December 31, 2027. Dates for the next call are not yet published.",
+      "ja": "2027年分の募集は終了しました。受付は2026年9月15日正午〜10月25日正午でした（タイムゾーンは未掲載）。2027年1月10日〜12月31日の間に1か月滞在します。次の募集の日程はまだ掲載されていません。"
     },
-    "nextCheckDate": "2026-09-15",
+    "nextCheckDate": "2027-09-01",
     "sourceUrl": "https://www.visegradfund.org/performing-artist-residency-apply",
     "networkSourceUrl": "https://www.visegradfund.org/residencies",
-    "verifiedAt": "2026-07-31",
+    "verifiedAt": "2026-12-24",
     "decisionGuide": {
       "access": {
         "fr": "Pour artistes ou groupes de 18 ans et plus citoyens d’un pays V4. Sont visés nouvelle dramaturgie, danse contemporaine, nouveau cirque, théâtre physique ou visuel, théâtre alternatif et performance. La résidence doit avoir lieu dans un pays V4 autre que le pays de citoyenneté et de résidence; une lettre d’acceptation de l’hôte est obligatoire.",
