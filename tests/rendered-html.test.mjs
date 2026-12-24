@@ -966,8 +966,8 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.match(festivalRadar.find((record) => record.id === "adelaide-fringe-2027").deadlineLabel.ja, /8月10日/);
   assert.equal(festivalRadar.find((record) => record.id === "rideau-showcase-watch").deadlineDate, "2026-09-17");
   assert.equal(festivalRadar.find((record) => record.id === "world-buskers-festival-2027-open").deadlineDate, "2026-08-31");
-  assert.equal(festivalRadar.find((record) => record.id === "neffa-festival-performer-2027-upcoming").deadlineDate, "2026-10-15");
-  assert.equal(festivalRadar.find((record) => record.id === "neffa-festival-performer-2027-upcoming").decisionGuide.quebecAssessment.state, "verify");
+  assert.equal(festivalRadar.find((record) => record.id === "neffa-festival-performer-2027-upcoming").deadlineDate, "2027-01-15");
+  assert.equal(festivalRadar.find((record) => record.id === "neffa-festival-performer-2027-upcoming").decisionGuide.quebecAssessment.state, "conditional");
   assert.match(festivalRadar.find((record) => record.id === "neffa-festival-performer-2027-upcoming").decisionGuide.organizerSupport.ja, /無料で入場/);
   assert.equal(festivalRadar.find((record) => record.id === "institut-francais-cite-arts-residency-2027-open").decisionGuide.quebecAssessment.state, "conditional");
   assert.match(festivalRadar.find((record) => record.id === "institut-francais-cite-arts-residency-2027-open").decisionGuide.access.ja, /直接申請は無効/);
