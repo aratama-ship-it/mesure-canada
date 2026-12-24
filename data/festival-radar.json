@@ -7222,9 +7222,9 @@
     "status": "open",
     "deadlineDate": "2027-01-31",
     "deadlineLabel": {
-      "fr": "Inscriptions ouvertes du 15 mai 2026 au 31 janvier 2027. Dépôt de réservation avant le 31 octobre 2026 pour la réduction de 5 %; inscription complète et paiement avant le 31 janvier 2027. Aucun fuseau horaire n’est publié.",
-      "en": "Registration is open May 15, 2026–January 31, 2027. Reserve with a deposit by October 31, 2026 for the 5% discount; complete registration and payment by January 31, 2027. No time zone is published.",
-      "ja": "2026年5月15日〜2027年1月31日まで登録受付中です。5％割引の予約金締切は2026年10月31日、全登録情報と支払いは2027年1月31日締切です。タイムゾーンは未掲載です。"
+      "fr": "Période d’inscription : du 15 mai 2026 au 31 janvier 2027. Dépôt de réservation avant le 31 octobre 2026 pour la réduction de 5 %; inscription complète et paiement avant le 31 janvier 2027. Aucun fuseau horaire n’est publié.",
+      "en": "Registration period: May 15, 2026–January 31, 2027. Reserve with a deposit by October 31, 2026 for the 5% discount; complete registration and payment by January 31, 2027. No time zone is published.",
+      "ja": "登録の受付期間は2026年5月15日〜2027年1月31日です。5％割引の予約金締切は2026年10月31日、全登録情報と支払いは2027年1月31日締切です。タイムゾーンは未掲載です。"
     },
     "nextCheckDate": "2026-10-31",
     "sourceUrl": "https://www.circofest.ca/",
@@ -8659,9 +8659,9 @@
     "deadlineDate": "2027-01-12",
     "deadlineTimeZone": "CST (as published)",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes; date limite le 12 janvier 2027 à midi CST.",
-      "en": "Applications are open; deadline January 12, 2027 at 12:00 noon CST.",
-      "ja": "受付中。締切は2027年1月12日12:00（CST）です。"
+      "fr": "Date limite : le 12 janvier 2027 à midi CST.",
+      "en": "Deadline: January 12, 2027 at 12:00 noon CST.",
+      "ja": "締切は2027年1月12日12:00（CST）です。"
     },
     "nextCheckDate": "2026-11-15",
     "sourceUrl": "https://www.andersoncenter.org/residency-program/",
@@ -11626,7 +11626,7 @@
   },
   {
     "id": "a4-chengdu-2027-open",
-    "title": "A4 International Residency 2027 — Chengdu",
+    "title": "A4 International Residency 2028 — Chengdu",
     "country": "China",
     "city": "Chengdu",
     "region": "Asia",
@@ -11635,35 +11635,35 @@
     "status": "open",
     "deadlineDate": "2026-12-31",
     "deadlineLabel": {
-      "fr": "L’appel 2028 est ouvert jusqu’au 31 décembre 2026; la date de l’automne 2027, le 30 juin 2026, est passée.",
-      "en": "The 2028 call is open until December 31, 2026; the autumn 2027 deadline, June 30, 2026, has passed.",
-      "ja": "2028年枠は2026年12月31日まで募集中です。2027年秋枠の締切は2026年6月30日で終了しています。"
+      "fr": "Date limite pour les résidences 2028 (printemps, d’avril à juin; automne, de juillet à octobre) : 31 décembre 2026. Celle de l’automne 2027 était le 30 juin 2026.",
+      "en": "Deadline for the 2028 residencies (spring, April–June; autumn, July–October): December 31, 2026. The autumn 2027 deadline was June 30, 2026.",
+      "ja": "2028年枠（春は4〜6月、秋は7〜10月）の締切は2026年12月31日です。2027年秋枠は2026年6月30日に締め切られました。"
     },
-    "nextCheckDate": "2026-09-15",
+    "nextCheckDate": "2026-12-31",
     "sourceUrl": "https://www.a4artmuseum.com/en/a4-residencyartcenter/residing/latest-recruitment/",
-    "verifiedAt": "2026-08-06",
+    "verifiedAt": "2026-12-24",
     "decisionGuide": {
       "access": {
-        "fr": "A4 est une plateforme multidisciplinaire de Chengdu ayant travaillé avec des créateur·rices de plus de 44 pays. Candidature avec photo, portfolio, CV et proposition, obligatoirement en chinois et anglais.",
-        "en": "A4 is a Chengdu multidisciplinary platform that has worked with creators from more than 44 countries. Apply with photo, portfolio, CV, and proposal, all required in Chinese and English.",
-        "ja": "A4は44以上の国・地域の創作者と活動した成都の学際的プラットフォームです。写真、ポートフォリオ、CV、企画書を中国語と英語の両方で提出します。"
+        "fr": "A4 est un centre de résidence pluridisciplinaire de Chengdu qui a travaillé avec 335 créateur·rices de plus de 44 pays et régions. Artistes de toutes disciplines, y compris les arts vivants, commissaires et designers peuvent postuler. Photo personnelle, portfolio, CV et projet sont à fournir à la fois en chinois et en anglais.",
+        "en": "A4 is a multidisciplinary residency center in Chengdu that has worked with 335 creators from more than 44 countries and regions. Artists in any field, including the performing arts, as well as curators and designers may apply. Send a personal photo, portfolio, CV, and project proposal, all in both Chinese and English.",
+        "ja": "A4は成都の学際的なレジデンス拠点で、これまでに44以上の国・地域の335人と活動しました。舞台芸術を含む多分野のアーティストのほか、キュレーターやデザイナーも応募できます。本人写真、ポートフォリオ、CV、企画書を、すべて中国語と英語の両方で提出します。"
       },
       "applicantCost": {
-        "fr": "Frais, voyage, visa, assurance, logement, matériel, fret, fiscalité et droits ne sont pas publiés dans l’appel accessible; demander budget et contrat avant engagement.",
-        "en": "Fees, travel, visa, insurance, lodging, materials, freight, tax, and rights are not published in the accessible call; request budget and contract before committing.",
-        "ja": "確認可能な公募には料金、渡航、ビザ、保険、宿泊、材料、輸送、税、権利がありません。確約前に予算と契約を求めてください。"
+        "fr": "Dans la version allégée autofinancée (« Light Version »), le voyage et la production sont à votre charge. L’appel ne mentionne ni frais de candidature, ni visa, ni assurance, ni fret, ni fiscalité, ni droits; demander budget et contrat avant engagement.",
+        "en": "In the self-funded Light Version, you pay for travel and production. The call does not mention an application fee, visa, insurance, freight, tax, or rights; request the budget and contract before committing.",
+        "ja": "自己負担型（Light Version）は、渡航費と制作費が応募者の負担です。応募料、ビザ、保険、輸送、税、作品の権利は公募に書かれていません。確約前に予算と契約を求めてください。"
       },
       "organizerSupport": {
-        "fr": "A4 annonce soutien professionnel interdisciplinaire, connexions de ressources, interaction locale et plateformes de présentation. Le niveau de financement propre à chaque sélection doit être confirmé.",
-        "en": "A4 announces professional cross-disciplinary support, resource connections, local engagement, and presentation platforms. Funding level for each selection must be confirmed.",
-        "ja": "A4は専門的な学際支援、リソース接続、地域との交流、発表機会を案内します。各採択枠の資金水準は確認が必要です。"
+        "fr": "La bourse entièrement financée (8 semaines au minimum) comprend un espace de travail et un logement, le voyage aller-retour dans un budget fixé (avion en classe économique ou train en 2e classe) et 10 000 RMB par projet pour la production. La version allégée comprend aussi un espace de travail et un logement, avec une durée souple dans une période de 8 semaines.",
+        "en": "The fully funded fellowship (at least 8 weeks) includes workspace and accommodation, round-trip travel within a set budget (economy flight or second-class train), and RMB 10,000 per project for production. The Light Version also includes workspace and accommodation, with a flexible length within an 8-week period.",
+        "ja": "全額支援型（Fellowship・8週間以上）には、制作場所と宿泊、決められた予算内の往復交通費（航空エコノミーか鉄道2等）、1企画につき1万人民元の制作費が付きます。自己負担型にも制作場所と宿泊が付き、滞在の長さは8週間の中で調整できます。"
       },
       "quebecAssessment": {
-        "state": "verify",
+        "state": "conditional",
         "note": {
-          "fr": "Piste internationale active pour une personne pouvant préparer un dossier bilingue chinois-anglais. Vérifier visa chinois, traduction, calendrier, budget, production, fret, droits et attentes communautaires avant soumission.",
-          "en": "An active international route for someone able to prepare a Chinese-English bilingual application. Verify Chinese visa, translation, schedule, budget, production, freight, rights, and community expectations before submitting.",
-          "ja": "中国語・英語の二言語申請を準備できる人向けの有効な国際候補です。提出前に中国ビザ、翻訳、日程、予算、制作、輸送、権利、地域活動の期待を確認してください。"
+          "fr": "L’appel ne mentionne aucune restriction de résidence. Il convient à une personne pouvant préparer tout le dossier en chinois et en anglais. Choisir d’abord entre la bourse financée et la version autofinancée, puis vérifier le visa chinois, le plafond du budget de voyage, le fret et les droits. Pendant le séjour, il faut animer une ou deux activités locales participatives.",
+          "en": "The call states no residence restriction. It suits someone who can prepare the whole application in both Chinese and English. Choose first between the funded fellowship and the self-funded version, then check the Chinese visa, the travel budget cap, freight, and rights. During the stay you must run one or two participatory local activities.",
+          "ja": "居住地の制限は公募に書かれていません。書類をすべて中国語と英語の両方で用意できる人向けの候補です。全額支援型と自己負担型のどちらで応募するかを先に決め、中国ビザ、交通費の上限、輸送、作品の権利を確かめてください。滞在中は、地域の人が参加する活動を1〜2回開く必要があります。"
         }
       }
     }

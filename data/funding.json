@@ -83,8 +83,9 @@
   },
   {
     "id": "calq-residencies",
-    "deadlineDate": null,
-    "nextCheckDate": "2027-01-22",
+    "deadlineDate": "2027-01-21",
+    "deadlineTimeZone": "America/Toronto",
+    "nextCheckDate": "2027-01-21",
     "name": "CALQ — Ateliers-résidences",
     "funder": "Conseil des arts et des lettres du Québec",
     "profiles": ["artist"],
@@ -93,6 +94,11 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": { "fr": "Selon chaque appel; pour les 19 appels ouverts : 21 janvier, 28 janvier ou 18 février 2027", "en": "Varies by call; for the 19 open calls: January 21, January 28 or February 18, 2027", "ja": "募集ごとに異なる。受付中の19件の締切は2027年1月21日・1月28日・2月18日のいずれか" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-01-28", "deadline": { "fr": "Selon chaque appel; 5 appels jusqu’au 28 janvier et 7 jusqu’au 18 février 2027", "en": "Varies by call; 5 calls close January 28 and 7 close February 18, 2027", "ja": "募集ごとに異なる。2027年1月28日締切が5件、2月18日締切が7件" } },
+      { "deadlineDate": "2027-02-18", "deadline": { "fr": "Selon chaque appel; 7 appels jusqu’au 18 février 2027", "en": "Varies by call; 7 calls close February 18, 2027", "ja": "募集ごとに異なる。2027年2月18日締切が7件" } },
+      { "deadline": { "fr": "Selon chaque appel; appels ouverts à vérifier sur la page officielle", "en": "Varies by call; check the official page for open calls", "ja": "募集ごとに異なる。受付中の募集は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Selon la résidence; environ 40 occasions internationales dans le réseau",
       "en": "Varies by residency; about 40 international opportunities in the network",
@@ -195,6 +201,7 @@
   {
     "id": "cca-touring",
     "deadlineDate": "2027-02-03",
+    "deadlineTimeZone": "America/Toronto",
     "nextCheckDate": "2027-01-04",
     "name": "Canada Council — Circulation and Touring",
     "funder": "Canada Council for the Arts",
@@ -204,6 +211,11 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 3 février 2027; puis 9 juin et 6 octobre 2027", "en": "Next deadline: February 3, 2027; then June 9 and October 6, 2027", "ja": "次回締切：2027年2月3日（その後は6月9日、10月6日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-06-09", "deadline": { "fr": "Prochaine échéance : 9 juin 2027; puis 6 octobre 2027", "en": "Next deadline: June 9, 2027; then October 6, 2027", "ja": "次回締切：2027年6月9日（その後は10月6日）" } },
+      { "deadlineDate": "2027-10-06", "deadline": { "fr": "Prochaine échéance : 6 octobre 2027", "en": "Next deadline: October 6, 2027", "ja": "次回締切：2027年10月6日" } },
+      { "availability": "closed", "deadline": { "fr": "6 octobre 2027 (terminée); prochaine date à vérifier sur la page officielle", "en": "October 6, 2027 (closed); check the official page for the next date", "ja": "2027年10月6日締切（受付終了）。次回日程は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Jusqu’à 200 000 $, maximum 50 % des coûts admissibles",
       "en": "Up to $200,000, maximum 50% of eligible costs",
@@ -229,6 +241,7 @@
   {
     "id": "cca-residencies",
     "deadlineDate": "2027-02-17",
+    "deadlineTimeZone": "America/Toronto",
     "nextCheckDate": "2027-01-18",
     "name": "Canada Council — International Residencies",
     "funder": "Canada Council for the Arts",
@@ -238,6 +251,11 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 17 février 2027; puis 16 juin et 13 octobre 2027", "en": "Next deadline: February 17, 2027; then June 16 and October 13, 2027", "ja": "次回締切：2027年2月17日（その後は6月16日、10月13日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-06-16", "deadline": { "fr": "Prochaine échéance : 16 juin 2027; puis 13 octobre 2027", "en": "Next deadline: June 16, 2027; then October 13, 2027", "ja": "次回締切：2027年6月16日（その後は10月13日）" } },
+      { "deadlineDate": "2027-10-13", "deadline": { "fr": "Prochaine échéance : 13 octobre 2027", "en": "Next deadline: October 13, 2027", "ja": "次回締切：2027年10月13日" } },
+      { "availability": "closed", "deadline": { "fr": "13 octobre 2027 (terminée); prochaine date à vérifier sur la page officielle", "en": "October 13, 2027 (closed); check the official page for the next date", "ja": "2027年10月13日締切（受付終了）。次回日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "Montant déterminé dans le portail selon le profil", "en": "Amount determined in the portal by applicant profile", "ja": "申請者区分に応じてポータル上で金額を確認" },
     "coverage": ["travel", "stay", "production"],
     "cashflow": { "fr": "Délai de réponse habituel d’environ 5 mois", "en": "Typical decision time is about 5 months", "ja": "通常、審査結果まで約5か月" },
@@ -259,6 +277,7 @@
   {
     "id": "cca-coproductions",
     "deadlineDate": "2027-04-14",
+    "deadlineTimeZone": "America/Toronto",
     "nextCheckDate": "2027-03-15",
     "name": "Canada Council — International Co-productions",
     "funder": "Canada Council for the Arts",
@@ -268,6 +287,10 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 14 avril 2027; puis 10 novembre 2027", "en": "Next deadline: April 14, 2027; then November 10, 2027", "ja": "次回締切：2027年4月14日（その後は11月10日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-11-10", "deadline": { "fr": "Prochaine échéance : 10 novembre 2027", "en": "Next deadline: November 10, 2027", "ja": "次回締切：2027年11月10日" } },
+      { "availability": "closed", "deadline": { "fr": "10 novembre 2027 (terminée); prochaine date à vérifier sur la page officielle", "en": "November 10, 2027 (closed); check the official page for the next date", "ja": "2027年11月10日締切（受付終了）。次回日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "Montant déterminé dans le portail selon le profil", "en": "Amount determined in the portal by applicant profile", "ja": "申請者区分に応じてポータル上で金額を確認" },
     "coverage": ["production", "fees", "travel"],
     "cashflow": { "fr": "Délai de réponse habituel d’environ 5 mois", "en": "Typical decision time is about 5 months", "ja": "通常、審査結果まで約5か月" },
@@ -288,6 +311,7 @@
   {
     "id": "cam-collectives",
     "deadlineDate": "2027-02-24",
+    "deadlineTimeZone": "America/Toronto",
     "nextCheckDate": "2027-01-25",
     "name": "CAM — Aide aux projets pour les collectifs d’artistes",
     "funder": "Conseil des arts de Montréal",
@@ -297,6 +321,10 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 24 février 2027; puis 18 août 2027", "en": "Next deadline: February 24, 2027; then August 18, 2027", "ja": "次回締切：2027年2月24日（その後は8月18日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-08-18", "deadline": { "fr": "Prochaine échéance : 18 août 2027", "en": "Next deadline: August 18, 2027", "ja": "次回締切：2027年8月18日" } },
+      { "availability": "closed", "deadline": { "fr": "18 août 2027 (terminée); prochaine date à vérifier sur la page officielle", "en": "August 18, 2027 (closed); check the official page for the next date", "ja": "2027年8月18日締切（受付終了）。次回日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "Montant selon le projet et le cadre du programme", "en": "Amount varies by project and program framework", "ja": "プロジェクト内容と制度の枠組みにより異なる" },
     "coverage": ["research", "creation", "production"],
     "cashflow": { "fr": "Modalités de versement décrites dans le programme", "en": "Payment terms are described in the program", "ja": "支給条件は制度要項に記載" },
@@ -417,6 +445,7 @@
   {
     "id": "tac-newcomer-mentorship",
     "deadlineDate": "2027-04-12",
+    "deadlineTimeZone": "America/Toronto",
     "nextCheckDate": "2027-03-12",
     "name": "Toronto Arts Council — Newcomer & Refugee Artist Mentorship",
     "funder": "Toronto Arts Council",
@@ -426,6 +455,9 @@
     "purpose": "career_support",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 12 avril 2027, 23 h 59; dépôt ouvert 2 à 3 mois avant", "en": "Next deadline: April 12, 2027, 11:59 p.m.; applications open 2–3 months before", "ja": "次回締切：2027年4月12日23:59。申請の受付開始は締切の2〜3か月前" },
+    "afterDeadline": [
+      { "availability": "closed", "deadline": { "fr": "12 avril 2027 (terminée); prochaine date à vérifier sur la page officielle", "en": "April 12, 2027 (closed); check the official page for the next date", "ja": "2027年4月12日締切（受付終了）。次回日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "15 000 $ : 7 500 $ à l’artiste nouvel arrivant et 7 500 $ au mentor", "en": "$15,000: $7,500 to the newcomer artist and $7,500 to the mentor", "ja": "総額1万5,000カナダドル（カナダに来て間もないアーティストとメンターに各7,500）" },
     "coverage": ["mentorship", "creation", "fees"],
     "cashflow": { "fr": "Dépôt par l’artiste nouvel arrivant avec un mentor comme codemandeur; réponse dans les 2 mois suivant l’échéance", "en": "Submitted by the newcomer artist with a mentor as co-applicant; notification within 2 months of the deadline", "ja": "カナダに来て間もないアーティストが申請し、メンターを共同申請者とする。結果は締切から2か月以内に通知" },
@@ -542,7 +574,7 @@
   },
   {
     "id": "quebec-city-le-levier",
-    "deadlineDate": "2027-05-01",
+    "deadlineDate": null,
     "nextCheckDate": "2027-04-01",
     "name": "Ville de Québec — Le Levier",
     "funder": "Ville de Québec",
@@ -626,6 +658,7 @@
   {
     "id": "en-piste-training-expense-reimbursement-2026",
     "deadlineDate": "2027-01-10",
+    "deadlineTimeZone": "America/Toronto",
     "nextCheckDate": "2027-01-08",
     "name": "En Piste — Remboursement des dépenses d’entraînement",
     "funder": "En Piste",
@@ -639,6 +672,9 @@
       "en": "Next window: January 1–10, 2027, for October–December 2026 invoices",
       "ja": "次回受付：2027年1月1〜10日（2026年10〜12月発行の請求書が対象）"
     },
+    "afterDeadline": [
+      { "deadline": { "fr": "Quatre périodes par an : du 1er au 10 janvier, avril, juillet et octobre, pour les factures du trimestre précédent; prochaine période à vérifier sur la page officielle", "en": "Four windows a year: January, April, July and October 1–10, for the previous quarter’s invoices; check the official page for the next window", "ja": "年4回受付：1月・4月・7月・10月の1〜10日（直前の3か月に発行された請求書が対象）。次の受付は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Jusqu’à 300 $ par trimestre et 650 $ par année civile",
       "en": "Up to $300 per quarter and $650 per calendar year",
@@ -839,6 +875,7 @@
   {
     "id": "afa-theatre-individual-project-2026",
     "deadlineDate": "2027-03-01",
+    "deadlineTimeZone": "America/Edmonton",
     "nextCheckDate": "2027-02-01",
     "name": "Alberta Foundation for the Arts — Theatre Individual Project Funding",
     "funder": "Alberta Foundation for the Arts",
@@ -848,6 +885,10 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 1er mars 2027; puis 1er septembre 2027", "en": "Next deadline: March 1, 2027; then September 1, 2027", "ja": "次回締切：2027年3月1日（その後は9月1日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-09-01", "deadline": { "fr": "Prochaine échéance : 1er septembre 2027", "en": "Next deadline: September 1, 2027", "ja": "次回締切：2027年9月1日" } },
+      { "availability": "closed", "deadline": { "fr": "1er septembre 2027 (terminée); prochaine date à vérifier sur la page officielle", "en": "September 1, 2027 (closed); check the official page for the next date", "ja": "2027年9月1日締切（受付終了）。次回日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "Jusqu’à 18 000 $, jusqu’à 100 % des dépenses admissibles", "en": "Up to $18,000 and up to 100% of eligible expenses", "ja": "最大18,000カナダドル。対象経費の100％まで" },
     "coverage": ["research", "creation", "production", "promotion", "travel", "stay", "training", "fees"],
     "cashflow": { "fr": "Décision généralement quatre à six mois après la date limite", "en": "Decision generally four to six months after the deadline", "ja": "通常、締切から4〜6か月後に結果通知" },
@@ -871,6 +912,7 @@
   {
     "id": "afa-dance-individual-project-2026",
     "deadlineDate": "2027-03-01",
+    "deadlineTimeZone": "America/Edmonton",
     "nextCheckDate": "2027-02-01",
     "name": "Alberta Foundation for the Arts — Dance Individual Project Funding",
     "funder": "Alberta Foundation for the Arts",
@@ -880,6 +922,10 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 1er mars 2027; puis 1er septembre 2027", "en": "Next deadline: March 1, 2027; then September 1, 2027", "ja": "次回締切：2027年3月1日（その後は9月1日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-09-01", "deadline": { "fr": "Prochaine échéance : 1er septembre 2027", "en": "Next deadline: September 1, 2027", "ja": "次回締切：2027年9月1日" } },
+      { "availability": "closed", "deadline": { "fr": "1er septembre 2027 (terminée); prochaine date à vérifier sur la page officielle", "en": "September 1, 2027 (closed); check the official page for the next date", "ja": "2027年9月1日締切（受付終了）。次回日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "Jusqu’à 18 000 $, jusqu’à 100 % des dépenses admissibles", "en": "Up to $18,000 and up to 100% of eligible expenses", "ja": "最大18,000カナダドル。対象経費の100％まで" },
     "coverage": ["research", "creation", "production", "promotion", "travel", "stay", "training", "fees"],
     "cashflow": { "fr": "Décision généralement quatre à six mois après la date limite", "en": "Decision generally four to six months after the deadline", "ja": "通常、締切から4〜6か月後に結果通知" },
@@ -903,6 +949,7 @@
   {
     "id": "sk-arts-independent-artists-2026",
     "deadlineDate": "2027-03-15",
+    "deadlineTimeZone": "America/Regina",
     "nextCheckDate": "2027-02-15",
     "name": "SK Arts — Independent Artists",
     "funder": "SK Arts",
@@ -912,6 +959,10 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 15 mars 2027; puis 1er octobre 2027", "en": "Next deadline: March 15, 2027; then October 1, 2027", "ja": "次回締切：2027年3月15日（その後は10月1日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-10-01", "deadline": { "fr": "Prochaine échéance : 1er octobre 2027", "en": "Next deadline: October 1, 2027", "ja": "次回締切：2027年10月1日" } },
+      { "deadline": { "fr": "Deux dates limites par an : 15 mars et 1er octobre; prochaine date à vérifier sur la page officielle", "en": "Two deadlines a year: March 15 and October 1; check the official page for the next date", "ja": "年2回締切：3月15日、10月1日。次の日程は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Création: 7 500 $ émergent·e / 18 000 $ établi·e ou collectif; production-présentation: 18 000 $; développement-recherche: 5 000 $",
       "en": "Creation: $7,500 emerging / $18,000 established or collective; production-presentation: $18,000; professional development-research: $5,000",
@@ -938,7 +989,8 @@
   },
   {
     "id": "mac-create-2026",
-    "deadlineDate": "2027-03-20",
+    "deadlineDate": "2027-03-22",
+    "deadlineTimeZone": "America/Winnipeg",
     "nextCheckDate": "2027-02-22",
     "name": "Manitoba Arts Council — Create",
     "funder": "Manitoba Arts Council",
@@ -947,7 +999,11 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "Prochaine échéance : 20 mars 2027; puis 10 octobre 2027", "en": "Next deadline: March 20, 2027; then October 10, 2027", "ja": "次回締切：2027年3月20日（その後は10月10日）" },
+    "deadline": { "fr": "Prochaine échéance : 20 mars 2027; puis 10 octobre 2027; demandes papier ou PDF : jour ouvrable suivant si férié ou fin de semaine", "en": "Next deadline: March 20, 2027; then October 10, 2027; paper or PDF applications: next business day if a weekend or holiday", "ja": "次回締切：2027年3月20日（その後は10月10日）。紙・PDFの申請は、休日なら翌営業日まで" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-10-12", "deadline": { "fr": "Prochaine échéance : 10 octobre 2027; demandes papier ou PDF : jour ouvrable suivant si férié ou fin de semaine", "en": "Next deadline: October 10, 2027; paper or PDF applications: next business day if a weekend or holiday", "ja": "次回締切：2027年10月10日。紙・PDFの申請は、休日なら翌営業日まで" } },
+      { "deadline": { "fr": "Deux dates limites par an : 20 mars et 10 octobre; prochaine date à vérifier sur la page officielle", "en": "Two deadlines a year: March 20 and October 10; check the official page for the next date", "ja": "年2回締切：3月20日、10月10日。次の日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "Jusqu’à 7 500 $ (émergent), 10 000 $ (mi-carrière) ou 15 000 $ (établi)", "en": "Up to $7,500 emerging, $10,000 mid-career or $15,000 established", "ja": "若手最大7,500、中堅10,000、確立した作家15,000カナダドル" },
     "coverage": ["research", "creation", "fees", "stay"],
     "cashflow": { "fr": "Résultats normalement communiqués de 14 à 16 semaines après la date limite", "en": "Results are normally communicated 14–16 weeks after the deadline", "ja": "通常、締切から14〜16週間後に結果通知" },
@@ -991,6 +1047,7 @@
   {
     "id": "artsnb-creation-2026",
     "deadlineDate": "2027-04-01",
+    "deadlineTimeZone": "America/Moncton",
     "nextCheckDate": "2027-03-01",
     "name": "artsnb — Creation",
     "funder": "New Brunswick Arts Board / artsnb",
@@ -1000,6 +1057,10 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 1er avril 2027; puis 1er octobre 2027", "en": "Next deadline: April 1, 2027; then October 1, 2027", "ja": "次回締切：2027年4月1日（その後は10月1日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-10-01", "deadline": { "fr": "Prochaine échéance : 1er octobre 2027", "en": "Next deadline: October 1, 2027", "ja": "次回締切：2027年10月1日" } },
+      { "deadline": { "fr": "Deux dates limites par an : 1er avril et 1er octobre; prochaine date à vérifier sur la page officielle", "en": "Two deadlines a year: April 1 and October 1; check the official page for the next date", "ja": "年2回締切：4月1日、10月1日。次の日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "Jusqu’à 20 000 $; 12 000 $ pour les artistes en début de carrière", "en": "Up to $20,000; $12,000 for early-career artists", "ja": "最大20,000カナダドル。若手区分は12,000カナダドル" },
     "coverage": ["research", "creation", "production", "fees"],
     "cashflow": { "fr": "Résultats dans les 3 mois suivant la date limite; versement intégral dès l’approbation; aucune dépense antérieure au dépôt n’est financée", "en": "Results within 3 months of the deadline; paid in full upon approval; pre-submission expenses are not funded", "ja": "結果通知は締切から3か月以内。承認後に全額支払い。申請前に実施した活動は対象外です" },
@@ -1018,6 +1079,7 @@
   {
     "id": "artsnb-career-arts-by-invitation-2026",
     "deadlineDate": "2027-03-01",
+    "deadlineTimeZone": "America/Moncton",
     "nextCheckDate": "2027-02-01",
     "name": "artsnb — Career Development: Arts by Invitation",
     "funder": "New Brunswick Arts Board / artsnb",
@@ -1027,6 +1089,11 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 1er mars 2027; puis 1er juillet et 1er novembre, ou le jour ouvrable suivant", "en": "Next deadline: March 1, 2027; then July 1 and November 1, or the next business day", "ja": "次回締切：2027年3月1日（その後は7月1日、11月1日。休日の場合は翌営業日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-07-02", "deadline": { "fr": "Prochaine échéance : 1er juillet 2027 (jour férié : jusqu’au 2 juillet, jour ouvrable suivant); puis 1er novembre 2027", "en": "Next deadline: July 1, 2027 (a holiday, so the next business day, July 2); then November 1, 2027", "ja": "次回締切：2027年7月1日（祝日のため、翌営業日の7月2日まで）。その後は11月1日" } },
+      { "deadlineDate": "2027-11-01", "deadline": { "fr": "Prochaine échéance : 1er novembre 2027", "en": "Next deadline: November 1, 2027", "ja": "次回締切：2027年11月1日" } },
+      { "deadline": { "fr": "Trois dates limites par an : 1er mars, 1er juillet et 1er novembre, ou le jour ouvrable suivant; prochaine date à vérifier sur la page officielle", "en": "Three deadlines a year: March 1, July 1 and November 1, or the next business day; check the official page for the next date", "ja": "年3回締切：3月1日、7月1日、11月1日（休日の場合は翌営業日）。次の日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "Jusqu’à 3 000 $", "en": "Up to $3,000", "ja": "最大3,000カナダドル" },
     "coverage": ["travel", "stay", "fees"],
     "cashflow": { "fr": "Résultats dans les 8 semaines suivant la date limite; versement intégral dès l’approbation; le projet doit commencer après le dépôt", "en": "Results within 8 weeks of the deadline; paid in full upon approval; the project must start after submission", "ja": "結果通知は締切から8週間以内。承認後に全額支払い。プロジェクト開始は申請後である必要があります" },
@@ -1071,7 +1138,8 @@
   },
   {
     "id": "artsns-grants-individuals-2026",
-    "deadlineDate": "2027-05-15",
+    "deadlineDate": "2027-05-17",
+    "deadlineTimeZone": "America/Halifax",
     "nextCheckDate": "2027-04-15",
     "name": "Arts Nova Scotia — Grants to Individuals",
     "funder": "Arts Nova Scotia",
@@ -1085,6 +1153,10 @@
       "en": "Next deadline: May 15, 2027, or the next business day; the form reopens April 15",
       "ja": "次回締切：2027年5月15日（休日の場合は翌営業日）。申請フォームは4月15日に再開"
     },
+    "afterDeadline": [
+      { "deadlineDate": "2027-11-15", "deadline": { "fr": "Prochaine échéance : 15 novembre 2027", "en": "Next deadline: November 15, 2027", "ja": "次回締切：2027年11月15日" } },
+      { "deadline": { "fr": "Deux dates limites par an : 15 mai et 15 novembre, ou le jour ouvrable suivant; prochaine date à vérifier sur la page officielle", "en": "Two deadlines a year: May 15 and November 15, or the next business day; check the official page for the next date", "ja": "年2回締切：5月15日、11月15日（休日の場合は翌営業日）。次の日程は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Création jusqu’à 15 000 $; présentation ou développement professionnel jusqu’à 5 000 $",
       "en": "Create up to $15,000; Present or Professional Development up to $5,000",
@@ -1114,6 +1186,7 @@
   {
     "id": "artsns-organizations-groups-2026",
     "deadlineDate": "2027-03-15",
+    "deadlineTimeZone": "America/Halifax",
     "nextCheckDate": "2027-02-15",
     "name": "Arts Nova Scotia — Grants to Organizations and Groups",
     "funder": "Arts Nova Scotia",
@@ -1127,6 +1200,10 @@
       "en": "Next deadline: March 15, 2027; then October 15, 2027",
       "ja": "次回締切：2027年3月15日（その後は10月15日）"
     },
+    "afterDeadline": [
+      { "deadlineDate": "2027-10-15", "deadline": { "fr": "Prochaine échéance : 15 octobre 2027", "en": "Next deadline: October 15, 2027", "ja": "次回締切：2027年10月15日" } },
+      { "deadline": { "fr": "Deux dates limites par an : 15 mars et 15 octobre; prochaine date à vérifier sur la page officielle", "en": "Two deadlines a year: March 15 and October 15; check the official page for the next date", "ja": "年2回締切：3月15日、10月15日。次の日程は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Création-présentation jusqu’à 20 000 $; commande ou développement professionnel jusqu’à 7 500 $",
       "en": "Create and Present up to $20,000; Commission or Professional Development up to $7,500",
@@ -1294,7 +1371,8 @@
   },
   {
     "id": "artsnl-professional-projects-2026",
-    "deadlineDate": "2027-03-15",
+    "deadlineDate": "2027-03-16",
+    "deadlineTimeZone": "America/St_Johns",
     "nextCheckDate": "2027-02-15",
     "name": "ArtsNL — Professional Project Grants Program",
     "funder": "Newfoundland and Labrador Arts Council / ArtsNL",
@@ -1304,10 +1382,14 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": {
-      "fr": "Prochaine échéance : 15 mars 2027, 23 h 59 (projets débutant à partir du 15 mai); puis 15 septembre 2027 (à partir du 15 novembre)",
-      "en": "Next deadline: March 15, 2027, 11:59 p.m. (projects starting May 15 or later); then September 15, 2027 (starting November 15 or later)",
-      "ja": "次回締切：2027年3月15日23:59（5月15日以降に始まる企画）。その後は9月15日（11月15日以降に始まる企画）"
+      "fr": "Prochaine échéance : 15 mars 2027, 23 h 59 (projets débutant à partir du 15 mai); puis 15 septembre 2027 (à partir du 15 novembre); jour ouvrable suivant si férié",
+      "en": "Next deadline: March 15, 2027, 11:59 p.m. (projects starting May 15 or later); then September 15, 2027 (starting November 15 or later); next business day if a holiday",
+      "ja": "次回締切：2027年3月15日23:59（5月15日以降に始まる企画）。その後は9月15日（11月15日以降に始まる企画）。休日の場合は翌営業日"
     },
+    "afterDeadline": [
+      { "deadlineDate": "2027-09-15", "deadline": { "fr": "Prochaine échéance : 15 septembre 2027, 23 h 59 (projets débutant à partir du 15 novembre)", "en": "Next deadline: September 15, 2027, 11:59 p.m. (projects starting November 15 or later)", "ja": "次回締切：2027年9月15日23:59（11月15日以降に始まる企画）" } },
+      { "deadline": { "fr": "Deux dates limites par an : 15 mars (projets débutant à partir du 15 mai) et 15 septembre (à partir du 15 novembre); prochaine date à vérifier sur la page officielle", "en": "Two deadlines a year: March 15 (projects starting May 15 or later) and September 15 (starting November 15 or later); check the official page for the next date", "ja": "年2回締切：3月15日（5月15日以降に始まる企画）、9月15日（11月15日以降に始まる企画）。次の日程は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Jusqu’à 6 000 $ avec moins de 3 ans de pratique professionnelle, sinon jusqu’à 15 000 $",
       "en": "Up to $6,000 with under 3 years of professional practice, otherwise up to $15,000",
@@ -1429,6 +1511,8 @@
   {
     "id": "yukon-advanced-artist-award-2026",
     "deadlineDate": "2027-04-01",
+    "deadlineTimeZone": "America/Whitehorse",
+    "deadlineTime": "16:30",
     "nextCheckDate": "2027-03-01",
     "name": "Yukon — Advanced Artist Award",
     "funder": "Government of Yukon — Arts Section",
@@ -1442,6 +1526,10 @@
       "en": "Next deadline: April 1, 2027 at 4:30 p.m.; then October 1, 2027",
       "ja": "次回締切：2027年4月1日16時30分（その後は10月1日）"
     },
+    "afterDeadline": [
+      { "deadlineDate": "2027-10-01", "deadline": { "fr": "Prochaine échéance : 1er octobre 2027 à 16 h 30", "en": "Next deadline: October 1, 2027 at 4:30 p.m.", "ja": "次回締切：2027年10月1日16時30分" } },
+      { "deadline": { "fr": "Deux dates limites par an : 1er avril et 1er octobre, à 16 h 30; prochaine date à vérifier sur la page officielle", "en": "Two deadlines a year: April 1 and October 1, at 4:30 p.m.; check the official page for the next date", "ja": "年2回締切：4月1日、10月1日の16時30分。次の日程は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Jusqu’à 10 000 $ au niveau A ou 5 000 $ au niveau B",
       "en": "Up to $10,000 at Level A or $5,000 at Level B",
@@ -1472,6 +1560,8 @@
   {
     "id": "yukon-touring-artist-fund-2026",
     "deadlineDate": "2027-03-15",
+    "deadlineTimeZone": "America/Whitehorse",
+    "deadlineTime": "16:30",
     "nextCheckDate": "2027-02-15",
     "name": "Yukon — Touring Artist Fund",
     "funder": "Government of Yukon — Arts Section",
@@ -1485,6 +1575,12 @@
       "en": "Next deadline: March 15, 2027 at 4:30 p.m.; then June 15, September 15 and December 15, 2027",
       "ja": "次回締切：2027年3月15日16時30分（その後は6月15日、9月15日、12月15日）"
     },
+    "afterDeadline": [
+      { "deadlineDate": "2027-06-15", "deadline": { "fr": "Prochaine échéance : 15 juin 2027 à 16 h 30; puis 15 septembre et 15 décembre 2027", "en": "Next deadline: June 15, 2027 at 4:30 p.m.; then September 15 and December 15, 2027", "ja": "次回締切：2027年6月15日16時30分（その後は9月15日、12月15日）" } },
+      { "deadlineDate": "2027-09-15", "deadline": { "fr": "Prochaine échéance : 15 septembre 2027 à 16 h 30; puis 15 décembre 2027", "en": "Next deadline: September 15, 2027 at 4:30 p.m.; then December 15, 2027", "ja": "次回締切：2027年9月15日16時30分（その後は12月15日）" } },
+      { "deadlineDate": "2027-12-15", "deadline": { "fr": "Prochaine échéance : 15 décembre 2027 à 16 h 30", "en": "Next deadline: December 15, 2027 at 4:30 p.m.", "ja": "次回締切：2027年12月15日16時30分" } },
+      { "deadline": { "fr": "Quatre dates limites par an : 15 mars, 15 juin, 15 septembre et 15 décembre, à 16 h 30; prochaine date à vérifier sur la page officielle", "en": "Four deadlines a year: March 15, June 15, September 15 and December 15, at 4:30 p.m.; check the official page for the next date", "ja": "年4回締切：3月15日、6月15日、9月15日、12月15日の16時30分。次の日程は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Jusqu’à 10 000 $ par tournée",
       "en": "Up to $10,000 per tour",
@@ -1692,6 +1788,8 @@
   {
     "id": "nunavut-arts-contributions-2026-27",
     "deadlineDate": "2027-01-31",
+    "deadlineTimeZone": "America/Toronto",
+    "deadlineTime": "17:00",
     "nextCheckDate": "2027-01-15",
     "name": "Nunavut Culture and Heritage — Arts Contributions",
     "funder": "Government of Nunavut — Department of Culture and Heritage",
@@ -1705,6 +1803,9 @@
       "en": "2027–28 call open; deadline: January 31, 2027, 5 p.m. ET",
       "ja": "2027–28年度分を受付中。締切：2027年1月31日17:00（東部時間）"
     },
+    "afterDeadline": [
+      { "availability": "closed", "deadline": { "fr": "Appel 2027–2028 clos le 31 janvier 2027; prochain appel à vérifier sur la page officielle", "en": "2027–28 call closed January 31, 2027; check the official page for the next call", "ja": "2027–28年度分は2027年1月31日締切（受付終了）。次回募集は公式ページで確認" } }
+    ],
     "amount": {
       "fr": "Jusqu’à 50 000 $, selon les fonds disponibles",
       "en": "Up to $50,000, subject to available funding",
@@ -1734,6 +1835,7 @@
   {
     "id": "nea-grants-for-arts-projects-2026",
     "deadlineDate": "2027-02-11",
+    "deadlineTimeZone": "America/New_York",
     "nextCheckDate": "2027-01-11",
     "name": "NEA — Grants for Arts Projects",
     "funder": "National Endowment for the Arts",
@@ -1743,6 +1845,12 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance (partie 1) : 11 février 2027, 23 h 59, heure de l’Est; partie 2 du 17 au 24 février; puis 13 juillet 2027", "en": "Next deadline (Part 1): February 11, 2027, 11:59 p.m. ET; Part 2 February 17–24; then July 13, 2027", "ja": "次回締切（第1段階）：2027年2月11日23:59（米東部時間）。第2段階は2月17〜24日。その次の回は7月13日" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-02-24", "deadline": { "fr": "Cycle de février : partie 2 seulement (du 17 au 24 février 2027); prochaine échéance (partie 1) : 13 juillet, 23 h 59, heure de l’Est", "en": "February round: Part 2 only (February 17–24, 2027); next Part 1 deadline: July 13, 11:59 p.m. ET", "ja": "2月の回は第2段階だけ（2027年2月17〜24日）。次回締切（第1段階）は7月13日23:59（米東部時間）" } },
+      { "deadlineDate": "2027-07-13", "deadline": { "fr": "Prochaine échéance (partie 1) : 13 juillet 2027, 23 h 59, heure de l’Est; partie 2 du 16 au 23 juillet", "en": "Next deadline (Part 1): July 13, 2027, 11:59 p.m. ET; Part 2 July 16–23", "ja": "次回締切（第1段階）：2027年7月13日23:59（米東部時間）。第2段階は7月16〜23日" } },
+      { "deadlineDate": "2027-07-23", "deadline": { "fr": "Cycle de juillet : partie 2 seulement (du 16 au 23 juillet 2027); prochain cycle à vérifier sur la page officielle", "en": "July round: Part 2 only (July 16–23, 2027); check the official page for the next round", "ja": "7月の回は第2段階だけ（2027年7月16〜23日）。次の回は公式ページで確認" } },
+      { "availability": "closed", "deadline": { "fr": "23 juillet 2027 (terminée); prochaine date à vérifier sur la page officielle", "en": "July 23, 2027 (closed); check the official page for the next date", "ja": "2027年7月23日締切（受付終了）。次回日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "En général, 10 000 $ à 100 000 $; partage des coûts de 1:1, en argent ou en nature", "en": "Generally $10,000–$100,000; 1:1 cost share, cash or in-kind", "ja": "原則1万〜10万米ドル。1対1の自己負担が必要（現金・現物とも可）" },
     "coverage": ["production", "creation", "fees", "promotion"],
     "cashflow": { "fr": "Cycle de février : réponse prévue en novembre 2027 (projets débutant dès le 1er janvier 2028); inscriptions Login.gov, SAM.gov et Grants.gov requises, parfois plusieurs semaines", "en": "February round: decision expected November 2027 (projects starting January 1, 2028 or later); Login.gov, SAM.gov and Grants.gov registration is required and can take several weeks", "ja": "2月締切分の結果通知は2027年11月の見込み（2028年1月1日以降に始まる企画が対象）。Login.gov、SAM.gov、Grants.govの登録が必要で、数週間かかる場合あり" },
@@ -1758,6 +1866,7 @@
   {
     "id": "usartists-international-2026",
     "deadlineDate": "2027-02-24",
+    "deadlineTimeZone": "America/New_York",
     "nextCheckDate": "2027-01-25",
     "name": "USArtists International",
     "funder": "Mid Atlantic Arts",
@@ -1767,6 +1876,9 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": { "fr": "Ouvert; échéance : 24 février 2027, 23 h 59, heure de l’Est (engagements du 1er juillet 2027 au 31 août 2028)", "en": "Open; deadline: February 24, 2027, 11:59 p.m. ET (engagements July 1, 2027–August 31, 2028)", "ja": "受付中。締切：2027年2月24日23:59（米東部時間）。対象は2027年7月1日〜2028年8月31日の公演" },
+    "afterDeadline": [
+      { "availability": "closed", "deadline": { "fr": "24 février 2027 (terminée); prochaine date à vérifier sur la page officielle", "en": "February 24, 2027 (closed); check the official page for the next date", "ja": "2027年2月24日締切（受付終了）。次回日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "1 000 $ à 11 000 $; contrepartie en espèces de 1:1", "en": "$1,000–$11,000; 1:1 cash match required", "ja": "1,000〜11,000米ドル。1対1の自己負担（現金）が必要" },
     "coverage": ["travel", "stay", "visa", "fees", "transport"],
     "cashflow": { "fr": "Au moins un engagement confirmé dans un festival ou marché international avec jury ou programmation; réponse d’ici le 17 juin 2027, versement environ 45 à 60 jours avant l’engagement (au plus tôt le 2 juillet 2027)", "en": "At least one confirmed engagement at a curated or juried international festival or market; awards by June 17, 2027, paid about 45–60 days before the engagement (July 2, 2027 at the earliest)", "ja": "選考のある海外フェスティバルまたは舞台芸術マーケットでの確定出演が1件以上必要。結果は2027年6月17日まで、支払いは公演の約45〜60日前（早くても2027年7月2日）" },
@@ -1812,6 +1924,7 @@
   {
     "id": "nefa-nest-fy27",
     "deadlineDate": "2027-04-01",
+    "deadlineTimeZone": "America/New_York",
     "nextCheckDate": "2027-03-01",
     "name": "NEFA — New England States Touring (NEST)",
     "funder": "New England Foundation for the Arts",
@@ -1821,6 +1934,11 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 1er avril 2027; puis premier jour ouvrable d’août et de décembre", "en": "Next deadline: April 1, 2027; then the first business day of August and December", "ja": "次回締切：2027年4月1日（その後は8月と12月の最初の営業日）" },
+    "afterDeadline": [
+      { "deadlineDate": "2027-08-02", "deadline": { "fr": "Prochaine échéance : premier jour ouvrable d’août 2027 (2 août prévu); puis premier jour ouvrable de décembre", "en": "Next deadline: first business day of August 2027 (expected August 2); then the first business day of December", "ja": "次回締切：2027年8月の最初の営業日（8月2日の見込み）。その後は12月の最初の営業日" } },
+      { "deadlineDate": "2027-12-01", "deadline": { "fr": "Prochaine échéance : premier jour ouvrable de décembre 2027 (1er décembre prévu)", "en": "Next deadline: first business day of December 2027 (expected December 1)", "ja": "次回締切：2027年12月の最初の営業日（12月1日の見込み）" } },
+      { "deadline": { "fr": "Trois dates limites par an : premier jour ouvrable d’avril, d’août et de décembre; prochaine date à vérifier sur la page officielle", "en": "Three deadlines a year: first business day of April, August and December; check the official page for the next date", "ja": "年3回締切：4月、8月、12月の最初の営業日。次の日程は公式ページで確認" } }
+    ],
     "amount": { "fr": "500 $ à 5 000 $; jusqu’à 60 % des honoraires artistiques, ou la totalité s’ils sont inférieurs à 2 000 $", "en": "$500–$5,000; up to 60% of the artist fee, or the full fee if it is under $2,000", "ja": "500〜5,000米ドル。アーティスト料の最大60％（2,000米ドル未満なら全額も申請可）" },
     "coverage": ["fees", "travel", "stay", "touring"],
     "cashflow": { "fr": "L’artiste doit être marqué NEST-Eligible dans CreativeGround; les projets publics doivent avoir lieu en Nouvelle-Angleterre", "en": "The artist must be marked NEST-Eligible in CreativeGround and the public project must occur in New England", "ja": "アーティストはCreativeGroundでNEST対象登録が必要。一般公開企画をニューイングランド内で実施" },
@@ -1987,7 +2105,8 @@
   },
   {
     "id": "maaa-regional-touring-2026-27",
-    "deadlineDate": null,
+    "deadlineDate": "2027-06-30",
+    "deadlineTimeZone": "America/Chicago",
     "nextCheckDate": "2027-03-24",
     "name": "Mid-America Arts Alliance — Regional Touring Program",
     "funder": "Mid-America Arts Alliance",
@@ -1997,6 +2116,9 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": { "fr": "En continu jusqu’au 30 juin 2027 ou épuisement des fonds de l’État; idéalement six semaines avant l’activité", "en": "Rolling through June 30, 2027 or until the state’s funds are gone; preferably six weeks before the activity", "ja": "2027年6月30日まで、または州ごとの予算がなくなるまで随時受付。活動の6週間前までの申請が望ましい" },
+    "afterDeadline": [
+      { "availability": "closed", "deadline": { "fr": "Période terminée le 30 juin 2027; prochaine période à vérifier sur la page officielle", "en": "Closed June 30, 2027; check the official page for the next cycle", "ja": "2027年6月30日で受付終了。次の年度は公式ページで確認" } }
+    ],
     "amount": { "fr": "Jusqu’à 5 000 $; jusqu’à 50 % du cachet (artistes du répertoire) ou 25 % (autres artistes de la région); supplément possible de 10 % de la subvention pour les organismes ruraux; partage des coûts de 1:1", "en": "Up to $5,000: up to 50% of the fee for roster artists or 25% for other regional artists; rural organizations may get an extra 10% of the grant; 1:1 cost share", "ja": "最大5,000米ドル。出演料の50％（名簿掲載アーティスト）または25％（その他の地域内アーティスト）まで。地方の団体は助成額の10％を加算できる場合あり。1対1の自己負担が必要" },
     "coverage": ["fees", "travel", "stay", "touring"],
     "cashflow": { "fr": "Premier arrivé, premier évalué; 50 % après signature de l’entente, 50 % après approbation du rapport final", "en": "Reviewed first-come, first-served; 50% after the agreement is signed, 50% after the final report is approved", "ja": "先着順で審査。契約締結後に50％、最終報告の承認後に50％を支払い" },
@@ -2094,6 +2216,7 @@
   {
     "id": "vermont-artist-development-fy27",
     "deadlineDate": "2027-01-24",
+    "deadlineTimeZone": "America/New_York",
     "nextCheckDate": "2027-01-20",
     "name": "Vermont Arts Council — Artist Development Grant",
     "funder": "Vermont Arts Council",
@@ -2103,6 +2226,9 @@
     "purpose": "career_support",
     "kind": "grant",
     "deadline": { "fr": "Prochaine échéance : 24 janvier 2027, la dernière de FY27", "en": "Next deadline: January 24, 2027, the last one for FY27", "ja": "次回締切：2027年1月24日（FY27の最終回）" },
+    "afterDeadline": [
+      { "availability": "closed", "deadline": { "fr": "Dernière échéance de FY27 : 24 janvier 2027 (terminée); prochaine année à vérifier sur la page officielle", "en": "Last FY27 deadline: January 24, 2027 (closed); check the official page for the next year", "ja": "FY27の最終回は2027年1月24日締切（受付終了）。次の年度は公式ページで確認" } }
+    ],
     "amount": { "fr": "Jusqu’à 2 000 $", "en": "Up to $2,000", "ja": "最大2,000米ドル" },
     "coverage": ["training", "travel", "creation", "production", "promotion"],
     "cashflow": { "fr": "Peut soutenir mentorat, conférence, résidence, services professionnels, espace de travail ou certaines fournitures", "en": "May support mentorship, conferences, residencies, professional services, workspace or certain supplies", "ja": "メンタリング、会議、レジデンス、専門サービス、制作場所、一部の材料・機材等が対象" },

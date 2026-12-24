@@ -1,10 +1,22 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import test from "node:test";
+import test, { mock } from "node:test";
 import { runInNewContext } from "node:vm";
 import { supportsResidence } from "../app/eligibility.mjs";
 
 const root = new URL("../", import.meta.url);
+let snapshotDate = "";
+const [festivalRadar, funding, opportunities] = await Promise.all(
+  ["festival-radar", "funding", "opportunities"].map(async (name) => {
+    const source = await readFile(new URL(`data/${name}.json`, root), "utf8");
+    return JSON.parse(source, (key, value) => {
+      if (key === "verifiedAt" && value > snapshotDate) snapshotDate = value;
+      return value;
+    });
+  }),
+);
+const snapshotNoon = Date.parse(`${snapshotDate}T12:00:00Z`);
+let renderCount = 0;
 
 function assertISODate(value, label) {
   assert.match(value, /^\d{4}-\d{2}-\d{2}$/, `${label} must use YYYY-MM-DD`);
@@ -13,22 +25,28 @@ function assertISODate(value, label) {
   assert.equal(parsed.toISOString().slice(0, 10), value, `${label} must be a real calendar date`);
 }
 
-async function render(pathname = "/") {
+async function render(pathname = "/", now = snapshotNoon) {
   const workerUrl = new URL("../dist/server/index.js", import.meta.url);
-  workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}`);
-  const { default: worker } = await import(workerUrl.href);
-  return worker.fetch(
-    new Request(new URL(pathname, "http://localhost"), { headers: { accept: "text/html" } }),
-    { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
-    { waitUntil() {}, passThroughOnException() {} },
-  );
+  workerUrl.searchParams.set("test", String(++renderCount));
+  mock.timers.enable({ apis: ["Date"], now });
+  try {
+    const { default: worker } = await import(workerUrl.href);
+    const response = await worker.fetch(
+      new Request(new URL(pathname, "http://localhost"), { headers: { accept: "text/html" } }),
+      { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
+      { waitUntil() {}, passThroughOnException() {} },
+    );
+    return { status: response.status, headers: response.headers, body: await response.text() };
+  } finally {
+    mock.timers.reset();
+  }
 }
 
 test("server-renders the MESURE product surface", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
-  const html = await response.text();
+  const html = response.body;
   assert.match(html, /<title>MESURE — Canada/);
   assert.match(html, /<link rel="canonical" href="https:\/\/mesure\.art-monosashi\.com\/"/);
   assert.match(html, /<meta property="og:url" content="https:\/\/mesure\.art-monosashi\.com\/"/);
@@ -197,7 +215,7 @@ test("shows the shared disclosure triangle on the regional grants heading", asyn
 test("server-renders the monitoring ledger on its own route", async () => {
   const response = await render("/radar");
   assert.equal(response.status, 200);
-  const html = await response.text();
+  const html = response.body;
   assert.match(html, /Registre de veille des appels artistiques/);
   assert.match(html, /id="festival-radar-heading"/);
   assert.match(html, /Type d’occasion/);
@@ -222,17 +240,41 @@ test("server-renders the monitoring ledger on its own route", async () => {
   assert.doesNotMatch(html, /class="workbench"/);
 });
 
+test("server-renders an open radar call as watch after its deadline", async (t) => {
+  const [record] = festivalRadar
+    .filter((entry) => entry.status === "open" && entry.deadlineDate && entry.deadlineDate >= snapshotDate)
+    .sort((a, b) => a.deadlineDate.localeCompare(b.deadlineDate));
+  if (!record) {
+    t.skip(`No dated open radar call on or after ${snapshotDate}`);
+    return;
+  }
+
+  const deadlineNoon = Date.parse(`${record.deadlineDate}T12:00:00Z`);
+  const day = 86_400_000;
+  const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#x27;" };
+  const heading = `<h3>${record.title.replace(/[&<>"']/g, (character) => entities[character])}</h3>`;
+  for (const [now, expected] of [[deadlineNoon - day, "open"], [deadlineNoon + 2 * day, "watch"]]) {
+    const { status, body } = await render("/radar", now);
+    assert.equal(status, 200);
+    const cards = [...body.matchAll(/<article class="radar-row">[\s\S]*?<\/article>/g)]
+      .filter(([card]) => card.includes(heading));
+    assert.equal(cards.length, 1, `Expected one radar card for ${record.id}`);
+    const statusClass = cards[0][0].match(/<span class="status-tag radar-([^"]+)">/)?.[1];
+    assert.equal(statusClass, expected, `${record.id} at ${new Date(now).toISOString()}`);
+  }
+});
+
 test("serves search discovery metadata from the custom domain", async () => {
   const robotsResponse = await render("/robots.txt");
   assert.equal(robotsResponse.status, 200);
-  const robots = await robotsResponse.text();
+  const robots = robotsResponse.body;
   assert.match(robots, /User-Agent: \*/i);
   assert.match(robots, /Allow: \//i);
   assert.match(robots, /Sitemap: https:\/\/mesure\.art-monosashi\.com\/sitemap\.xml/i);
 
   const sitemapResponse = await render("/sitemap.xml");
   assert.equal(sitemapResponse.status, 200);
-  const sitemap = await sitemapResponse.text();
+  const sitemap = sitemapResponse.body;
   assert.match(sitemap, /<loc>https:\/\/mesure\.art-monosashi\.com<\/loc>/);
   assert.match(sitemap, /<loc>https:\/\/mesure\.art-monosashi\.com\/radar<\/loc>/);
 });
@@ -256,14 +298,6 @@ test("funding eligibility reflects program-specific applicant rules", async () =
 });
 
 test("opportunity and funding records preserve evidence fields", async () => {
-  const [opportunitiesText, fundingText, festivalRadarText] = await Promise.all([
-    readFile(new URL("data/opportunities.json", root), "utf8"),
-    readFile(new URL("data/funding.json", root), "utf8"),
-    readFile(new URL("data/festival-radar.json", root), "utf8"),
-  ]);
-  const opportunities = JSON.parse(opportunitiesText);
-  const funding = JSON.parse(fundingText);
-  const festivalRadar = JSON.parse(festivalRadarText);
   const fundingIds = new Set(funding.map((record) => record.id));
   const fundingById = new Map(funding.map((record) => [record.id, record]));
   const fundingNames = new Set(funding.map((record) => record.name));
@@ -410,8 +444,8 @@ test("opportunity and funding records preserve evidence fields", async () => {
   }
 
   assert.equal(funding.length, 75);
-  assert.equal(funding.filter((record) => record.deadlineDate !== null).length, 53);
-  assert.equal(funding.filter((record) => record.deadlineDate === null).length, 22);
+  assert.equal(funding.filter((record) => record.deadlineDate !== null).length, 54);
+  assert.equal(funding.filter((record) => record.deadlineDate === null).length, 21);
   assert.equal(fundingById.get("cca-touring").deadlineDate, "2027-02-03");
   assert.equal(fundingById.get("calq-travel").deadlineDate, null);
   assert.equal(fundingById.get("bcac-performing-artists-2026").deadlineDate, "2026-05-27");
@@ -599,7 +633,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
     if (record.deadlineDate) {
       assertISODate(record.deadlineDate, `${record.id}.deadlineDate`);
       if (record.status === "open") {
-        assert.ok(record.deadlineDate >= new Date().toISOString().slice(0, 10), `${record.id} is marked open after its deadline`);
+        assert.ok(record.deadlineDate >= record.verifiedAt, `${record.id} was verified as open after its deadline`);
       }
     }
     if (record.deadlineTimeZone) {

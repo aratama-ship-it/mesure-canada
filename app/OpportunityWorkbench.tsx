@@ -6,6 +6,7 @@ import fundingData from "../data/funding.json";
 import festivalRadarData from "../data/festival-radar.json";
 import opportunityData from "../data/opportunities.json";
 import { evaluateFundingEligibility, supportsResidence } from "./eligibility.mjs";
+import { currentFunding } from "./funding-schedule.mjs";
 
 type Language = "fr" | "en" | "ja";
 type Profile = "artist" | "collective" | "organization";
@@ -185,6 +186,8 @@ type Funding = {
   id: string;
   deadlineDate: string | null;
   deadlineTimeZone?: string;
+  deadlineTime?: string;
+  afterDeadline?: { deadline: Localized; deadlineDate?: string; availability?: "closed" }[];
   nextCheckDate: string;
   name: string;
   funder: string;
@@ -1570,9 +1573,11 @@ export function OpportunityWorkbench() {
 
   const matches = useMemo(() => {
     if (!selectedOpportunity) return [];
+    const now = new Date();
     return selectedOpportunity.fundingMatches.flatMap((match) => {
-      const funding = fundingPrograms.find((program) => program.id === match.fundingId);
-      if (!funding) return [];
+      const program = fundingPrograms.find((program) => program.id === match.fundingId);
+      if (!program) return [];
+      const funding = currentFunding(program, now) as Funding;
       const disciplineOk = funding.disciplines.includes("all") || selectedOpportunity.disciplines.some((item) => funding.disciplines.includes(item));
       if (!funding.profiles.includes(profile) || !supportsResidence(funding, residence) || !disciplineOk) return [];
       const assessment = evaluateFundingEligibility({ funding, baseState: match.state, ...answers }) as Assessment;
@@ -1582,9 +1587,11 @@ export function OpportunityWorkbench() {
 
   const radarMatches = useMemo(() => {
     if (selectedCandidate?.source !== "radar" || selectedCandidate.radar.fundingReview?.status !== "suggested") return [];
+    const now = new Date();
     return selectedCandidate.radar.fundingReview.fundingMatches.flatMap((match) => {
-      const funding = fundingPrograms.find((program) => program.id === match.fundingId);
-      if (!funding) return [];
+      const program = fundingPrograms.find((program) => program.id === match.fundingId);
+      if (!program) return [];
+      const funding = currentFunding(program, now) as Funding;
       const disciplineOk = funding.disciplines.includes("all") || radarFamilyDisciplines[selectedCandidate.radar.family].some((item) => funding.disciplines.includes(item));
       if (!funding.profiles.includes(profile) || !supportsResidence(funding, residence) || !disciplineOk) return [];
       const assessment = evaluateFundingEligibility({ funding, baseState: match.state, ...answers }) as Assessment;
@@ -1594,12 +1601,14 @@ export function OpportunityWorkbench() {
 
   const regionalPrograms = useMemo(() => {
     if (!selectedCandidate) return [];
+    const now = new Date();
     const directIds = new Set(candidateFundingIds(selectedCandidate));
     return fundingPrograms
       .filter((funding) => !directIds.has(funding.id))
       .filter((funding) => funding.profiles.includes(profile))
       .filter((funding) => supportsResidence(funding, residence))
       .filter((funding) => discipline === "all" || funding.disciplines.includes("all") || funding.disciplines.includes(discipline))
+      .map((program) => currentFunding(program, now) as Funding)
       .map((funding) => ({ funding, assessment: evaluateFundingEligibility({ funding, baseState: "possible", ...answers }) as Assessment }))
       .sort((a, b) => (
         Number(a.funding.availability === "closed") - Number(b.funding.availability === "closed")
