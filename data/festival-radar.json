@@ -7263,23 +7263,23 @@
     "city": "Marlborough",
     "region": "North America",
     "family": "showcase",
-    "participation": "selection",
-    "status": "upcoming",
-    "deadlineDate": "2026-10-15",
+    "participation": "regional_conditions",
+    "status": "open",
+    "deadlineDate": "2027-01-15",
     "deadlineLabel": {
-      "fr": "Ouverture des candidatures générales le 15 septembre 2026 à 00 h 01 et clôture le 15 octobre à 23 h 59. Les candidatures de danse ferment le 5 janvier 2027 et celles de danse rituelle le 15 janvier. Aucun fuseau horaire n’est publié.",
-      "en": "General applications open September 15, 2026 at 12:01 a.m. and close October 15 at 11:59 p.m. Dance performance applications close January 5, 2027 and ritual dance applications January 15. No time zone is published.",
-      "ja": "一般出演は2026年9月15日00:01に募集開始、10月15日23:59締切です。ダンス公演は2027年1月5日、儀礼舞踊は1月15日締切です。タイムゾーンは掲載されていません。"
+      "fr": "Non ouvert aux artistes de l’extérieur des États-Unis. Les candidatures en spectacle de danse ferment le 5 janvier 2027 à 23 h 59; celles de danse rituelle et Morris, le 15 janvier à 23 h 59. Les candidatures générales ont pris fin le 15 octobre 2026; les dossiers tardifs sont placés sur une liste d’attente en cas de désistement en janvier. Aucun fuseau horaire n’est publié.",
+      "en": "Not open to acts from outside the United States. Dance performance applications close January 5, 2027 at 11:59 p.m.; ritual and Morris dance applications close January 15 at 11:59 p.m. General applications closed October 15, 2026, and late ones go on a waiting list for cancellations in January. No time zone is published.",
+      "ja": "米国外からの出演は受け付けていません。ダンス公演は2027年1月5日23:59、儀礼舞踊・モリスダンスは1月15日23:59締切です。一般出演は2026年10月15日に締め切られ、遅れた応募は1月のキャンセル待ちになります。タイムゾーンは掲載されていません。"
     },
-    "nextCheckDate": "2026-09-15",
+    "nextCheckDate": "2027-01-04",
     "sourceUrl": "https://www.neffa.org/apply-as-a-festival-performer/",
     "networkSourceUrl": "https://www.neffa.org/festival-faq/",
-    "verifiedAt": "2026-07-31",
+    "verifiedAt": "2026-12-24",
     "decisionGuide": {
       "access": {
-        "fr": "Festival du 23 au 25 avril 2027 consacré aux traditions populaires. Les catégories comprennent musique, chant, conte, danse, théâtre créatif et activités participatives familiales; jusqu’à cinq propositions peuvent être déposées par personne ou groupe. Aucune restriction de résidence ou de nationalité n’est publiée. Le cirque n’est pas nommé et doit être confirmé avant candidature.",
-        "en": "An April 23–25, 2027 festival focused on folk traditions. Categories include music, song, storytelling, dance, creative drama and family participatory work; an individual or group may submit up to five proposals. No residence or nationality restriction is published. Circus is not named and must be confirmed before applying.",
-        "ja": "2027年4月23〜25日に行う民俗芸能中心のフェスティバルです。音楽、歌、物語、ダンス、クリエイティブ・ドラマ、家族向け参加型企画などが対象で、個人・団体ごとに最大5企画を提出できます。居住地・国籍制限は掲載されていません。サーカスは明記されていないため、応募前の適合確認が必要です。"
+        "fr": "Festival du 23 au 25 avril 2027 consacré aux traditions populaires. Deux catégories restent ouvertes, le spectacle de danse et la danse rituelle ou Morris. La catégorie générale, qui comprenait musique, chant, conte et activités participatives, est fermée. Jusqu’à cinq propositions peuvent être déposées par personne ou groupe. L’organisateur ne programme pas d’artistes de l’extérieur des États-Unis, car il ne peut offrir ni parrainage de visa ni aide au déplacement. Les personnes et groupes établis en Nouvelle-Angleterre peuvent proposer une prestation bénévole. Il faut désigner une personne-ressource ayant un numéro de téléphone américain et préciser que le groupe est établi aux États-Unis et n’a besoin ni de parrainage de visa ni d’aide au déplacement ou à l’hébergement. La page ne précise pas si des artistes d’ailleurs aux États-Unis peuvent postuler. Le cirque n’est pas nommé et doit être confirmé avant candidature.",
+        "en": "An April 23–25, 2027 festival focused on folk traditions. Two categories are still open: dance performance, and ritual and Morris dance. The general category, which covered music, song, storytelling and participatory work, has closed. An individual or group may submit up to five proposals. The organizer does not book acts from outside the United States because it cannot provide visa sponsorship or travel support. People and groups located in the New England region may apply as volunteer performers. Name a group contact with a U.S. phone number, and state that the group is U.S.-based and needs no visa sponsorship or travel or lodging support. The page does not say whether performers from elsewhere in the United States may apply. Circus is not named and must be confirmed before applying.",
+        "ja": "2027年4月23〜25日に行う民俗芸能中心のフェスティバルです。受付中なのはダンス公演と儀礼舞踊・モリスダンスの2枠で、音楽、歌、物語、参加型企画などの一般枠は終了しました。個人・団体ごとに最大5企画を提出できます。主催者は、査証や旅費を支援できないため、米国外からの出演は受け付けていません。米国ニューイングランド地域にいる人・団体は、ボランティア出演として応募できます。米国の電話番号を持つ連絡担当者を立て、米国拠点であることと、査証・旅費・宿泊の支援が不要であることを申請に書いてください。米国のほかの地域から応募できるかは書かれていません。サーカスは明記されていないため、応募前の適合確認が必要です。"
       },
       "applicantCost": {
         "fr": "Aucun frais de candidature n’est publié. Les talents sont fournis bénévolement; aucun cachet n’est annoncé. Voyage, hébergement, repas, entrée ou autorisation de travail, assurance et fiscalité restent à la charge ou à la vérification de l’artiste.",
@@ -7287,16 +7287,16 @@
         "ja": "応募料は掲載されていません。出演はボランティアとして提供するとされ、出演料は掲載されていません。移動、宿泊、食事、入国・就労資格、保険、税務は出演者側で負担または確認が必要です。"
       },
       "organizerSupport": {
-        "fr": "Les artistes retenus reçoivent l’accès gratuit à l’ensemble du festival. Le formulaire permet de demander une salle adaptée parmi des capacités de 80 à 1 000 personnes, un système de son et un piano; ces éléments dépendent de la programmation et ne constituent pas une garantie pour un projet de cirque.",
-        "en": "Accepted performers receive free all-festival admission. The application can request a suitable room among capacities from 80 to 1,000, sound support and a piano; these depend on programming and are not guaranteed circus facilities.",
-        "ja": "採択出演者はフェスティバル全日程へ無料で入場できます。申請では80〜1,000人規模の部屋、音響、ピアノの希望を出せますが、編成次第であり、サーカス設備を保証するものではありません。"
+        "fr": "Les artistes retenus reçoivent l’accès gratuit à l’ensemble du festival. Seul le formulaire de la catégorie générale, maintenant fermée, permet de demander une taille de salle, un système de son ou un piano. Aucune aide à l’hébergement ni au déplacement n’est offerte, hormis des tableaux de partage de chambres et de covoiturage ouverts peu avant le festival.",
+        "en": "Accepted performers receive free all-festival admission. Only the general application, now closed, lets you request a room size, a sound system or a piano. There is no lodging or travel support beyond room-share and ride-share boards that open shortly before the festival.",
+        "ja": "採択出演者はフェスティバル全日程へ無料で入場できます。部屋の規模、音響、ピアノの希望欄があるのは、受付を終えた一般枠の申請だけです。宿泊と移動の支援はなく、開催前に相部屋と相乗りの掲示板が開かれます。"
       },
       "quebecAssessment": {
-        "state": "verify",
+        "state": "conditional",
         "note": {
-          "fr": "Une candidature directe depuis le Québec paraît possible, mais il faut confirmer par écrit l’admissibilité canadienne et l’adéquation du projet aux traditions populaires avant le 15 septembre. Comme la prestation est bénévole aux États-Unis, vérifier aussi l’entrée ou l’autorisation de travail, l’assurance et les coûts de séjour. Pour le cirque, faire approuver discipline, hauteur, charges, accroches, accessoires et tapis.",
-          "en": "Direct application from Quebec appears possible, but confirm Canadian eligibility and fit with folk traditions in writing before September 15. Because this is volunteer performance in the United States, also verify entry or work authorization, insurance and trip costs. For circus, obtain approval for the discipline, height, loads, rigging, props and mats.",
-          "ja": "ケベックから直接応募できる可能性がありますが、9月15日より前にカナダ在住者の資格と民俗芸能との適合性を書面で確認してください。米国でのボランティア出演なので、入国・就労資格、保険、滞在費も確認が必要です。サーカス作品は分野、天井高、荷重、リギング、小道具、マットの承認を得てください。"
+          "fr": "L’organisateur ne programme pas d’artistes de l’extérieur des États-Unis; les personnes et groupes établis uniquement au Québec ne sont donc pas admissibles. Si vous êtes établi en Nouvelle-Angleterre, postulez au plus tard le 5 janvier en spectacle de danse ou le 15 janvier en danse rituelle ou Morris. Pour le cirque, faire approuver discipline, hauteur, charges, accroches, accessoires et tapis.",
+          "en": "The organizer does not book acts from outside the United States, so people and groups based only in Quebec are not eligible. If you are based in the U.S. New England region, apply by January 5 for dance performance or January 15 for ritual and Morris dance. For circus, obtain approval for the discipline, height, loads, rigging, props and mats.",
+          "ja": "主催者は米国外からの出演を受け付けていないため、ケベックだけを拠点とする人・団体は対象外です。米国ニューイングランド地域に拠点がある場合は、ダンス公演は1月5日、儀礼舞踊・モリスダンスは1月15日までに応募してください。サーカス作品は分野、天井高、荷重、リギング、小道具、マットの承認を得てください。"
         }
       }
     }
