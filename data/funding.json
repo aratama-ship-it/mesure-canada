@@ -2,7 +2,7 @@
   {
     "id": "calq-travel",
     "deadlineDate": null,
-    "nextCheckDate": "2026-11-15",
+    "nextCheckDate": "2027-03-24",
     "name": "CALQ — Déplacement",
     "funder": "Conseil des arts et des lettres du Québec",
     "profiles": ["artist"],
@@ -22,9 +22,9 @@
     },
     "coverage": ["travel", "stay", "visa"],
     "cashflow": {
-      "fr": "Réponse généralement en environ 8 semaines",
-      "en": "Decision usually takes about 8 weeks",
-      "ja": "通常、審査結果まで約8週間"
+      "fr": "Réponse en environ 8 semaines; lettre d’invitation, contrat ou autre preuve de participation requis. La présentation d’œuvres relève du volet Circulation",
+      "en": "Decision in about 8 weeks; an invitation letter, contract or other proof of participation is required. Presenting works falls under the Circulation component",
+      "ja": "審査結果まで約8週間。招待状・契約書などの参加証明が必要。作品の上演・発表は別枠のCirculation（作品の巡回）で申請"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
@@ -35,15 +35,15 @@
         "ja": "カナダ市民または永住者で、直近12か月にわたり通常ケベック州に居住していることが必要です。"
       },
       "sourceUrl": "https://www.calq.gouv.qc.ca/aides/deplacement/",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.calq.gouv.qc.ca/aides/deplacement",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "calq-circulation",
     "deadlineDate": null,
-    "nextCheckDate": "2026-11-15",
+    "nextCheckDate": "2027-03-24",
     "name": "CALQ — Circulation d’œuvres hors Québec",
     "funder": "Conseil des arts et des lettres du Québec",
     "profiles": ["artist"],
@@ -63,9 +63,9 @@
     },
     "coverage": ["travel", "stay", "transport", "promotion"],
     "cashflow": {
-      "fr": "Confirmation écrite d’un diffuseur reconnu requise",
-      "en": "Written confirmation from a recognized presenter required",
-      "ja": "認定された主催者・会場からの書面による確認が必要"
+      "fr": "Réponse en environ 8 semaines; confirmation écrite d’au moins un diffuseur reconnu, avec dates et conditions d’accueil, requise",
+      "en": "Decision in about 8 weeks; written confirmation from at least one recognized presenter, with dates and hosting terms, is required",
+      "ja": "審査結果まで約8週間。認定された主催者・会場1か所以上からの書面（日程と受け入れ条件を記載）が必要"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
@@ -76,15 +76,15 @@
         "ja": "カナダ市民または永住者で、直近12か月にわたり通常ケベック州に居住していることが必要です。"
       },
       "sourceUrl": "https://www.calq.gouv.qc.ca/fileadmin/fichiers/Programmes_Aide_financiere/Circulation-au-Qc-et-HQ-Renseignements-personnels.pdf",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.calq.gouv.qc.ca/aides/circulation-hors-quebec/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "calq-residencies",
     "deadlineDate": null,
-    "nextCheckDate": "2026-11-01",
+    "nextCheckDate": "2027-01-22",
     "name": "CALQ — Ateliers-résidences",
     "funder": "Conseil des arts et des lettres du Québec",
     "profiles": ["artist"],
@@ -92,7 +92,7 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "Selon chaque appel", "en": "Varies by call", "ja": "各募集により異なる" },
+    "deadline": { "fr": "Selon chaque appel; pour les 19 appels ouverts : 21 janvier, 28 janvier ou 18 février 2027", "en": "Varies by call; for the 19 open calls: January 21, January 28 or February 18, 2027", "ja": "募集ごとに異なる。受付中の19件の締切は2027年1月21日・1月28日・2月18日のいずれか" },
     "amount": {
       "fr": "Selon la résidence; environ 40 occasions internationales dans le réseau",
       "en": "Varies by residency; about 40 international opportunities in the network",
@@ -100,9 +100,9 @@
     },
     "coverage": ["travel", "stay", "production"],
     "cashflow": {
-      "fr": "Modalités propres à chaque résidence",
-      "en": "Residency-specific payment terms",
-      "ja": "支給条件は各レジデンスにより異なる"
+      "fr": "Modalités propres à chaque résidence; bourse versée deux mois avant le début du séjour",
+      "en": "Residency-specific terms; the grant is paid two months before the stay begins",
+      "ja": "条件は各レジデンスにより異なる。助成金は滞在開始の2か月前に支給"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
@@ -113,15 +113,15 @@
         "ja": "CALQの一般条件では市民権または永住権と直近12か月のケベック居住が必要です。各レジデンス固有の条件も確認してください。"
       },
       "sourceUrl": "https://www.calq.gouv.qc.ca/aide-financiere/foire-aux-questions/bourses-aux-artistes",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.calq.gouv.qc.ca/aide-financiere/international",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "cca-microgrants",
     "deadlineDate": null,
-    "nextCheckDate": "2026-09-20",
+    "nextCheckDate": "2027-03-24",
     "name": "Canada Council — Micro-grants",
     "funder": "Canada Council for the Arts",
     "profiles": ["artist", "collective", "organization"],
@@ -130,36 +130,36 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": {
-      "fr": "En continu, avant le début du projet, de l’activité ou le départ",
-      "en": "Rolling, before the project, activity or departure starts",
+      "fr": "En continu, avant le début du projet ou de l’activité, ou avant le départ",
+      "en": "Rolling, before the project or activity starts or before departure",
       "ja": "随時受付。プロジェクト・活動の開始または出発前まで"
     },
-    "amount": { "fr": "Jusqu’à 10 000 $ par demande", "en": "Up to $10,000 per application", "ja": "1申請につき最大1万カナダドル" },
+    "amount": { "fr": "Plafond à confirmer dans le portail (10 000 $ par demande lors de notre vérification précédente)", "en": "Confirm the cap in the portal ($10,000 per application at our previous check)", "ja": "上限額は申請ポータルで要確認（前回の確認時は1申請につき最大1万カナダドル）" },
     "coverage": ["travel", "market"],
     "cashflow": {
-      "fr": "Réponse habituellement dans environ 4 mois; couvre notamment les occasions de présentation et le développement de marchés ou de réseaux",
-      "en": "Decision usually takes about 4 months; includes presentation opportunities and market or network development",
-      "ja": "通常、審査結果まで約4か月。発表機会への参加や市場・ネットワーク開拓などが対象"
+      "fr": "Réponse habituellement dans les 4 mois; couvre notamment les occasions de présentation et le développement de marchés ou de réseaux",
+      "en": "Decision usually within 4 months; includes presentation opportunities and market or network development",
+      "ja": "通常、申請から4か月以内に結果通知。発表機会への参加や市場・ネットワーク開拓などが対象"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected"],
       "collectiveRule": "cca_half",
       "organizationRegisteredInCanada": true,
       "note": {
-        "fr": "Les individus peuvent être citoyens, résidents permanents ou personnes protégées. Un groupe doit compter au moins la moitié de membres principaux admissibles; les deux membres d’un duo doivent l’être.",
-        "en": "Individuals may be citizens, permanent residents or protected persons. At least half of a group’s core members must qualify; both members of a duo must qualify.",
-        "ja": "個人は市民・永住者・Protected Personが対象です。グループは主要メンバーの半数以上、2人組は2人とも対象資格を持つ必要があります。"
+        "fr": "Les individus doivent avoir au moins 18 ans et être citoyens canadiens, résidents permanents, personnes protégées ou personnes des Premières Nations, inuites ou métisses du territoire aujourd’hui appelé Canada. Un groupe doit compter au moins la moitié de membres principaux admissibles; les deux membres d’un duo doivent l’être.",
+        "en": "Individuals must be at least 18 and be Canadian citizens, permanent residents, protected persons, or First Nations, Inuit or Métis persons from the land now known as Canada. At least half of a group’s core members must qualify; both members of a duo must qualify.",
+        "ja": "個人は18歳以上で、カナダ市民・永住者・Protected Person、または現在カナダと呼ばれる土地のファースト・ネーションズ／イヌイット／メティスの人が対象です。グループは主要メンバーの半数以上、2人組は2人とも対象資格を持つ必要があります。"
       },
       "sourceUrl": "https://canadacouncil.ca/funding/resources/profiles",
-      "verifiedAt": "2026-07-22"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://canadacouncil.ca/funding/grants/arts-across-canada-and-abroad",
-    "verifiedAt": "2026-07-22"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "cca-representation",
     "deadlineDate": null,
-    "nextCheckDate": "2026-09-20",
+    "nextCheckDate": "2027-03-24",
     "name": "Canada Council — Representation and Promotion",
     "funder": "Canada Council for the Arts",
     "profiles": ["organization"],
@@ -175,22 +175,22 @@
     },
     "coverage": ["travel", "promotion", "market"],
     "cashflow": {
-      "fr": "Délai de réponse habituel d’environ 4 mois",
-      "en": "Typical decision time is about 4 months",
-      "ja": "通常、審査結果まで約4か月"
+      "fr": "Réponse habituellement dans les 4 mois",
+      "en": "Decision usually within 4 months",
+      "ja": "通常、申請から4か月以内に結果通知"
     },
     "eligibility": {
-      "organizationRegisteredInCanada": true,
+      "organizationVerificationRequired": true,
       "note": {
-        "fr": "Ce volet exige un profil d’organisme admissible constitué ou enregistré au Canada; il n’est pas accessible avec un profil individuel.",
-        "en": "This component requires an eligible organization profile incorporated or registered in Canada; individual profiles cannot apply.",
-        "ja": "対象となる団体プロフィールを持ち、カナダで法人化または登録されている必要があります。個人プロフィールでは申請できません。"
+        "fr": "Réservé aux organismes de diffusion ou de soutien et aux entreprises de liaison culturelle au Canada, aux groupes de soutien aux arts non constitués en société, aux groupes et organismes des Premières Nations, inuits ou métis, et aux festivals établis à l’étranger. Les profils « artiste », « groupe artistique » et « organisme artistique » (compagnie) n’y ont pas accès.",
+        "en": "For presenting or supporting organizations and business cultural connectors in Canada, unincorporated arts supporting groups, First Nations, Inuit or Métis groups and organizations, and festivals based outside Canada. Artist, artistic-group and artistic-organization (company) profiles cannot apply.",
+        "ja": "対象は、カナダの主催団体・支援団体・文化をつなぐ企業、法人でないアーツ支援グループ、ファースト・ネーションズ／イヌイット／メティスのグループと団体、国外の芸術祭です。アーティスト個人、アーティストグループ、作品をつくる団体（カンパニー）の区分では申請できません。"
       },
       "sourceUrl": "https://canadacouncil.ca/funding/resources/profiles",
-      "verifiedAt": "2026-07-20"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://canadacouncil.ca/funding/grants/arts-across-canada-and-abroad",
-    "verifiedAt": "2026-07-20"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "cca-touring",
@@ -351,7 +351,7 @@
   {
     "id": "oac-market-travel",
     "deadlineDate": null,
-    "nextCheckDate": "2026-10-15",
+    "nextCheckDate": "2027-03-29",
     "name": "Ontario Arts Council — Market Development Travel",
     "funder": "Ontario Arts Council",
     "profiles": ["artist", "collective", "organization"],
@@ -360,10 +360,10 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "Programme 2026–2027 fermé", "en": "2026–27 program closed", "ja": "2026–27年度は募集終了" },
-    "amount": { "fr": "Forfait de 1 000 $ à 2 000 $ selon la destination", "en": "Fixed $1,000–$2,000 depending on destination", "ja": "行き先に応じて1,000〜2,000カナダドルの定額" },
+    "deadline": { "fr": "Programme terminé; remplacé en 2027 par un nouveau fonds (dépôts d’avril au 15 décembre 2027, 13 h, heure de l’Est, ou jusqu’à épuisement du budget)", "en": "Program ended; replaced in 2027 by a new fund (applications April to December 15, 2027, 1 p.m. ET, or until the budget is spent)", "ja": "この制度は終了。2027年から後継の助成へ移行（受付は2027年4月〜12月15日13時・東部時間、または予算終了まで）" },
+    "amount": { "fr": "Nouveau fonds : 1 000 $ à 2 000 $ pour un déplacement lié au développement de marchés", "en": "New fund: $1,000–$2,000 for market development travel", "ja": "後継制度では、市場開拓を目的とする移動に1,000〜2,000カナダドル" },
     "coverage": ["travel", "market", "promotion"],
-    "cashflow": { "fr": "Déplacement d’au moins 100 km pour rencontrer un diffuseur ou un contact de marché", "en": "Travel at least 100 km to meet a presenter or market contact", "ja": "主催者・市場関係者との面談を目的とする100km以上の移動が対象" },
+    "cashflow": { "fr": "Critères détaillés du nouveau fonds en préparation; informations finales prévues d’ici avril 2027", "en": "Detailed rules for the new fund are being prepared; final information is expected by April 2027", "ja": "後継制度の詳しい条件は準備中。2027年4月までに公表される見込み" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "permanent_pending"],
       "representativeStatuses": ["citizen", "permanent", "permanent_pending"],
@@ -372,15 +372,15 @@
       "organizationRegisteredInCanada": true,
       "organizationVerificationRequired": true,
       "note": {
-        "fr": "Le programme est actuellement fermé. Les critères généraux de projet de l’OAC s’appliquent aux individus, groupes et organismes ontariens.",
-        "en": "The program is currently closed. OAC project-program rules apply to Ontario individuals, groups and organizations.",
-        "ja": "現在は募集終了です。オンタリオ州の個人・グループ・団体にOACのプロジェクト助成共通条件が適用されます。"
+        "fr": "Ce programme n’accepte plus de demandes; le nouveau fonds s’appelle Ontario Arts Career and Organizational Development Fund. En général, l’OAC exige que les individus, groupes et organismes soient établis en Ontario; vérifiez les critères du nouveau fonds à sa publication.",
+        "en": "This program no longer accepts applications; the new fund is the Ontario Arts Career and Organizational Development Fund. OAC generally requires individuals, groups and organizations to be based in Ontario; check the new fund’s criteria once they are published.",
+        "ja": "この制度は申請の受付を終えました。後継はOntario Arts Career and Organizational Development Fundです。OACの助成は一般に、オンタリオ州を拠点とする個人・グループ・団体が対象です。詳しい条件は公表後に確認してください。"
       },
-      "sourceUrl": "https://www.arts.on.ca/grants/general-granting-information/guide-to-project-programs",
-      "verifiedAt": "2026-09-04"
+      "sourceUrl": "https://www.arts.on.ca/grants/grant-programs/ontario-arts-career-and-organizational-development-fund/",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.arts.on.ca/grants/market-development-travel",
-    "verifiedAt": "2026-09-04"
+    "sourceUrl": "https://www.arts.on.ca/grants/grant-programs/ontario-arts-career-and-organizational-development-fund/",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "tac-music",
@@ -416,8 +416,8 @@
   },
   {
     "id": "tac-newcomer-mentorship",
-    "deadlineDate": "2026-04-13",
-    "nextCheckDate": "2026-12-01",
+    "deadlineDate": "2027-04-12",
+    "nextCheckDate": "2027-03-12",
     "name": "Toronto Arts Council — Newcomer & Refugee Artist Mentorship",
     "funder": "Toronto Arts Council",
     "profiles": ["artist"],
@@ -425,26 +425,25 @@
     "disciplines": ["all"],
     "purpose": "career_support",
     "kind": "grant",
-    "availability": "closed",
-    "deadline": { "fr": "Échéance 2026 passée (13 avril)", "en": "2026 deadline passed (April 13)", "ja": "2026年締切（4月13日）は終了" },
-    "amount": { "fr": "15 000 $ : 7 500 $ à l’artiste nouvel arrivant et 7 500 $ au mentor", "en": "$15,000: $7,500 to the newcomer artist and $7,500 to the mentor", "ja": "総額1万5,000カナダドル（新人アーティストとメンターに各7,500）" },
+    "deadline": { "fr": "Prochaine échéance : 12 avril 2027, 23 h 59; dépôt ouvert 2 à 3 mois avant", "en": "Next deadline: April 12, 2027, 11:59 p.m.; applications open 2–3 months before", "ja": "次回締切：2027年4月12日23:59。申請の受付開始は締切の2〜3か月前" },
+    "amount": { "fr": "15 000 $ : 7 500 $ à l’artiste nouvel arrivant et 7 500 $ au mentor", "en": "$15,000: $7,500 to the newcomer artist and $7,500 to the mentor", "ja": "総額1万5,000カナダドル（カナダに来て間もないアーティストとメンターに各7,500）" },
     "coverage": ["mentorship", "creation", "fees"],
-    "cashflow": { "fr": "Dépôt par l’artiste nouvel arrivant avec un mentor comme codemandeur", "en": "Submitted by the newcomer artist with a mentor as co-applicant", "ja": "新人アーティストが申請し、メンターを共同申請者とする" },
+    "cashflow": { "fr": "Dépôt par l’artiste nouvel arrivant avec un mentor comme codemandeur; réponse dans les 2 mois suivant l’échéance", "en": "Submitted by the newcomer artist with a mentor as co-applicant; notification within 2 months of the deadline", "ja": "カナダに来て間もないアーティストが申請し、メンターを共同申請者とする。結果は締切から2か月以内に通知" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work"],
       "sinRequired": true,
-      "arrivalOnOrAfter": "2019-01-01",
+      "arrivalOnOrAfter": "2020-01-01",
       "ageRange": { "min": 18 },
       "note": {
-        "fr": "L’artiste nouvel arrivant doit résider actuellement à Toronto, être arrivé au Canada après le 1er janvier 2019, être autorisé à travailler et avoir un NAS. La règle générale d’un an à Toronto ne s’applique pas à l’artiste nouvel arrivant.",
-        "en": "The newcomer artist must currently live in Toronto, have arrived after January 1, 2019, be legally able to work and have a SIN. The general one-year Toronto rule does not apply to the newcomer artist.",
-        "ja": "トロント市に現在居住し、2019年1月1日以降にカナダへ到着、合法的に就労でき、SINを持つ新人アーティストが対象です。新人側には通常のトロント1年居住要件は適用されません。"
+        "fr": "L’artiste nouvel arrivant doit résider actuellement à Toronto, être arrivé au Canada après le 1er janvier 2020, avoir un NAS et être autorisé à travailler pendant tout le mentorat (la page officielle exige un permis de travail valide); il ne doit pas avoir déjà reçu cette subvention. La règle d’un an de résidence à Toronto s’applique au mentor, non à l’artiste nouvel arrivant.",
+        "en": "The newcomer artist must currently live in Toronto, have arrived in Canada after January 1, 2020, have a SIN and be legally able to work for the whole mentorship (the official page asks for a valid work permit), and must not have received this grant before. The one-year Toronto residency rule applies to the mentor, not to the newcomer artist.",
+        "ja": "トロント市に現在居住し、2020年1月1日より後にカナダへ到着したアーティストが対象です。SINを持ち、メンタリング期間を通じて合法的に就労できることが必要です（公式ページは有効な就労許可を求めています）。過去にこの助成を受けた人は申請できません。トロントに1年以上居住する条件は、本人ではなくメンターに適用されます。"
       },
       "sourceUrl": "https://torontoartscouncil.org/grants/newcomer-and-refugee-artist-mentorship/",
-      "verifiedAt": "2026-07-20"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://torontoartscouncil.org/grants/newcomer-and-refugee-artist-mentorship/",
-    "verifiedAt": "2026-07-20"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "artworks-to-newcomer",
@@ -513,7 +512,7 @@
   {
     "id": "ottawa-youth-culture",
     "deadlineDate": "2026-05-06",
-    "nextCheckDate": "2026-12-01",
+    "nextCheckDate": "2027-03-01",
     "name": "City of Ottawa — Youth in Culture Program",
     "funder": "City of Ottawa",
     "profiles": ["artist"],
@@ -522,24 +521,24 @@
     "purpose": "career_support",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "Échéance 2026 passée (6 mai)", "en": "2026 deadline passed (May 6)", "ja": "2026年締切（5月6日）は終了" },
+    "deadline": { "fr": "Échéance du 6 mai 2026 passée; date de 2027 non publiée", "en": "May 6, 2026 deadline passed; 2027 date not published", "ja": "2026年5月6日締切（受付終了）。2027年の日程は未公表" },
     "amount": { "fr": "Jusqu’à 2 000 $", "en": "Up to $2,000", "ja": "最大2,000カナダドル" },
     "coverage": ["training", "mentorship", "travel", "stay"],
-    "cashflow": { "fr": "Formation, mentorat, conférence ou résidence pour les 18 à 30 ans", "en": "Training, mentorship, conference or residency for ages 18–30", "ja": "18〜30歳の研修、メンタリング、会議、レジデンス参加を支援" },
+    "cashflow": { "fr": "Formation, mentorat, conférence ou résidence pour les 18 à 30 ans; création et production non admissibles", "en": "Training, mentorship, conference or residency for ages 18–30; creation and production are not eligible", "ja": "18〜30歳の研修、メンタリング、会議、レジデンス参加を支援。創作・制作は対象外" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending"],
       "verificationStatuses": ["temporary_work", "temporary_no_work"],
       "ageRange": { "min": 18, "max": 30 },
       "note": {
-        "fr": "Résidence actuelle à Ottawa et âge de 18 à 30 ans. La page publiée ne précise pas de statut d’immigration; les statuts temporaires doivent être confirmés auprès du programme.",
-        "en": "Current Ottawa residence and age 18–30. The published page does not specify immigration status, so temporary statuses need confirmation from the program.",
-        "ja": "オタワ市に現在居住する18〜30歳が対象です。公開ページに在留資格の指定がないため、一時滞在者は制度担当への確認が必要です。"
+        "fr": "Il faut avoir de 18 à 30 ans et soit résider à Ottawa, soit être Algonquin Anishinabe et vivre à moins de 150 km de la ville. Les groupes et organismes ne sont pas admissibles, ni les personnes ayant déjà reçu cette aide trois fois. La page publiée ne précise pas de statut d’immigration; les statuts temporaires doivent être confirmés auprès du programme.",
+        "en": "Applicants must be 18–30 and either live in Ottawa or be Anishinabe Algonquin living within 150 km of the city. Groups and organizations are not eligible, nor are people who have already received this support three times. The published page does not specify immigration status, so temporary statuses need confirmation from the program.",
+        "ja": "18〜30歳で、オタワ市に居住する人、または市から150km以内に住むアニシナベ・アルゴンキンの人が対象です。グループ・団体と、この支援をすでに3回受けた人は対象外です。公開ページに在留資格の指定がないため、一時滞在者は制度担当への確認が必要です。"
       },
       "sourceUrl": "https://ottawa.ca/en/arts-heritage-and-events/funding-calls-and-opportunities/cultural-funding/youth-culture-program/program-information",
-      "verifiedAt": "2026-07-20"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://ottawa.ca/en/arts-heritage-and-events/funding-calls-and-opportunities/cultural-funding/youth-culture-program/program-information",
-    "verifiedAt": "2026-07-20"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "quebec-city-le-levier",
@@ -666,8 +665,8 @@
   },
   {
     "id": "en-piste-personalized-training-2026",
-    "deadlineDate": "2026-07-12",
-    "nextCheckDate": "2026-10-01",
+    "deadlineDate": "2026-11-29",
+    "nextCheckDate": "2027-03-01",
     "name": "En Piste — Formation individualisée / sur mesure",
     "funder": "En Piste",
     "profiles": ["artist", "collective"],
@@ -677,9 +676,9 @@
     "kind": "paid_program",
     "availability": "closed",
     "deadline": {
-      "fr": "Le cycle automne 2026 a fermé le 12 juillet; prochaine fenêtre non annoncée",
-      "en": "The fall 2026 cycle closed July 12; the next window is not announced",
-      "ja": "2026年秋期は7月12日締切で終了。次回募集は未発表"
+      "fr": "Cycle d’hiver 2027 (formations du 4 janvier au 31 mars) clos le 29 novembre 2026; prochain appel non publié",
+      "en": "Winter 2027 cycle (training January 4–March 31) closed November 29, 2026; next call not published",
+      "ja": "2027年冬期（1月4日〜3月31日の研修）は2026年11月29日締切（受付終了）。次回募集は未公表"
     },
     "amount": {
       "fr": "85 % des frais de formation couverts; participation de 15 %, taux maximal du formateur de 90 $/h",
@@ -703,20 +702,20 @@
       ],
       "professionalPracticeVerificationRequired": true,
       "note": {
-        "fr": "Compétences-Carrières vise les professionnel·les du cirque et Soutien à l’entraînement les artistes de cirque. La session 2026 devait avoir lieu à Montréal ou en ligne. L’adhésion professionnelle d’En Piste accepte notamment les titulaires d’un permis de travail, mais la page du programme ne publie pas toutes les règles de statut ou de résidence: confirmation requise avant candidature.",
-        "en": "Compétences-Carrières is for circus professionals and Soutien à l’entraînement for circus artists. The 2026 session had to take place in Montréal or online. En Piste professional membership can include work-permit holders, but the program page does not publish every status or residence rule, so confirmation is required before applying.",
-        "ja": "Compétences-Carrièresはサーカス業界のプロ、Soutien à l’entraînementはサーカスアーティスト向けです。2026年期はモントリオールまたはオンライン実施。En Pisteのプロ会員は就労許可保持者も加入できますが、制度ページに在留資格・居住条件の全要件がないため応募前確認が必要です。"
+        "fr": "Réservé aux membres individuels d’En Piste en règle. Compétences-Carrières vise les professionnel·les du cirque et Soutien à l’entraînement les artistes de cirque; les formations de l’hiver 2027 ont lieu à Montréal ou en ligne. L’adhésion professionnelle d’En Piste accepte notamment les titulaires d’un permis de travail, mais la page du programme ne publie pas toutes les règles de statut ou de résidence: confirmation requise avant candidature.",
+        "en": "For individual En Piste members in good standing. Compétences-Carrières is for circus professionals and Soutien à l’entraînement for circus artists; winter 2027 training takes place in Montréal or online. En Piste professional membership can include work-permit holders, but the program page does not publish every status or residence rule, so confirmation is required before applying.",
+        "ja": "会費などに滞りのないEn Pisteの個人会員が対象です。Compétences-Carrièresはサーカス業界のプロ、Soutien à l’entraînementはサーカスアーティスト向けで、2027年冬期の研修はモントリオールまたはオンラインで行います。就労許可を持つ人もEn Pisteのプロ会員になれますが、制度のページに在留資格・居住条件がすべて書かれてはいないため、応募前に確認が必要です。"
       },
       "sourceUrl": "https://enpiste.qc.ca/en/programme/personalized-training/",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://enpiste.qc.ca/en/formation/personalized-training/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "en-piste-mon-premier-rideau",
-    "deadlineDate": null,
-    "nextCheckDate": "2026-10-01",
+    "deadlineDate": "2026-10-12",
+    "nextCheckDate": "2027-09-01",
     "name": "En Piste — Mon premier RIDEAU",
     "funder": "En Piste / Caisse de la Culture",
     "profiles": ["artist"],
@@ -726,34 +725,34 @@
     "kind": "paid_program",
     "availability": "closed",
     "deadline": {
-      "fr": "Le cycle 2026 est fermé; programme récurrent, prochaine édition non annoncée",
-      "en": "The 2026 cycle is closed; recurring program, next edition not announced",
-      "ja": "2026年期は終了。継続プログラムですが次回募集は未発表"
+      "fr": "Édition 2027 (RIDEAU, 16 au 18 février 2027) close le 12 octobre 2026; prochain appel non publié",
+      "en": "2027 edition (RIDEAU, February 16–18, 2027) closed October 12, 2026; next call not published",
+      "ja": "2027年版（RIDEAUは2027年2月16〜18日）は2026年10月12日締切（受付終了）。次回募集は未公表"
     },
     "amount": {
-      "fr": "Accès à RIDEAU, 3 nuits d’hébergement hors Québec, déplacement au Québec, indemnité de 3 jours, accompagnement et formation",
-      "en": "RIDEAU access, 3 nights of accommodation for participants from outside Québec City, Québec travel, 3-day per diem, support and training",
-      "ja": "RIDEAU参加費、ケベック・シティ外からの参加者の3泊、州内移動費、3日分の日当、伴走・研修"
+      "fr": "Accès à RIDEAU, 3 nuits d’hébergement (personnes de l’extérieur de la ville de Québec), déplacement au Québec, accompagnement et formation",
+      "en": "RIDEAU access, 3 nights of accommodation for participants from outside Québec City, travel within Québec, support and training",
+      "ja": "RIDEAU参加費、ケベック・シティ外からの参加者の3泊、州内移動費、伴走・研修"
     },
-    "coverage": ["travel", "stay", "fees", "training"],
+    "coverage": ["travel", "stay", "training"],
     "cashflow": {
-      "fr": "Soutien en nature et prise en charge logistique pour trois participant·es; le calendrier de versement des déplacements et indemnités n’était pas précisé",
-      "en": "In-kind and logistical support for three participants; the timing of travel and per-diem payments was not published",
-      "ja": "3名への現物・運営支援。移動費・日当の支給時期は公開要項に記載なし"
+      "fr": "Soutien en nature et prise en charge logistique pour trois participant·es; l’appel ne mentionne plus d’indemnité quotidienne et ne précise pas quand les déplacements sont payés",
+      "en": "In-kind and logistical support for three participants; the call no longer mentions a per diem and does not say when travel is paid",
+      "ja": "3名への現物・運営支援。日当の記載はなくなり、移動費の支給時期も記載なし"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "temporary_work"],
       "professionalPracticeVerificationRequired": true,
       "note": {
-        "fr": "Il faut être membre d’En Piste, artiste émergent·e en cirque au Québec, participer à RIDEAU pour la première fois, préparer un spectacle sans agent et ne pas faire partie de la sélection officielle. Les conditions d’adhésion professionnelle d’En Piste acceptent les citoyen·nes, résident·es permanent·es et titulaires d’un permis de travail; c’est donc une piste concrète pour une personne non citoyenne avec permis de travail, sous réserve de l’admission comme membre.",
-        "en": "Applicants must be En Piste members, emerging circus artists in Québec, first-time RIDEAU participants, developing a show without an agent, and outside the official selection. En Piste professional membership accepts citizens, permanent residents and work-permit holders, making this a concrete route for a non-citizen with a work permit, subject to membership approval.",
-        "ja": "En Piste会員で、ケベックの若手サーカスアーティスト、RIDEAU初参加、エージェントなしで作品をツアー準備中、公式選考外であることが条件です。En Pisteのプロ会員は市民・永住者・就労許可保持者を受け入れるため、会員審査を前提に、非市民の就労許可保持者にも具体的な可能性があります。"
+        "fr": "Il faut être membre d’En Piste, artiste émergent·e en cirque au Québec, participer à RIDEAU pour la première fois, avoir ou créer un spectacle destiné à la tournée (en 2028 selon l’appel français, en 2027 selon l’appel anglais) sans agent, et ne pas faire partie de la sélection officielle. L’adhésion professionnelle d’En Piste accepte les citoyen·nes, résident·es permanent·es et titulaires d’un permis de travail; c’est donc une piste concrète pour une personne non citoyenne avec permis de travail, sous réserve de l’admission comme membre.",
+        "en": "Applicants must be En Piste members, emerging circus artists in Québec, first-time RIDEAU participants, with a show ready or in creation for touring (in 2028 according to the French call, 2027 according to the English one), without an agent, and outside the official selection. En Piste professional membership accepts citizens, permanent residents and work-permit holders, making this a concrete route for a non-citizen with a work permit, subject to membership approval.",
+        "ja": "En Piste会員で、ケベックのキャリア初期のサーカスアーティスト、RIDEAU初参加、エージェントなしでツアー用の作品を持つか創作中（ツアーの年は仏語の募集では2028年、英語の募集では2027年）、公式選考外であることが条件です。En Pisteのプロ会員は市民・永住者・就労許可保持者を受け入れるため、会員審査を前提に、非市民の就労許可保持者にも具体的な可能性があります。"
       },
-      "sourceUrl": "https://enpiste.qc.ca/en/call-for-projects-mon-premier-rideau-2026/",
-      "verifiedAt": "2026-07-21"
+      "sourceUrl": "https://enpiste.qc.ca/en/call-for-projects-mon-premier-rideau/",
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://enpiste.qc.ca/en/projet-recurrent/call-for-projects/",
-    "verifiedAt": "2026-07-21"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "bcac-circulation-touring-individuals-2026",
@@ -1295,50 +1294,53 @@
   },
   {
     "id": "artsnl-professional-projects-2026",
-    "deadlineDate": null,
-    "nextCheckDate": "2026-09-15",
+    "deadlineDate": "2027-03-15",
+    "nextCheckDate": "2027-02-15",
     "name": "ArtsNL — Professional Project Grants Program",
     "funder": "Newfoundland and Labrador Arts Council / ArtsNL",
-    "profiles": ["artist"],
+    "profiles": ["artist", "collective", "organization"],
     "residencies": ["newfoundland_labrador"],
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": {
-      "fr": "Deux dates limites par année, au printemps et à l’automne; dates exactes à confirmer",
-      "en": "Two deadlines each year, spring and fall; confirm the exact dates",
-      "ja": "年2回、春・秋締切。正確な日付は現行要項で要確認"
+      "fr": "Prochaine échéance : 15 mars 2027, 23 h 59 (projets débutant à partir du 15 mai); puis 15 septembre 2027 (à partir du 15 novembre)",
+      "en": "Next deadline: March 15, 2027, 11:59 p.m. (projects starting May 15 or later); then September 15, 2027 (starting November 15 or later)",
+      "ja": "次回締切：2027年3月15日23:59（5月15日以降に始まる企画）。その後は9月15日（11月15日以降に始まる企画）"
     },
     "amount": {
-      "fr": "Plafond non indiqué dans le plan officiel 2026–2029; confirmer le guide actuel",
-      "en": "Maximum not stated in the official 2026–2029 plan; confirm the current guide",
-      "ja": "公式2026–2029事業計画に上限額の記載なし。現行要項で要確認"
+      "fr": "Jusqu’à 6 000 $ avec moins de 3 ans de pratique professionnelle, sinon jusqu’à 15 000 $",
+      "en": "Up to $6,000 with under 3 years of professional practice, otherwise up to $15,000",
+      "ja": "プロ歴3年未満は最大6,000カナダドル、それ以上は最大15,000カナダドル"
     },
     "coverage": ["creation", "production", "travel", "training", "research"],
     "cashflow": {
-      "fr": "Création, présentation, administration, déplacement et développement professionnel sont confirmés; calendrier de versement à vérifier",
-      "en": "Creation, presentation, administration, travel and professional development are confirmed; verify the payment schedule",
-      "ja": "創作、発表、運営、渡航、専門能力開発が対象。支払時期は要確認"
+      "fr": "Réponse habituellement dans les 10 à 12 semaines suivant l’échéance; un projet retenu reçoit au moins 75 % du montant demandé. Date de versement non précisée",
+      "en": "Results usually within 10–12 weeks of the deadline; a successful project receives at least 75% of the amount requested. Payment date not stated",
+      "ja": "結果は通常、締切から10〜12週間以内。採択されると申請額の75％以上を支給。支払時期は記載なし"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "professionalPracticeVerificationRequired": true,
+      "organizationVerificationRequired": true,
+      "minimumProvinceMonths": 12,
+      "representativeStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "note": {
-        "fr": "Le plan officiel confirme le programme et ses activités, mais pas le statut d’immigration, la durée de résidence, le plafond ni les dates exactes. Ces quatre points doivent être vérifiés dans le guide de la session en cours.",
-        "en": "The official plan confirms the program and eligible activity areas, but not immigration status, residence duration, maximum or exact deadlines. Verify all four in the current intake guide.",
-        "ja": "公式事業計画で制度と対象活動は確認できますが、在留資格、居住期間、上限額、正確な締切は確認できません。現行募集要項で4点すべての確認が必要です。"
+        "fr": "Il faut résider à Terre-Neuve-et-Labrador depuis au moins 12 mois consécutifs et avoir au moins 18 ans ou un statut postsecondaire. Artistes, collaborations, groupes et organismes sans but lucratif fonctionnant par projets peuvent déposer une demande par échéance. Le statut d’immigration n’est pas précisé et doit être confirmé.",
+        "en": "Applicants must have lived in Newfoundland and Labrador for at least 12 consecutive months and be 18 or older or hold post-secondary standing. Artists, collaborations, groups and project-based non-profits may submit one application per deadline. Immigration status is not specified and must be confirmed.",
+        "ja": "ニューファンドランド・ラブラドール州に連続12か月以上居住し、18歳以上または高等教育の課程にあることが必要です。個人、共同制作、グループ、企画単位で活動する非営利団体が、締切ごとに1件申請できます。在留資格は明記されていないため確認が必要です。"
       },
-      "sourceUrl": "https://www.gov.nl.ca/tcar/files/NewfoundlandandLabradorArtsCouncil2026-29BusinessPlan.pdf",
-      "verifiedAt": "2026-08-19"
+      "sourceUrl": "https://artsnl.ca/grants/ppgp/",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.gov.nl.ca/tcar/files/NewfoundlandandLabradorArtsCouncil2026-29BusinessPlan.pdf",
-    "verifiedAt": "2026-08-19"
+    "sourceUrl": "https://artsnl.ca/grants/ppgp/",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "artsnl-professional-travel-2026",
     "deadlineDate": null,
-    "nextCheckDate": "2026-12-01",
+    "nextCheckDate": "2027-04-05",
     "name": "ArtsNL — Professional Artists’ Travel Fund",
     "funder": "Newfoundland and Labrador Arts Council / ArtsNL",
     "profiles": ["artist", "collective"],
@@ -1348,40 +1350,41 @@
     "kind": "grant",
     "deadline": {
       "fr": "En continu, premier arrivé premier servi; demande recommandée au moins 4 semaines avant le départ",
-      "en": "Rolling, first-come first-served; apply at least 4 weeks before departure",
+      "en": "Rolling, first-come first-served; applying at least 4 weeks before departure is recommended",
       "ja": "通年・先着順で受付。出発の最低4週間前の申請を推奨"
     },
     "amount": {
-      "fr": "Aucun plafond fixe publié; budget total 2025–26 de 190 000 $, les demandes supérieures à 4 000 $ font l’objet d’un examen plus approfondi",
-      "en": "No fixed per-applicant cap published; 2025–26 total program budget $190,000, requests above $4,000 face closer review",
-      "ja": "個別の上限額の明記なし。2025–26年度の総予算190,000カナダドル。申請額が4,000ドルを超えると審査が厳しくなる"
+      "fr": "Plafonds temporairement assouplis; les demandes de plus de 4 000 $ sont examinées de près et l’aide peut être partielle",
+      "en": "Caps temporarily relaxed; requests above $4,000 are reviewed closely and may be funded only in part",
+      "ja": "上限は一時的に緩和中。4,000カナダドルを超える申請は慎重に審査され、一部だけの支給になる場合あり"
     },
     "coverage": ["travel", "stay"],
     "cashflow": {
-      "fr": "Pour une invitation imprévue améliorant la carrière; calendrier de décision et de paiement à vérifier",
-      "en": "For an unexpected invited opportunity that advances a career; verify decision and payment timing",
-      "ja": "キャリア向上につながる予期しなかった招待案件向け。結果・支払時期は要確認"
+      "fr": "Pour une invitation imprévue qui fait avancer la carrière; un courriel confirme en 2 jours ouvrables que le dossier est complet, délais de décision et de versement non précisés",
+      "en": "For an unexpected invitation that advances a career; an email within 2 business days confirms the application is complete, decision and payment timing not stated",
+      "ja": "キャリア向上につながる予期しなかった招待が対象。書類がそろったことの確認メールは2営業日以内、結果と支払いの時期は記載なし"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "representativeStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "professionalPracticeVerificationRequired": true,
+      "minimumProvinceMonths": 12,
       "note": {
-        "fr": "Le plan officiel confirme une aide annuelle aux artistes, collaborations et groupes professionnels invités à une occasion imprévue. Le statut, la durée de résidence, le plafond et le délai de dépôt ne sont pas détaillés et restent à confirmer.",
-        "en": "The official plan confirms year-round support for artists, collaborations and professional groups invited to an unexpected opportunity. Status, residence duration, maximum and application lead time remain to be confirmed.",
-        "ja": "公式事業計画で、予期しなかった招待を受けたアーティスト、共同制作、プロ団体向けの通年支援を確認できます。在留資格、居住期間、上限額、申請期限は現行要項で要確認です。"
+        "fr": "Il faut résider à Terre-Neuve-et-Labrador depuis au moins 12 mois consécutifs et avoir au moins 18 ans ou un statut postsecondaire. Les étudiant·es à temps plein et les organismes artistiques ne sont pas admissibles. Le statut d’immigration n’est pas précisé et doit être confirmé.",
+        "en": "Applicants must have lived in Newfoundland and Labrador for at least 12 consecutive months and be 18 or older or hold post-secondary standing. Full-time students and arts organizations are not eligible. Immigration status is not specified and must be confirmed.",
+        "ja": "ニューファンドランド・ラブラドール州に連続12か月以上居住し、18歳以上または高等教育の課程にあることが必要です。フルタイムの学生と芸術団体は対象外です。在留資格は明記されていないため確認が必要です。"
       },
-      "sourceUrl": "https://artsnl.ca/grants/professional-artists-travel-fund",
-      "verifiedAt": "2026-09-04"
+      "sourceUrl": "https://artsnl.ca/grants/patf/",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://artsnl.ca/grants/professional-artists-travel-fund",
-    "verifiedAt": "2026-09-04"
+    "sourceUrl": "https://artsnl.ca/grants/patf/",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "yukon-express-microgrant-2026",
     "deadlineDate": null,
-    "nextCheckDate": "2026-11-15",
+    "nextCheckDate": "2027-03-24",
     "name": "Yukon — Express Micro-grant",
     "funder": "Government of Yukon — Arts Section",
     "profiles": ["artist", "collective", "organization"],
@@ -1401,7 +1404,7 @@
     },
     "coverage": ["research", "creation", "production", "promotion", "travel", "training"],
     "cashflow": {
-      "fr": "Décision écrite dans les 5 jours ouvrables pour le palier 1 ou 10 jours pour le palier 2",
+      "fr": "Décision écrite dans les 5 jours ouvrables pour le palier 1 ou 10 jours ouvrables pour le palier 2",
       "en": "Written decision within 5 working days for Tier 1 or 10 working days for Tier 2",
       "ja": "Tier 1は5営業日以内、Tier 2は10営業日以内に書面で結果通知"
     },
@@ -1418,10 +1421,10 @@
         "ja": "個人は16歳以上のカナダ市民または永住者で、ユーコンに連続1年間居住していること。コレクティブは75％以上のメンバーが居住条件を満たすこと。団体・企業・政府には区分別の条件があります。"
       },
       "sourceUrl": "https://yukon.ca/en/arts-and-culture/programs-and-funding/apply-small-grant-funding-your-creative-or-cultural-project",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://yukon.ca/en/arts-and-culture/programs-and-funding/apply-small-grant-funding-your-creative-or-cultural-project",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "yukon-advanced-artist-award-2026",
@@ -1514,7 +1517,7 @@
   {
     "id": "nwt-small-arts-project-fund-2026",
     "deadlineDate": null,
-    "nextCheckDate": "2026-12-01",
+    "nextCheckDate": "2027-03-01",
     "name": "Northwest Territories — Small Arts Project Fund",
     "funder": "Government of the Northwest Territories — Industry, Tourism and Investment",
     "profiles": ["artist", "collective", "organization"],
@@ -1534,9 +1537,9 @@
     },
     "coverage": ["creation", "production", "training", "research", "fees"],
     "cashflow": {
-      "fr": "Premier arrivé, premier évalué; la page officielle ne précise pas le délai de décision ou de versement",
-      "en": "Assessed first-come, first-served; the official page does not state a decision or payment timeline",
-      "ja": "先着順で審査。公式ページに結果通知・支払時期の明記はありません"
+      "fr": "Premier arrivé, premier évalué; réponse dans les 15 jours ouvrables suivant l’examen d’un dossier complet, versement 14 à 30 jours après réception de l’entente signée",
+      "en": "Assessed first-come, first-served; decision within 15 business days of the review of a complete application, payment 14–30 days after the signed agreement is received",
+      "ja": "先着順で審査。書類がそろった申請の審査から15営業日以内に結果通知、署名済み契約書の受領後14〜30日で支払い"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
@@ -1545,15 +1548,15 @@
       "minimumProvinceMonths": 6,
       "organizationVerificationRequired": true,
       "note": {
-        "fr": "Les individus doivent résider aux TNO depuis au moins six mois et y vivre au moment de la demande. Les organismes doivent être inscrits au registre des sociétés des TNO et en règle. Le statut d’immigration n’est pas précisé et doit être confirmé.",
-        "en": "Individuals must have lived in the NWT for at least six months and be living there when applying. Organizations must be registered with NWT Corporate Registries and in good standing. Immigration status is not specified and must be confirmed.",
-        "ja": "個人は申請前にノースウエスト準州へ6か月以上居住し、申請時点でも居住していることが必要です。団体は同準州の法人登録と良好な登録状態が必要です。在留資格は明記されていないため確認が必要です。"
+        "fr": "Les individus doivent résider aux TNO depuis au moins six mois et y vivre au moment de la demande. Les organismes doivent être inscrits au registre des sociétés des TNO et en règle. Un seul projet peut être financé à la fois. Le statut d’immigration n’est pas précisé et doit être confirmé.",
+        "en": "Individuals must have lived in the NWT for at least six months and be living there when applying. Organizations must be registered with NWT Corporate Registries and in good standing. Only one project can be funded at a time. Immigration status is not specified and must be confirmed.",
+        "ja": "個人は申請前にノースウエスト準州に6か月以上居住し、申請時点でも居住していることが必要です。団体は同準州で法人登録し、その登録が有効（good standing）であることが必要です。同時に受けられるのは1企画だけです。在留資格は明記されていないため確認が必要です。"
       },
-      "sourceUrl": "https://www.iti.gov.nt.ca/en/services/small-arts-project-fund",
-      "verifiedAt": "2026-09-04"
+      "sourceUrl": "https://gnwt.ca/arts-culture-and-languages/support-artists/arts-project-grant-small",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.iti.gov.nt.ca/en/services/small-arts-project-fund",
-    "verifiedAt": "2026-09-04"
+    "sourceUrl": "https://gnwt.ca/arts-culture-and-languages/support-artists/arts-project-grant-small",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nwt-medium-arts-project-grant-2026",
@@ -1603,7 +1606,7 @@
   {
     "id": "nwt-artist-travel-touring-fund-2026",
     "deadlineDate": null,
-    "nextCheckDate": "2026-12-01",
+    "nextCheckDate": "2027-03-01",
     "name": "Northwest Territories — Artist Travel and Touring Fund",
     "funder": "Government of the Northwest Territories — Industry, Tourism and Investment",
     "profiles": ["artist", "collective"],
@@ -1623,9 +1626,9 @@
     },
     "coverage": ["travel", "stay", "transport", "fees", "promotion", "touring", "recording"],
     "cashflow": {
-      "fr": "Premier arrivé, premier évalué; la demande doit précéder l’activité et les dépenses antérieures au dépôt ne sont pas couvertes",
-      "en": "Assessed first-come, first-served; apply before the activity and costs incurred before submission are not covered",
-      "ja": "先着順で審査。活動前の申請が必要で、申請前に発生した費用は対象外です"
+      "fr": "Réponse dans les 15 jours ouvrables suivant l’examen d’un dossier complet, versement 14 à 30 jours après réception de l’entente signée; dépenses antérieures au dépôt (à l’approbation, selon le guide) non couvertes",
+      "en": "Decision within 15 business days of the review of a complete application, payment 14–30 days after the signed agreement is received; costs before applying (before approval, per the guide) not covered",
+      "ja": "書類がそろった申請の審査から15営業日以内に結果通知、署名済み契約書の受領後14〜30日で支払い。申請前（手引きでは承認前）の費用は対象外"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
@@ -1635,18 +1638,18 @@
       "note": {
         "fr": "Réservé aux artistes individuels et aux groupes ayant vécu aux TNO pendant au moins six mois et y résidant lors du dépôt; les organismes ne sont pas admissibles. Le statut d’immigration n’est pas précisé et doit être confirmé.",
         "en": "For individual artists and groups who have lived in the NWT for at least six months and live there when applying; organizations are not eligible. Immigration status is not specified and must be confirmed.",
-        "ja": "ノースウエスト準州に6か月以上居住し、申請時点でも居住する個人・グループが対象です。団体は対象外。在留資格は明記されていないため確認が必要です。"
+        "ja": "ノースウエスト準州に6か月以上居住し、申請時点でも居住するアーティスト個人と、アーティストのグループが対象です。団体は対象外。在留資格は明記されていないため確認が必要です。"
       },
-      "sourceUrl": "https://www.iti.gov.nt.ca/en/services/artist-travel-and-tour-fund",
-      "verifiedAt": "2026-09-04"
+      "sourceUrl": "https://gnwt.ca/arts-culture-and-languages/support-artists/artist-travel-and-touring-fund",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.iti.gov.nt.ca/en/services/artist-travel-and-tour-fund",
-    "verifiedAt": "2026-09-04"
+    "sourceUrl": "https://gnwt.ca/arts-culture-and-languages/support-artists/artist-travel-and-touring-fund",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nunavut-commissioners-arts-award",
     "deadlineDate": "2025-12-15",
-    "nextCheckDate": "2026-10-01",
+    "nextCheckDate": "2027-03-01",
     "name": "Nunavut Commissioner’s Arts Award",
     "funder": "Office of the Commissioner of Nunavut",
     "profiles": ["artist"],
@@ -1656,9 +1659,9 @@
     "kind": "grant",
     "availability": "closed",
     "deadline": {
-      "fr": "Le cycle 2025 est fermé depuis le 15 décembre 2025; le prochain appel n’est pas annoncé",
-      "en": "The 2025 cycle closed December 15, 2025; the next call has not been announced",
-      "ja": "2025年募集は2025年12月15日に終了。次回募集は未発表"
+      "fr": "Dernier appel clos le 15 décembre 2025; aucun appel 2026 trouvé",
+      "en": "Latest call closed December 15, 2025; no 2026 call found",
+      "ja": "直近の募集は2025年12月15日締切（受付終了）。2026年の募集は見当たらず"
     },
     "amount": {
       "fr": "Prix annuel totalisant 10 000 $; en 2025, deux lauréats ont reçu 5 000 $ chacun",
@@ -1676,20 +1679,20 @@
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "professionalPracticeVerificationRequired": true,
       "note": {
-        "fr": "Le ou la candidate doit résider au Nunavut et avoir apporté une contribution importante et distinguée aux arts sur une longue période. Il s’agit d’une nomination appuyée par trois personnes ou organismes, non d’une auto-candidature. Le dernier appel couvrait les arts visuels, les arts de la scène et la littérature. Le statut d’immigration n’est pas précisé.",
-        "en": "The candidate must be a Nunavut resident with a substantial and distinguished contribution to the arts over a significant period. This is a nomination supported by three people or organizations, not a self-application. The latest call covered visual arts, performing arts and literature. Immigration status is not specified.",
-        "ja": "ヌナブト準州在住で、長期間にわたり芸術へ顕著な貢献をした人が対象です。本人申請ではなく、3名または3団体の推薦が必要です。直近募集は視覚芸術、舞台芸術、文学を対象としていました。在留資格は明記されていません。"
+        "fr": "La personne mise en candidature doit résider au Nunavut et avoir apporté une contribution importante et remarquable aux arts sur une longue période. Il s’agit d’une mise en candidature par une personne, appuyée par deux autres, non d’une auto-candidature. Le dernier appel couvrait les arts visuels, les arts de la scène et la littérature. Le statut d’immigration n’est pas précisé.",
+        "en": "The candidate must be a Nunavut resident with a substantial and distinguished contribution to the arts over a significant period. One person makes the nomination and two others support it; it is not a self-application. The latest call covered visual arts, performing arts and literature. Immigration status is not specified.",
+        "ja": "ヌナブト準州在住で、長期間にわたり芸術へ顕著な貢献をした人が対象です。本人申請ではなく、推薦者1名と、推薦に賛同する人2名が必要です。直近募集は視覚芸術、舞台芸術、文学を対象としていました。在留資格は明記されていません。"
       },
       "sourceUrl": "https://commissioner.gov.nu.ca/en/arts.aspx",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://commissioner.gov.nu.ca/pdf/2025-10%20NR%20%28Commissioner%29%20Commissioner%27s%20Arts%20Award%202025%20-%20ENG.pdf",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nunavut-arts-contributions-2026-27",
-    "deadlineDate": "2026-01-31",
-    "nextCheckDate": "2026-11-30",
+    "deadlineDate": "2027-01-31",
+    "nextCheckDate": "2027-01-15",
     "name": "Nunavut Culture and Heritage — Arts Contributions",
     "funder": "Government of Nunavut — Department of Culture and Heritage",
     "profiles": ["artist", "organization"],
@@ -1697,42 +1700,41 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "availability": "closed",
     "deadline": {
-      "fr": "Le formulaire annuel indique le 31 janvier; le cycle 2026–2027 est fermé et le prochain appel n’est pas publié",
-      "en": "The annual form states January 31; the 2026–27 cycle is closed and the next call is not published",
-      "ja": "年次申請書の締切は1月31日。2026–27年度分は終了し、次回募集は未公表"
+      "fr": "Appel 2027–2028 ouvert; échéance : 31 janvier 2027, 17 h (heure de l’Est)",
+      "en": "2027–28 call open; deadline: January 31, 2027, 5 p.m. ET",
+      "ja": "2027–28年度分を受付中。締切：2027年1月31日17:00（東部時間）"
     },
     "amount": {
-      "fr": "Le budget 2026–2027 réserve 325 000 $ aux contributions Arts; l’ancienne politique plafonnait une demande à 50 000 $, mais le plafond actuel doit être confirmé",
-      "en": "The 2026–27 budget allocates $325,000 to Arts Contributions; the previous policy capped one request at $50,000, but the current cap must be confirmed",
-      "ja": "2026–27年度予算はArts Contributionsに325,000ドルを計上。旧方針では1件最大50,000ドルでしたが、現行上限は要確認"
+      "fr": "Jusqu’à 50 000 $, selon les fonds disponibles",
+      "en": "Up to $50,000, subject to available funding",
+      "ja": "最大50,000カナダドル（予算の範囲内）"
     },
     "coverage": ["creation", "production", "training"],
     "cashflow": {
-      "fr": "L’ancienne politique prévoyait deux versements; les modalités 2026–2027 doivent être confirmées",
-      "en": "The previous policy used two instalments; 2026–27 payment terms must be confirmed",
-      "ja": "旧方針では2回払い。2026–27年度の支給条件は要確認"
+      "fr": "Versement en deux tranches; date de décision non publiée",
+      "en": "Paid in two instalments; decision date not published",
+      "ja": "2回に分けて支払い。結果通知の時期は未公表"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "organizationVerificationRequired": true,
       "note": {
-        "fr": "Le budget 2026–2027 et le formulaire officiel confirment la voie Arts Contributions. L’ancienne politique admettait les particuliers, organismes sans but lucratif et municipalités actifs dans les arts au Nunavut, mais elle a expiré le 31 mars 2026. Les règles actuelles, y compris le statut d’immigration, doivent être confirmées directement.",
-        "en": "The 2026–27 budget and official form confirm the Arts Contributions route. The previous policy accepted individuals, non-profits and municipal corporations involved in the arts in Nunavut, but it expired March 31, 2026. Current rules, including immigration status, require direct confirmation.",
-        "ja": "2026–27年度予算と公式申請書でArts Contributionsの継続枠を確認できます。旧方針ではヌナブトの芸術に関わる個人、非営利団体、自治体が対象でしたが、方針は2026年3月31日に失効しました。在留資格を含む現行条件は直接確認が必要です。"
+        "fr": "Ouvert aux particuliers, organismes sans but lucratif et municipalités pour des activités artistiques au Nunavut. Le statut d’immigration n’est pas précisé et doit être confirmé auprès du ministère.",
+        "en": "Open to individuals, non-profit organizations and municipal corporations for arts activity in Nunavut. Immigration status is not specified and must be confirmed with the department.",
+        "ja": "ヌナブト準州で芸術活動を行う個人、非営利団体、自治体が対象です。在留資格は明記されていないため、担当部署への確認が必要です。"
       },
-      "sourceUrl": "https://www.gov.nu.ca/sites/default/files/documents/2025-02/CH_Grants_and_Contributions_Policy_03_23.pdf",
-      "verifiedAt": "2026-07-23"
+      "sourceUrl": "https://www.gov.nu.ca/en/culture-language-heritage-and-art/arts-0",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.gov.nu.ca/sites/default/files/documents/2025-06/APPLICATION_FORM_-_CH_Grants___Contributions__Sept_27__2024__EN.pdf",
-    "verifiedAt": "2026-07-23"
+    "sourceUrl": "https://www.gov.nu.ca/en/newsroom/call-proposals-culture-and-heritage-grants-and-contributions-2027-2028-2026-12-11",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nea-grants-for-arts-projects-2026",
-    "deadlineDate": "2026-07-09",
-    "nextCheckDate": "2026-12-01",
+    "deadlineDate": "2027-02-11",
+    "nextCheckDate": "2027-01-11",
     "name": "NEA — Grants for Arts Projects",
     "funder": "National Endowment for the Arts",
     "profiles": ["organization"],
@@ -1740,24 +1742,23 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "availability": "closed",
-    "deadline": { "fr": "Cycle 2026 fermé; dernière première étape le 9 juillet 2026", "en": "2026 cycle closed; latest Part 1 deadline was July 9, 2026", "ja": "2026年募集は終了。直近の第1段階締切は2026年7月9日" },
-    "amount": { "fr": "10 000 $ à 100 000 $; partage des coûts de 1:1", "en": "$10,000–$100,000; 1:1 cost share required", "ja": "1万〜10万米ドル。1対1の自己負担・マッチング資金が必要" },
+    "deadline": { "fr": "Prochaine échéance (partie 1) : 11 février 2027, 23 h 59, heure de l’Est; partie 2 du 17 au 24 février; puis 13 juillet 2027", "en": "Next deadline (Part 1): February 11, 2027, 11:59 p.m. ET; Part 2 February 17–24; then July 13, 2027", "ja": "次回締切（第1段階）：2027年2月11日23:59（米東部時間）。第2段階は2月17〜24日。その次の回は7月13日" },
+    "amount": { "fr": "En général, 10 000 $ à 100 000 $; partage des coûts de 1:1, en argent ou en nature", "en": "Generally $10,000–$100,000; 1:1 cost share, cash or in-kind", "ja": "原則1万〜10万米ドル。1対1の自己負担が必要（現金・現物とも可）" },
     "coverage": ["production", "creation", "fees", "promotion"],
-    "cashflow": { "fr": "Inscription Login.gov, SAM.gov et Grants.gov requise; elle peut prendre plusieurs semaines", "en": "Login.gov, SAM.gov and Grants.gov registration is required and can take several weeks", "ja": "Login.gov、SAM.gov、Grants.govの登録が必要で、数週間かかる場合があります" },
+    "cashflow": { "fr": "Cycle de février : réponse prévue en novembre 2027 (projets débutant dès le 1er janvier 2028); inscriptions Login.gov, SAM.gov et Grants.gov requises, parfois plusieurs semaines", "en": "February round: decision expected November 2027 (projects starting January 1, 2028 or later); Login.gov, SAM.gov and Grants.gov registration is required and can take several weeks", "ja": "2月締切分の結果通知は2027年11月の見込み（2028年1月1日以降に始まる企画が対象）。Login.gov、SAM.gov、Grants.govの登録が必要で、数週間かかる場合あり" },
     "eligibility": {
       "organizationRegisteredInUs": true,
-      "note": { "fr": "Réservé aux organismes américains 501(c)(3), gouvernements et tribus reconnus ayant au moins cinq ans de programmation artistique. Les individus et les demandes par fiscal sponsor ne sont pas admissibles.", "en": "For U.S. 501(c)(3) nonprofits, government units and federally recognized tribes with at least five years of arts programming. Individuals and fiscal-sponsored applications are not eligible.", "ja": "米国501(c)(3)非営利団体、政府機関、連邦承認部族で、5年以上の芸術プログラム実績が必要です。個人およびFiscal Sponsor経由は対象外です。" },
+      "note": { "fr": "Réservé aux organismes américains 501(c)(3), aux administrations publiques et aux tribus reconnues par le gouvernement fédéral, ayant au moins cinq ans de programmation artistique et au moins 20 000 $ de dépenses de fonctionnement au dernier exercice terminé. Les individus et les demandes par fiscal sponsor ne sont pas admissibles.", "en": "For U.S. 501(c)(3) nonprofits, government units and federally recognized tribes with at least five years of arts programming and at least $20,000 in operating expenses in the last completed fiscal year. Individuals and fiscally sponsored applications are not eligible.", "ja": "米国の501(c)(3)非営利団体、政府機関、連邦承認部族で、5年以上の芸術プログラム実績と、直近に終わった会計年度で2万米ドル以上の運営費が必要です。個人およびFiscal Sponsor経由は対象外です。" },
       "sourceUrl": "https://www.arts.gov/grants/grants-for-arts-projects",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.arts.gov/grants/grants-for-arts-projects",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "usartists-international-2026",
-    "deadlineDate": "2026-02-25",
-    "nextCheckDate": "2026-11-15",
+    "deadlineDate": "2027-02-24",
+    "nextCheckDate": "2027-01-25",
     "name": "USArtists International",
     "funder": "Mid Atlantic Arts",
     "profiles": ["artist", "collective", "organization"],
@@ -1765,28 +1766,26 @@
     "disciplines": ["circus", "theatre", "dance", "music"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "availability": "closed",
-    "deadline": { "fr": "Cycle fermé le 25 février 2026; engagements du 1er juin 2026 au 30 juin 2027", "en": "Cycle closed February 25, 2026; engagements run June 1, 2026–June 30, 2027", "ja": "2026年2月25日締切。対象公演期間は2026年6月1日〜2027年6月30日" },
-    "amount": { "fr": "1 000 $ à 11 000 $; contrepartie en espèces de 1:1", "en": "$1,000–$11,000; 1:1 cash match required", "ja": "1,000〜11,000米ドル。1対1の現金マッチが必要" },
+    "deadline": { "fr": "Ouvert; échéance : 24 février 2027, 23 h 59, heure de l’Est (engagements du 1er juillet 2027 au 31 août 2028)", "en": "Open; deadline: February 24, 2027, 11:59 p.m. ET (engagements July 1, 2027–August 31, 2028)", "ja": "受付中。締切：2027年2月24日23:59（米東部時間）。対象は2027年7月1日〜2028年8月31日の公演" },
+    "amount": { "fr": "1 000 $ à 11 000 $; contrepartie en espèces de 1:1", "en": "$1,000–$11,000; 1:1 cash match required", "ja": "1,000〜11,000米ドル。1対1の自己負担（現金）が必要" },
     "coverage": ["travel", "stay", "visa", "fees", "transport"],
-    "cashflow": { "fr": "Festival, marché ou engagement international confirmé requis; les franges ne sont admissibles que sous conditions strictes", "en": "A confirmed international festival, market or engagement is required; Fringe engagements qualify only under strict conditions", "ja": "海外フェスティバル、マーケット等の確定招聘が必要。フリンジは厳格な条件を満たす場合のみ対象" },
+    "cashflow": { "fr": "Au moins un engagement confirmé dans un festival ou marché international avec jury ou programmation; réponse d’ici le 17 juin 2027, versement environ 45 à 60 jours avant l’engagement (au plus tôt le 2 juillet 2027)", "en": "At least one confirmed engagement at a curated or juried international festival or market; awards by June 17, 2027, paid about 45–60 days before the engagement (July 2, 2027 at the earliest)", "ja": "選考のある海外フェスティバルまたは舞台芸術マーケットでの確定出演が1件以上必要。結果は2027年6月17日まで、支払いは公演の約45〜60日前（早くても2027年7月2日）" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
-      "representativeStatuses": ["citizen", "permanent"],
       "collectiveRule": "usai_half",
       "organizationRegisteredInUs": true,
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "L’artiste individuel qui reçoit la subvention doit être citoyen ou résident permanent des États-Unis et y résider. Pour un ensemble, au moins la moitié des interprètes doivent avoir ce statut. Le fiscal sponsorship n’est plus permis.", "en": "An individual grantee must be a U.S. citizen or permanent resident and U.S. resident. At least half of an ensemble’s performers must be citizens or permanent residents. Fiscal sponsorship is no longer allowed.", "ja": "個人受給者は米国市民または永住者で米国居住が必要です。アンサンブルは出演者の半数以上が市民・永住者である必要があります。Fiscal Sponsor経由は不可です。" },
-      "sourceUrl": "https://www.midatlanticarts.org/wp-content/uploads/2026/01/USAI-FY26-Guidelines-v1.0.1-1.pdf",
-      "verifiedAt": "2026-07-23"
+      "note": { "fr": "La personne qui dépose doit résider aux États-Unis ou dans leurs territoires. Au moins la moitié des interprètes doivent être citoyens, ressortissants non citoyens (« non-citizen nationals ») ou résidents permanents des États-Unis (l’artiste lui-même en solo) et tous doivent avoir 18 ans ou plus. La plupart des festivals Fringe sont exclus; le fiscal sponsorship n’est pas permis.", "en": "The applicant must live in the U.S. or its territories. At least half of the performers must be U.S. citizens, non-citizen nationals or permanent residents (a solo artist must be one), and all must be 18 or older. Most Fringe festivals are excluded, and fiscal sponsorship is not allowed.", "ja": "申請者は米国または米領に居住していることが必要です。出演者の半数以上（ソロの場合は本人）が米国の市民・非市民国民（non-citizen national）・永住者で、全員が18歳以上であることが条件です。フリンジの多くは対象外で、Fiscal Sponsor経由も不可です。" },
+      "sourceUrl": "https://www.midatlanticarts.org/wp-content/uploads/2026/12/USAI-Program-Guidelines_English_FY27-1.pdf",
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.midatlanticarts.org/opportunity/usartists-international/",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "fca-emergency-grants",
     "deadlineDate": null,
-    "nextCheckDate": "2026-10-23",
+    "nextCheckDate": "2027-03-24",
     "name": "FCA — Emergency Grants",
     "funder": "Foundation for Contemporary Arts",
     "profiles": ["artist", "collective"],
@@ -1794,21 +1793,21 @@
     "disciplines": ["theatre", "dance", "music"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "En continu toute l’année", "en": "Rolling year-round", "ja": "年間を通じて随時受付" },
+    "deadline": { "fr": "En continu toute l’année; formulaire 2027 ouvert depuis le 1er décembre 2026", "en": "Rolling year-round; the 2027 application opened December 1, 2026", "ja": "年間を通じて随時受付。2027年分の申請は2026年12月1日に開始" },
     "amount": { "fr": "500 $ à 3 000 $", "en": "$500–$3,000", "ja": "500〜3,000米ドル" },
     "coverage": ["travel", "stay", "transport", "production", "fees"],
-    "cashflow": { "fr": "Pour une occasion publique soudaine ou une dépense imprévue sur un projet presque achevé, aux États-Unis ou à l’étranger", "en": "For a sudden public presentation opportunity or unexpected expense on a near-complete project, in the U.S. or abroad", "ja": "急に決まった公演・発表機会、または完成間近の企画で生じた予期せぬ費用に対応。米国内外の企画が対象" },
+    "cashflow": { "fr": "Comité mensuel, versement environ une semaine après la réponse; pour une occasion publique soudaine ou une dépense imprévue sur un projet presque achevé, aux États-Unis ou à l’étranger", "en": "Monthly panel, paid about a week after notification; for a sudden public presentation opportunity or unexpected expense on a near-complete project, in the U.S. or abroad", "ja": "毎月審査し、結果通知の約1週間後に支払い。急に決まった公演・発表機会、または完成間近の企画で生じた予期せぬ費用が対象（米国内外）" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "representativeStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "Il faut vivre et travailler aux États-Unis. La page publique ne précise pas les catégories d’immigration; confirmez directement avant de déposer.", "en": "Applicants must live and work in the United States. The public page does not define immigration categories, so confirm directly before applying.", "ja": "米国で生活・活動しているアーティストが対象です。公式公開ページは在留資格区分を明記していないため、申請前に直接確認してください。" },
-      "sourceUrl": "https://www.foundationforcontemporaryarts.org/grants/emergency-grants",
-      "verifiedAt": "2026-07-23"
+      "note": { "fr": "Il faut vivre aux États-Unis ou dans leurs territoires et avoir un numéro fiscal américain (SSN, EIN, ITIN ou autre). L’œuvre doit être expérimentale et avoir des dates publiques confirmées; les personnes inscrites à un programme menant à un diplôme ne sont pas admissibles. Les catégories d’immigration ne sont pas précisées: confirmez directement avant de déposer.", "en": "Applicants must live in the United States or its territories and have a U.S. tax ID (SSN, EIN, ITIN or other). The work must be experimental with confirmed public dates, and people enrolled in a degree program are not eligible. Immigration categories are not specified, so confirm directly before applying.", "ja": "米国または米領に住み、米国の納税者番号（SSN・EIN・ITINなど）を持つアーティストが対象です。実験的な作品で、公演・発表の日程が確定していることが必要です。学位課程に在籍中の人は対象外です。在留資格区分は明記されていないため、申請前に直接確認してください。" },
+      "sourceUrl": "https://www.foundationforcontemporaryarts.org/grants/emergency-grants/guidelines/",
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.foundationforcontemporaryarts.org/grants/emergency-grants",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nefa-nest-fy27",
@@ -1837,7 +1836,7 @@
   {
     "id": "nefa-new-england-presenter-travel",
     "deadlineDate": null,
-    "nextCheckDate": "2026-10-23",
+    "nextCheckDate": "2027-03-24",
     "name": "NEFA — New England Presenter Travel Fund",
     "funder": "New England Foundation for the Arts",
     "profiles": ["organization"],
@@ -1845,23 +1844,23 @@
     "disciplines": ["all"],
     "purpose": "career_support",
     "kind": "grant",
-    "deadline": { "fr": "En continu; au plus tard 30 jours avant le départ", "en": "Rolling; no later than 30 days before departure", "ja": "随時受付。出発の30日前まで" },
-    "amount": { "fr": "500 $ à 1 000 $, jusqu’à 100 % des frais de voyage", "en": "$500–$1,000, up to 100% of travel costs", "ja": "500〜1,000米ドル。渡航費等の最大100％" },
+    "deadline": { "fr": "En continu; au plus tard 30 jours avant le départ (la même page mentionne aussi trois semaines)", "en": "Rolling; no later than 30 days before departure (the same page also mentions three weeks)", "ja": "随時受付。出発の30日前まで（同じページに「3週間前まで」との記載もあり）" },
+    "amount": { "fr": "500 $ à 1 000 $, jusqu’à 100 % des frais de voyage admissibles", "en": "$500–$1,000, up to 100% of eligible travel costs", "ja": "500〜1,000米ドル。対象となる旅費の100％まで" },
     "coverage": ["travel", "stay", "market"],
-    "cashflow": { "fr": "Pour voir des œuvres lors de festivals, vitrines ou conférences en vue d’une future présentation en Nouvelle-Angleterre", "en": "For curatorial travel to festivals, showcases or conferences to research work for possible New England presentation", "ja": "ニューイングランドでの将来の招聘を検討するため、フェスティバルやショーケース等へ視察する費用" },
+    "cashflow": { "fr": "Réponse dans les 3 semaines, remboursement sur rapport et reçus; pour voir des œuvres (festivals, vitrines, conférences) en vue d’une présentation en Nouvelle-Angleterre", "en": "Decision within 3 weeks; reimbursed after a report and receipts are submitted; for curatorial travel (festivals, showcases, conferences) toward possible New England presentation", "ja": "受領から3週間以内に結果通知、報告書と領収書の提出後に払い戻し。ニューイングランドへの招聘を検討するための視察費用（フェスティバル・ショーケース等）が対象" },
     "eligibility": {
       "organizationRegisteredInUs": true,
-      "note": { "fr": "Réservé aux diffuseurs admissibles basés en Nouvelle-Angleterre avec UEI. Le voyage d’un artiste pour présenter sa propre œuvre n’est pas admissible; les fiscal agents ne le sont pas non plus.", "en": "For eligible New England presenters with a UEI. Artist travel to perform or promote their own work is not eligible, and fiscal agents cannot apply.", "ja": "UEIを持つニューイングランドの対象プレゼンター向け。アーティスト本人の上演・売込みの旅費やFiscal Agent経由は対象外です。" },
+      "note": { "fr": "Réservé aux diffuseurs admissibles basés en Nouvelle-Angleterre avec UEI. Le voyage d’un artiste pour présenter ou promouvoir sa propre œuvre n’est pas admissible; les fiscal agents ne le sont pas non plus.", "en": "For eligible New England presenters with a UEI. Artist travel to perform or promote their own work is not eligible, and fiscal agents cannot apply.", "ja": "UEIを持つニューイングランドの対象プレゼンター向け。アーティスト本人の上演・売込みの旅費やFiscal Agent経由は対象外です。" },
       "sourceUrl": "https://www.nefa.org/grants/find-grant/new-england-presenter-travel-fund",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.nefa.org/grants/find-grant/new-england-presenter-travel-fund",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nefa-ndp-presentation",
     "deadlineDate": null,
-    "nextCheckDate": "2026-10-23",
+    "nextCheckDate": "2027-03-24",
     "name": "NEFA — National Dance Project Presentation Grant",
     "funder": "New England Foundation for the Arts",
     "profiles": ["organization"],
@@ -1870,22 +1869,22 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": { "fr": "Sur invitation; environ deux mois avant l’engagement", "en": "By invitation; about two months before the engagement", "ja": "招待制。公演開始のおよそ2か月前まで" },
-    "amount": { "fr": "Jusqu’à 50 % des honoraires artistiques, incluant logement, indemnités et voyage", "en": "Up to 50% of the artist fee, including housing, per diem and travel", "ja": "住居、日当、渡航を含むアーティスト料の最大50％" },
+    "amount": { "fr": "Jusqu’à 50 % des honoraires artistiques, incluant logement, indemnités et voyage", "en": "Up to 50% of the artist fee, including housing, per diem and travel", "ja": "宿泊費、日当、旅費を含むアーティストへの報酬の最大50％" },
     "coverage": ["fees", "travel", "stay", "touring"],
-    "cashflow": { "fr": "Le diffuseur doit figurer dans le plan de tournée d’un projet NDP admissible", "en": "The presenter must be included in an eligible NDP project’s tour plan", "ja": "対象NDP作品のツアープランにプレゼンターとして含まれる必要があります" },
+    "cashflow": { "fr": "Réponse en environ 4 semaines, remboursement après la représentation et le rapport final; le diffuseur doit figurer dans le plan de tournée d’un projet NDP admissible", "en": "Decision in about 4 weeks, reimbursed after the engagement and final report; the presenter must be included in an eligible NDP project’s tour plan", "ja": "結果まで約4週間、公演と最終報告の後に払い戻し。対象NDP作品のツアープランにプレゼンターとして含まれる必要があります" },
     "eligibility": {
       "organizationRegisteredInUs": true,
-      "note": { "fr": "Pour les organismes américains 501(c)(3), administrations, établissements d’enseignement supérieur ou gouvernements tribaux reconnus invités dans le plan de tournée.", "en": "For invited U.S. 501(c)(3) nonprofits, government units, higher-education institutions or federally recognized tribal governments on the project tour plan.", "ja": "ツアープランに招待された米国501(c)(3)、政府機関、高等教育機関、連邦承認部族政府が対象です。" },
+      "note": { "fr": "Pour les organismes américains 501(c)(3), administrations, établissements d’enseignement supérieur ou gouvernements tribaux reconnus invités dans le plan de tournée. Les dernières subventions de production du NDP ont été attribuées en septembre 2026; l’aide à la présentation continue pour les projets déjà soutenus.", "en": "For invited U.S. 501(c)(3) nonprofits, government units, higher-education institutions or federally recognized tribal governments on the project tour plan. The last NDP production grants were awarded in September 2026; presentation support continues for projects already funded.", "ja": "ツアープランに招待された米国501(c)(3)、政府機関、高等教育機関、連邦承認部族政府が対象です。NDPの制作助成は2026年9月の採択が最後で、上演への助成はすでに支援を受けた作品について続いています。" },
       "sourceUrl": "https://www.nefa.org/grants/find-grant/national-dance-project-presentation-grant",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.nefa.org/grants/find-grant/national-dance-project-presentation-grant",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nefa-ntp-presentation",
     "deadlineDate": null,
-    "nextCheckDate": "2026-10-23",
+    "nextCheckDate": "2027-03-24",
     "name": "NEFA — National Theater Project Presentation Grant",
     "funder": "New England Foundation for the Arts",
     "profiles": ["organization"],
@@ -1893,23 +1892,23 @@
     "disciplines": ["theatre"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "Sur invitation; échéance continue selon le plan de tournée", "en": "By invitation; rolling according to the tour plan", "ja": "招待制。ツアープランに応じて随時" },
-    "amount": { "fr": "Jusqu’à 50 % des honoraires artistiques", "en": "Up to 50% of the artistic fee", "ja": "アーティスト料の最大50％" },
+    "deadline": { "fr": "Sur invitation; environ 60 jours après la réception de l’invitation", "en": "By invitation; about 60 days after the invitation is received", "ja": "招待制。招待を受けてから約60日以内" },
+    "amount": { "fr": "Jusqu’à 50 % des honoraires artistiques", "en": "Up to 50% of the artistic fee", "ja": "アーティストへの報酬の最大50％" },
     "coverage": ["fees", "travel", "stay", "touring"],
-    "cashflow": { "fr": "Uniquement pour la présentation d’un projet NTP bénéficiant d’un soutien de tournée", "en": "Only for presenting an NTP project with touring support", "ja": "NTPのツアー支援対象作品を招聘する場合のみ" },
+    "cashflow": { "fr": "Réponse en 6 à 8 semaines, remboursement après la représentation et le rapport final; uniquement pour un projet NTP bénéficiant d’un soutien de tournée", "en": "Decision in 6–8 weeks, reimbursed after the engagement and final report; only for an NTP project with touring support", "ja": "結果まで6〜8週間、公演と最終報告の後に払い戻し。NTPのツアー支援対象作品を招聘する場合のみ" },
     "eligibility": {
       "organizationRegisteredInUs": true,
-      "note": { "fr": "Le diffuseur américain doit être invité dans le plan de tournée du projet NTP et satisfaire aux exigences organisationnelles de NEFA.", "en": "A U.S. presenter must be invited through the NTP project’s tour plan and meet NEFA’s organizational requirements.", "ja": "NTP作品のツアープランを通じて招待され、NEFAの団体条件を満たす米国プレゼンターが対象です。" },
+      "note": { "fr": "Le diffuseur américain sans but lucratif doit être invité dans le plan de tournée du projet NTP et satisfaire aux exigences organisationnelles de NEFA. La subvention Creation & Touring du NTP a pris fin sous sa forme actuelle; vérifiez auprès de NEFA quelles œuvres restent soutenues.", "en": "A nonprofit U.S. presenter must be invited through the NTP project’s tour plan and meet NEFA’s organizational requirements. NTP’s Creation & Touring grant has ended in its current form, so ask NEFA which projects still carry support.", "ja": "NTP作品のツアープランを通じて招待され、NEFAの団体条件を満たす米国の非営利プレゼンターが対象です。NTPのCreation & Touring助成は今の形では終了したため、支援が残る作品をNEFAに確認してください。" },
       "sourceUrl": "https://www.nefa.org/grants/find-grant/national-theater-project-presentation-grant",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.nefa.org/grants/find-grant/national-theater-project-presentation-grant",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "arts-midwest-culture-bearers-2026",
     "deadlineDate": "2026-08-18",
-    "nextCheckDate": "2026-10-01",
+    "nextCheckDate": "2027-04-01",
     "name": "Arts Midwest — Midwest Culture Bearers Award",
     "funder": "Arts Midwest",
     "profiles": ["artist"],
@@ -1918,7 +1917,7 @@
     "purpose": "career_support",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "18 août 2026 à midi, heure du Centre", "en": "August 18, 2026 at noon Central", "ja": "2026年8月18日正午（米中部時間）" },
+    "deadline": { "fr": "Cycle 2026 clos le 18 août 2026; prochain cycle prévu en 2027, dates non publiées", "en": "2026 cycle closed August 18, 2026; next cycle opens in 2027, dates not published", "ja": "2026年募集は8月18日締切（受付終了）。次回は2027年に開始予定、日程は未公表" },
     "amount": { "fr": "5 000 $ sans restriction ni contrepartie", "en": "$5,000 unrestricted; no match required", "ja": "使途自由の5,000米ドル。マッチング資金不要" },
     "coverage": ["creation", "training", "promotion"],
     "cashflow": { "fr": "Pour les porteurs de traditions à mi-carrière ou établis, avec au moins dix ans de pratique", "en": "For mid-career or established culture bearers with at least ten years in their practice", "ja": "文化的伝統の継承者で、通算10年以上の実践がある中堅・ベテラン向け" },
@@ -1926,18 +1925,18 @@
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "Il faut être basé dans la région Arts Midwest. La page publique ne précise pas les catégories d’immigration; elles doivent être confirmées directement.", "en": "Applicants must be based in the Arts Midwest region. The public page does not specify immigration categories, so confirm directly.", "ja": "Arts Midwest地域を拠点とする個人が対象です。公式公開ページは在留資格区分を明記していないため直接確認が必要です。" },
+      "note": { "fr": "Réservé aux individus basés dans la région Arts Midwest; les personnes ayant déjà reçu ce prix ou le Midwest Award for Artists with Disabilities ne sont pas admissibles. La page publique ne précise pas les catégories d’immigration; elles doivent être confirmées directement.", "en": "For individuals based in the Arts Midwest region; past recipients of this award or of the Midwest Award for Artists with Disabilities are not eligible. The public page does not specify immigration categories, so confirm directly.", "ja": "Arts Midwest地域を拠点とする個人が対象です。この賞またはMidwest Award for Artists with Disabilitiesをすでに受けた人は対象外です。公式公開ページは在留資格区分を明記していないため直接確認が必要です。" },
       "sourceUrl": "https://artsmidwest.org/get-support/midwest-culture-bearers-award/",
-      "verifiedAt": "2026-08-19"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://artsmidwest.org/get-support/midwest-culture-bearers-award/",
-    "verifiedAt": "2026-08-19"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "arts-midwest-gig-fund-next-watch",
-    "deadlineDate": "2025-09-29",
-    "nextCheckDate": "2026-10-15",
-    "name": "Arts Midwest — GIG Fund",
+    "deadlineDate": "2026-11-17",
+    "nextCheckDate": "2027-06-01",
+    "name": "Arts Midwest — GIG Fund: Interstate Touring",
     "funder": "Arts Midwest",
     "profiles": ["organization"],
     "residencies": ["us_midwest"],
@@ -1945,18 +1944,18 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "Cycle précédent fermé le 29 septembre 2025; prochaine date non publiée", "en": "Previous cycle closed September 29, 2025; next date not published", "ja": "前回締切は2025年9月29日。次回日程は未公表" },
-    "amount": { "fr": "2 000 $ à 15 000 $; contrepartie de 1:1", "en": "$2,000–$15,000; 1:1 match required", "ja": "2,000〜15,000米ドル。1対1のマッチング資金が必要" },
+    "deadline": { "fr": "Cycle clos le 17 novembre 2026 (vérification d’admissibilité au plus tard le 4 novembre); prochain cycle prévu en 2027", "en": "Cycle closed November 17, 2026 (eligibility check due November 4); next cycle opens in 2027", "ja": "2026年11月17日締切（資格確認は11月4日まで・受付終了）。次回は2027年に開始予定" },
+    "amount": { "fr": "2 000 $ à 10 000 $; contrepartie de 1:1 en fonds non fédéraux", "en": "$2,000–$10,000; 1:1 match in non-federal funds", "ja": "2,000〜10,000米ドル。1対1のマッチング資金（連邦資金以外）が必要" },
     "coverage": ["fees", "travel", "production", "promotion"],
-    "cashflow": { "fr": "Soutient les organismes qui présentent un artiste professionnel dans leur communauté", "en": "Supports organizations presenting a professional artist in their community", "ja": "地域でプロのアーティストを招聘・紹介する団体を支援" },
+    "cashflow": { "fr": "Soutient les organismes qui présentent un artiste professionnel d’un autre État; 90 % peuvent être versés à la signature de l’entente, 10 % après le rapport final", "en": "Supports organizations presenting a professional artist from another state; 90% can be paid when the agreement is signed, 10% after the final report", "ja": "州外のプロのアーティストを招聘する団体を支援。契約締結時に90％を受け取れる場合があり、残りは最終報告後" },
     "eligibility": {
       "organizationRegisteredInUs": true,
-      "note": { "fr": "Le dernier cycle visait les organismes 501(c)(3) et tribaux de la région, avec un UEI et un budget annuel généralement inférieur à 2 M$. Vérifier le prochain guide.", "en": "The latest cycle served regional 501(c)(3) and tribal organizations with a UEI and generally under $2 million in annual expenses. Recheck the next guidelines.", "ja": "直近募集は、UEIを持ち、原則年間経費200万ドル以下の地域内501(c)(3)・部族組織が対象でした。次回要項を再確認してください。" },
-      "sourceUrl": "https://artsmidwest.org/get-support/gig-fund/applying/",
-      "verifiedAt": "2026-09-04"
+      "note": { "fr": "Le dernier cycle visait les organismes 501(c)(3) de la région ayant des dépenses annuelles de 2 M$ ou moins et les organisations tribales de toute taille, avec un UEI. Le projet doit rejoindre un public mal desservi. Vérifier le prochain guide.", "en": "The latest cycle served regional 501(c)(3) organizations with annual expenses of $2 million or less and tribal organizations of any size, with a UEI. Projects must reach an underserved audience. Recheck the next guidelines.", "ja": "直近募集は、年間経費200万米ドル以下の地域内の501(c)(3)非営利団体と、規模を問わない部族組織が対象で、どちらもUEIが必要でした。芸術に触れる機会の少ない観客に届ける企画であることも条件です。次回要項を再確認してください。" },
+      "sourceUrl": "https://artsmidwest.org/get-support/gig-fund/",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://artsmidwest.org/get-support/gig-fund/applying/",
-    "verifiedAt": "2026-09-04"
+    "sourceUrl": "https://artsmidwest.org/get-support/gig-fund/",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "maaa-artistic-innovations-next-cycle",
@@ -1989,7 +1988,7 @@
   {
     "id": "maaa-regional-touring-2026-27",
     "deadlineDate": null,
-    "nextCheckDate": "2026-10-23",
+    "nextCheckDate": "2027-03-24",
     "name": "Mid-America Arts Alliance — Regional Touring Program",
     "funder": "Mid-America Arts Alliance",
     "profiles": ["organization"],
@@ -1997,23 +1996,23 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "En continu jusqu’au 30 juin 2027 ou épuisement des fonds; idéalement six semaines avant l’activité", "en": "Rolling through June 30, 2027 or until funds are gone; preferably six weeks before the activity", "ja": "2027年6月30日または予算終了まで随時受付。原則活動の6週間前まで" },
-    "amount": { "fr": "Jusqu’à 5 000 $; 25 à 50 % des honoraires de l’artiste", "en": "Up to $5,000; 25–50% of the touring artist fee", "ja": "最大5,000米ドル。巡回アーティスト料の25〜50％" },
+    "deadline": { "fr": "En continu jusqu’au 30 juin 2027 ou épuisement des fonds de l’État; idéalement six semaines avant l’activité", "en": "Rolling through June 30, 2027 or until the state’s funds are gone; preferably six weeks before the activity", "ja": "2027年6月30日まで、または州ごとの予算がなくなるまで随時受付。活動の6週間前までの申請が望ましい" },
+    "amount": { "fr": "Jusqu’à 5 000 $; jusqu’à 50 % du cachet (artistes du répertoire) ou 25 % (autres artistes de la région); supplément possible de 10 % de la subvention pour les organismes ruraux; partage des coûts de 1:1", "en": "Up to $5,000: up to 50% of the fee for roster artists or 25% for other regional artists; rural organizations may get an extra 10% of the grant; 1:1 cost share", "ja": "最大5,000米ドル。出演料の50％（名簿掲載アーティスト）または25％（その他の地域内アーティスト）まで。地方の団体は助成額の10％を加算できる場合あり。1対1の自己負担が必要" },
     "coverage": ["fees", "travel", "stay", "touring"],
-    "cashflow": { "fr": "Premier arrivé, premier évalué jusqu’à épuisement des fonds", "en": "Reviewed first-come, first-served until funding is exhausted", "ja": "予算がなくなるまで先着順で審査" },
+    "cashflow": { "fr": "Premier arrivé, premier évalué; 50 % après signature de l’entente, 50 % après approbation du rapport final", "en": "Reviewed first-come, first-served; 50% after the agreement is signed, 50% after the final report is approved", "ja": "先着順で審査。契約締結後に50％、最終報告の承認後に50％を支払い" },
     "eligibility": {
       "organizationRegisteredInUs": true,
-      "note": { "fr": "Le diffuseur doit être un organisme 501(c)(3), une administration ou une tribu reconnue, constitué dans la région et actif dans les arts depuis au moins trois ans. Le fiscal sponsorship est interdit.", "en": "The presenter must be a 501(c)(3), government unit or federally recognized tribe incorporated in the region with at least three years of arts engagement. Fiscal sponsorship is not allowed.", "ja": "地域内で法人化された501(c)(3)、政府機関、連邦承認部族で、3年以上の芸術活動実績が必要です。Fiscal Sponsor経由は不可です。" },
+      "note": { "fr": "Le diffuseur doit être un organisme 501(c)(3), une administration ou une tribu reconnue par le gouvernement fédéral, constitué dans la région, actif dans les arts depuis au moins trois ans et doté d’un UEI. Le fiscal sponsorship est interdit.", "en": "The presenter must be a 501(c)(3), government unit or federally recognized tribe incorporated in the region, with at least three years of arts engagement and a UEI. Fiscal sponsorship is not allowed.", "ja": "主催者は、地域内で法人化された501(c)(3)非営利団体・政府機関・連邦承認部族のいずれかで、3年以上の芸術活動実績とUEIが必要です。Fiscal Sponsor経由は不可です。" },
       "sourceUrl": "https://www.maaa.org/programs-grants/for-organizations/regional-touring-program/",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.maaa.org/programs-grants/for-organizations/regional-touring-program/",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "jazz-road-tours-next-watch",
-    "deadlineDate": "2025-10-15",
-    "nextCheckDate": "2026-10-01",
+    "deadlineDate": "2026-03-10",
+    "nextCheckDate": "2027-02-01",
     "name": "South Arts — Jazz Road Tours",
     "funder": "South Arts with the six U.S. regional arts organizations",
     "profiles": ["artist", "collective"],
@@ -2022,25 +2021,25 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "Dernière échéance publiée : 15 octobre 2025; autres cycles 2026 non encore affichés", "en": "Latest published deadline: October 15, 2025; further 2026 cycles not yet posted", "ja": "直近の公表締切は2025年10月15日。2026年の追加日程は未掲載" },
+    "deadline": { "fr": "Dernier cycle clos le 10 mars 2026 (projet pilote rural); prochaines dates non publiées", "en": "Latest round closed March 10, 2026 (rural pilot); next dates not published", "ja": "直近の募集は2026年3月10日締切（地方向けの試行募集・受付終了）。次回日程は未公表" },
     "amount": { "fr": "5 000 $ à 15 000 $", "en": "$5,000–$15,000", "ja": "5,000〜15,000米ドル" },
     "coverage": ["fees", "travel", "stay", "touring", "transport"],
-    "cashflow": { "fr": "Pour une tournée jazz continue de trois à six lieux aux États-Unis ou dans leurs territoires", "en": "For a contiguous three-to-six-site jazz tour in the U.S. or its territories", "ja": "米国・米領内で3〜6会場を連続して回るジャズツアー向け" },
+    "cashflow": { "fr": "Pour une tournée de jazz enchaînant trois à six lieux aux États-Unis ou dans leurs territoires", "en": "For a contiguous three-to-six-site jazz tour in the U.S. or its territories", "ja": "米国・米領内で3〜6会場を連続して回るジャズツアー向け" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
       "representativeStatuses": ["citizen", "permanent"],
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "L’artiste principal doit être un jazzman professionnel de 18 ans ou plus, basé aux États-Unis ou dans leurs territoires, et citoyen ou résident permanent.", "en": "The lead applicant must be a professional jazz artist age 18 or older, based in the U.S. or its territories, and a U.S. citizen or permanent resident.", "ja": "代表申請者は18歳以上のプロのジャズアーティストで、米国・米領を拠点とする米国市民または永住者である必要があります。" },
-      "sourceUrl": "https://www.southarts.org/grants-opportunities/jazz-road-tours-old",
-      "verifiedAt": "2026-09-04"
+      "note": { "fr": "L’artiste principal doit être un·e artiste de jazz professionnel·le de 18 ans ou plus, non inscrit·e à temps plein aux études, basé·e aux États-Unis ou dans leurs territoires, et citoyen·ne ou résident·e permanent·e. Des non-résident·es peuvent participer à la tournée, mais pas être payé·es avec la subvention.", "en": "The lead applicant must be a professional jazz artist age 18 or older, not a full-time student, based in the U.S. or its territories, and a U.S. citizen or permanent resident. Non-residents may join the tour but cannot be paid with grant funds.", "ja": "代表申請者は18歳以上のプロのジャズアーティストで、フルタイムの学生でなく、米国・米領を拠点とする米国市民または永住者である必要があります。居住者でない人もツアーに参加できますが、助成金から報酬は払えません。" },
+      "sourceUrl": "https://www.southarts.org/grants-opportunities/jazz-road-tours",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.southarts.org/grants-opportunities/jazz-road-tours-old",
-    "verifiedAt": "2026-09-04"
+    "sourceUrl": "https://www.southarts.org/grants-opportunities/jazz-road-tours",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "creative-west-artist-fund-next-watch",
-    "deadlineDate": "2025-11-30",
-    "nextCheckDate": "2026-10-01",
+    "deadlineDate": "2026-11-22",
+    "nextCheckDate": "2027-09-01",
     "name": "Creative West — Artist Fund",
     "funder": "Creative West",
     "profiles": ["artist"],
@@ -2049,20 +2048,20 @@
     "purpose": "career_support",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "Cycle précédent fermé le 30 novembre 2025; prochaine fenêtre non publiée", "en": "Previous cycle closed November 30, 2025; next window not published", "ja": "前回募集は2025年11月30日に終了。次回日程は未公表" },
-    "amount": { "fr": "5 000 $ sans restriction", "en": "$5,000 unrestricted", "ja": "使途自由の5,000米ドル" },
+    "deadline": { "fr": "Dernière période (9 au 22 novembre 2026) close; prochaines dates non publiées", "en": "Latest window (November 9–22, 2026) closed; next dates not published", "ja": "直近の募集（2026年11月9〜22日）は受付終了。次回日程は未公表" },
+    "amount": { "fr": "Sans restriction; 5 000 $ au cycle précédent, montant absent de la page actuelle", "en": "Unrestricted; $5,000 in the previous cycle, amount not stated on the current page", "ja": "使途自由。前回は5,000米ドル（現在のページに金額の記載なし）" },
     "coverage": ["creation", "training", "promotion"],
-    "cashflow": { "fr": "Soutien sans affectation pour les artistes et praticiens culturels de la région Creative West", "en": "No-strings-attached support for artists and cultural practitioners in the Creative West region", "ja": "Creative West地域のアーティスト・文化実践者向けの使途自由な支援" },
+    "cashflow": { "fr": "Soutien sans affectation pour les artistes et praticiens culturels de la région Creative West", "en": "No-strings-attached support for artists and cultural practitioners in the Creative West region", "ja": "Creative West地域のアーティスト・文化の担い手向けの使途自由な支援" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "professionalPracticeVerificationRequired": true,
       "note": { "fr": "Il faut vivre dans l’un des 16 États et juridictions de la région. La page publique ne précise pas les catégories d’immigration; vérifier le prochain guide.", "en": "Applicants must live in one of the region’s 16 states and jurisdictions. The public page does not specify immigration categories; recheck the next guidelines.", "ja": "地域内16州・地域の居住者が対象です。公式公開ページは在留資格区分を明記していないため、次回要項で確認してください。" },
       "sourceUrl": "https://wearecreativewest.org/grant-award/creative-west-artist-fund/",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://wearecreativewest.org/grant-award/creative-west-artist-fund/",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nysca-support-for-artists-fy27",
@@ -2149,8 +2148,8 @@
   },
   {
     "id": "massachusetts-creative-individuals-fy26",
-    "deadlineDate": "2025-10-28",
-    "nextCheckDate": "2026-09-11",
+    "deadlineDate": "2026-10-27",
+    "nextCheckDate": "2027-08-25",
     "name": "Mass Cultural Council — Grants for Creative Individuals",
     "funder": "Mass Cultural Council",
     "profiles": ["artist"],
@@ -2159,21 +2158,21 @@
     "purpose": "career_support",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "Cycle FY26 fermé le 28 octobre 2025; prochain calendrier non annoncé", "en": "FY26 cycle closed October 28, 2025; next schedule not announced", "ja": "FY26募集は2025年10月28日に終了。次回日程は未発表" },
+    "deadline": { "fr": "Cycle FY27 clos le 27 octobre 2026; prochain calendrier non publié", "en": "FY27 cycle closed October 27, 2026; next schedule not published", "ja": "FY27募集は2026年10月27日締切（受付終了）。次回日程は未公表" },
     "amount": { "fr": "5 000 $ sans restriction", "en": "$5,000 unrestricted", "ja": "使途自由の5,000米ドル" },
     "coverage": ["creation", "training", "promotion"],
-    "cashflow": { "fr": "Subvention sans restriction pour artistes, porteurs de culture et praticiens créatifs de toutes disciplines", "en": "Unrestricted support for artists, culture bearers and creative practitioners in all disciplines", "ja": "全分野のアーティスト、文化継承者、クリエイティブ実践者への使途自由な支援" },
+    "cashflow": { "fr": "Aide sans restriction pour artistes, porteurs de culture et praticiens créatifs de toutes disciplines; réponse FY27 vers mars 2027, versement 6 à 8 semaines plus tard", "en": "Unrestricted support for artists, culture bearers and creative practitioners in all disciplines; FY27 results around March 2027, paid 6–8 weeks later", "ja": "全分野のアーティスト、文化継承者、創作活動に携わる人への使途自由な支援。FY27の結果は2027年3月ごろ、入金は通知の6〜8週間後" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "minimumProvinceMonths": 12,
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "Le cycle FY26 exigeait une résidence au Massachusetts pendant toute l’année 2025 et jusqu’en juin 2026. Les catégories d’immigration ne sont pas précisées; vérifier le prochain guide.", "en": "The FY26 cycle required full-year Massachusetts residence for 2025 continuing through June 2026. Immigration categories are not specified; recheck the next guidelines.", "ja": "FY26は2025年通年から2026年6月までマサチューセッツ州に居住していることが必要でした。在留資格区分は未記載のため次回要項で確認してください。" },
+      "note": { "fr": "Le cycle FY27 exigeait 18 ans ou plus, une résidence au Massachusetts pendant toute l’année 2026 et jusqu’en juin 2027, et un numéro fiscal personnel (SSN ou ITIN). Les étudiant·es de premier cycle à temps plein, les étudiant·es des cycles supérieurs en arts et les bénéficiaires de 2024 à 2026 étaient exclus. Les catégories d’immigration ne sont pas précisées; vérifier le prochain guide.", "en": "The FY27 cycle required applicants to be 18 or older, with full-year Massachusetts residence for 2026 continuing through June 2027 and a personal tax ID (SSN or ITIN). Full-time undergraduates, graduate students in the arts and 2024–2026 recipients were excluded. Immigration categories are not specified; recheck the next guidelines.", "ja": "FY27は18歳以上で、2026年の1年間と、続けて2027年6月までマサチューセッツ州に居住し、個人の納税者番号（SSNまたはITIN）を持つことが必要でした。フルタイムの学部生、芸術系の大学院生、2024〜2026年の受給者は対象外でした。在留資格区分は未記載のため次回要項で確認してください。" },
       "sourceUrl": "https://massculturalcouncil.org/artists-art/grants-for-creative-individuals/application-process/",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://massculturalcouncil.org/artists-art/grants-for-creative-individuals/application-process/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "cci-quick-grant-september-2026",
@@ -2231,7 +2230,7 @@
   {
     "id": "iac-creative-projects-fy27",
     "deadlineDate": null,
-    "nextCheckDate": "2026-11-01",
+    "nextCheckDate": "2027-06-01",
     "availability": "closed",
     "name": "Illinois Arts Council — Creative Projects Grant",
     "funder": "Illinois Arts Council",
@@ -2240,21 +2239,22 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "Tous les fonds régionaux FY27 sont épuisés depuis le 7 août 2026; prochaine ouverture non annoncée", "en": "All FY27 regional funds exhausted as of August 7, 2026; next opening not yet announced", "ja": "FY27予算は全地域で2026年8月7日時点で終了。次回開始時期は未発表" },
+    "deadline": { "fr": "Fonds FY27 épuisés dans toutes les régions au 7 août 2026; cycle FY28 non annoncé", "en": "FY27 funds exhausted in all regions as of August 7, 2026; FY28 cycle not announced", "ja": "FY27の助成予算は2026年8月7日時点で全地域で使い切られ、受付終了。FY28の募集は未発表" },
     "amount": { "fr": "Jusqu’à 12 000 $", "en": "Up to $12,000", "ja": "最大12,000米ドル" },
     "coverage": ["creation", "production", "fees", "promotion"],
-    "cashflow": { "fr": "Projets artistiques d’au moins huit semaines; les fonds restent annoncés dans cinq régions hors Grand Chicago", "en": "Arts projects lasting at least eight weeks; funds remain listed in five regions outside Chicago Metro", "ja": "8週間以上の芸術プロジェクト向け。シカゴ都市圏外の5地域では予算が残っていると公表されています" },
+    "cashflow": { "fr": "Dépôt au moins 8 semaines avant le début du projet; le versement par l’État peut prendre de 2 à 6 mois", "en": "Apply at least 8 weeks before the project starts; state payment can take 2–6 months", "ja": "申請は企画開始の8週間以上前。州からの支払いは2〜6か月かかる場合があります" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
       "minimumProvinceMonths": 12,
       "organizationRegisteredInUs": true,
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "Les artistes doivent avoir 21 ans ou plus, être citoyens américains ou résidents permanents et résider légalement en Illinois depuis au moins douze mois. La sélection hors Chicago évite d’afficher une enveloppe déjà épuisée.", "en": "Artists must be age 21 or older, be U.S. citizens or permanent resident aliens, and have legally lived in Illinois for at least 12 months. The non-Chicago route prevents showing a region whose funds are exhausted.", "ja": "個人は21歳以上の米国市民または永住者で、イリノイ州に法的に12か月以上居住している必要があります。シカゴ都市圏の終了枠を表示しないよう地域を分けています。" },
-      "sourceUrl": "https://arts.illinois.gov/granting-opportunities/funding-programs/proof-of-eligibility.html",
-      "verifiedAt": "2026-09-04"
+      "verificationStatuses": ["protected", "permanent_pending", "temporary_work", "temporary_no_work"],
+      "note": { "fr": "Les artistes doivent avoir 21 ans ou plus, résider en Illinois depuis au moins un an et ne pas être inscrits à un programme menant à un diplôme. Le guide FY27 admet les citoyens, les résidents permanents et toute personne pouvant fournir un W9 et un SSN ou ITIN; la page générale d’admissibilité ne mentionne que les deux premiers, donc les autres statuts sont à confirmer.", "en": "Artists must be 21 or older, have lived in Illinois for at least one year and not be enrolled in a degree program. The FY27 guidelines accept citizens, permanent residents and anyone who can provide a W9 and an SSN or ITIN; the general eligibility page lists only the first two, so other statuses need confirmation.", "ja": "個人は21歳以上で、イリノイ州に1年以上居住し、学位課程に在籍していないことが必要です。FY27の要項は、米国市民・永住者のほか、W9と、SSNかITINのどちらかを提出できる人も対象としています。共通の資格ページには市民と永住者だけが書かれているため、ほかの在留資格の人は確認が必要です。" },
+      "sourceUrl": "https://arts.illinois.gov/content/dam/soi/en/web/arts/sites/default/files/guidelines/IAC_FY27%20Creative%20Projects%20Grant%20Guidelines.pdf",
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://arts.illinois.gov/granting-opportunities/grants-programs/creative-projects-grant.html",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "iac-creative-accelerator-fy27",
@@ -2314,8 +2314,8 @@
   },
   {
     "id": "austin-nexus-fall-2026",
-    "deadlineDate": null,
-    "nextCheckDate": "2026-09-08",
+    "deadlineDate": "2026-10-13",
+    "nextCheckDate": "2027-02-22",
     "name": "City of Austin — Nexus Fall 2026",
     "funder": "Austin Arts, Culture, Music and Entertainment",
     "profiles": ["artist", "collective"],
@@ -2323,21 +2323,22 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "Ouverture le 8 septembre 2026; date de clôture non encore publiée", "en": "Opens September 8, 2026; closing date not yet published", "ja": "2026年9月8日開始。締切日は未公表" },
+    "availability": "closed",
+    "deadline": { "fr": "Cycle d’automne clos le 13 octobre 2026; prochain cycle prévu en mars 2027", "en": "Fall cycle closed October 13, 2026; next cycle opens in March 2027", "ja": "秋の募集は2026年10月13日締切（受付終了）。次回は2027年3月に開始予定" },
     "amount": { "fr": "5 000 $ ou 10 000 $ selon le score", "en": "$5,000 or $10,000 based on score", "ja": "審査得点により5,000または10,000米ドル" },
     "coverage": ["creation", "production", "fees", "promotion"],
-    "cashflow": { "fr": "Petits projets publics d’artistes et groupes; dépôt direct ou avec fiscal sponsor", "en": "Small public projects by artists and arts groups; direct or fiscally sponsored application", "ja": "個人・芸術グループの一般公開プロジェクト。直接またはFiscal Sponsor経由で申請" },
+    "cashflow": { "fr": "Petits projets publics d’artistes et groupes, en dépôt direct ou avec fiscal sponsor; premier versement dans les 30 jours ouvrables suivant la signature de l’entente et les démarches requises", "en": "Small public projects by artists and arts groups, direct or fiscally sponsored; first payment within 30 business days once the agreement is signed and the required steps are done", "ja": "個人・芸術グループの一般公開プロジェクトが対象で、直接またはFiscal Sponsor経由で申請。初回の支払いは、契約と必要な手続きが済んでから30営業日以内" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "representativeStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "Siège dans la région métropolitaine d’Austin, au moins un an de production à Austin, budget annuel maximal de 150 000 $ et activité publique dans la ville ou son ETJ. Les organismes 501(c) sont exclus.", "en": "Requires Austin MSA headquarters, at least one year of Austin production history, a maximum $150,000 annual budget, and public activity in the city or its ETJ. 501(c) nonprofits are ineligible.", "ja": "オースティン都市圏に拠点があり、市内で1年以上の制作実績、年間予算15万ドル以下、市内またはETJでの公開活動が必要です。501(c)非営利団体は対象外です。" },
+      "note": { "fr": "Il faut avoir 18 ans ou plus, être basé dans la région métropolitaine d’Austin, produire à Austin depuis au moins un an, avoir un budget annuel maximal de 150 000 $ et tenir une activité publique dans la ville ou son ETJ. Les organismes 501(c) sont exclus, mais la page cite aussi les organismes artistiques désignés par l’État comme admissibles: à confirmer.", "en": "Applicants must be 18 or older, based in the Austin MSA, with at least one year of Austin production history, a maximum $150,000 annual budget and public activity in the city or its ETJ. 501(c) nonprofits are ineligible, yet the page also lists state-designated arts nonprofits as eligible, so confirm.", "ja": "18歳以上で、オースティン都市圏に拠点があり、市内で1年以上の制作実績、年間予算15万ドル以下、市内またはETJでの公開活動が必要です。501(c)非営利団体は対象外ですが、同じページに州指定の芸術非営利団体は対象とも書かれているため確認が必要です。" },
       "sourceUrl": "https://www.austintexas.gov/arts-culture/nexus",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.austintexas.gov/arts-culture/nexus",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "austin-live-music-fund-fy27",
@@ -2487,7 +2488,7 @@
   {
     "id": "tca-texas-touring-roster-next-watch",
     "deadlineDate": "2026-02-02",
-    "nextCheckDate": "2026-12-01",
+    "nextCheckDate": "2027-10-01",
     "name": "Texas Commission on the Arts — Texas Touring Roster",
     "funder": "Texas Commission on the Arts",
     "profiles": ["artist", "collective", "organization"],
@@ -2496,7 +2497,7 @@
     "purpose": "mobility_export",
     "kind": "paid_program",
     "availability": "closed",
-    "deadline": { "fr": "Candidatures 2026–2028 fermées le 2 février 2026", "en": "2026–2028 roster applications closed February 2, 2026", "ja": "2026–2028年名簿の応募は2026年2月2日に終了" },
+    "deadline": { "fr": "Répertoire 2026–2028 clos le 2 février 2026; dépôts les années paires seulement, prochaine échéance attendue le 31 janvier 2028", "en": "2026–2028 roster closed February 2, 2026; applications in even years only, next deadline expected January 31, 2028", "ja": "2026–2028年名簿は2026年2月2日締切（受付終了）。募集は偶数年だけで、次回締切は2028年1月31日の見込み" },
     "amount": { "fr": "Inscription au répertoire; les diffuseurs texans peuvent demander une aide couvrant une partie des honoraires", "en": "Roster listing; Texas presenters may seek grants covering part of the artist fee", "ja": "巡回名簿への掲載。テキサス州の主催団体が出演料の一部助成を申請可能" },
     "coverage": ["touring", "fees", "promotion"],
     "cashflow": { "fr": "Ce n’est pas une subvention directe à l’artiste; l’inscription facilite les engagements soutenus par la TCA", "en": "Not a direct artist grant; roster status enables engagements supported through TCA presenter grants", "ja": "アーティストへの直接助成ではなく、TCAの主催団体向け助成を使う出演契約につながる名簿制度" },
@@ -2506,11 +2507,11 @@
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "organizationVerificationRequired": true,
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "Le dernier appel visait les artistes et compagnies basés au Texas. Les critères de tournée, le matériel promotionnel et les règles d’immigration devront être revérifiés au prochain cycle.", "en": "The latest call served Texas-based artists and companies. Recheck touring criteria, promotional materials and immigration rules in the next cycle.", "ja": "直近募集はテキサス州を拠点とするアーティスト・カンパニー向けでした。次回募集で巡回条件、広報資料、在留資格条件を再確認してください。" },
-      "sourceUrl": "https://www.arts.texas.gov/?Itemid=102&id=83&option=com_content&paged=2&view=article",
-      "verifiedAt": "2026-07-23"
+      "note": { "fr": "Le dernier appel visait les artistes, compagnies et organismes basés au Texas qui se produisent régulièrement hors de leur communauté. Au cycle 2026, les acceptations devaient être envoyées par courriel en juin. Aucune règle d’immigration n’est publiée; à revérifier au prochain cycle.", "en": "The latest call served Texas-based artists, companies and organizations that perform regularly outside their home community. In the 2026 round, acceptances were to be emailed in June. No immigration rule is published; recheck in the next cycle.", "ja": "直近募集は、テキサス州を拠点とし、地元以外でも定期的に公演するアーティスト・カンパニー・団体が対象でした。2026年の募集では、採択の連絡は6月にメールで届く予定でした。在留資格の決まりは公表されていないため、次回募集で再確認してください。" },
+      "sourceUrl": "https://www.arts.texas.gov/trc/",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.arts.texas.gov/?Itemid=102&id=83&option=com_content&paged=2&view=article",
-    "verifiedAt": "2026-07-23"
+    "sourceUrl": "https://www.arts.texas.gov/trc/",
+    "verifiedAt": "2026-12-24"
   }
 ]

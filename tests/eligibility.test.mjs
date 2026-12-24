@@ -108,13 +108,13 @@ test("Toronto newcomer mentorship can accept a work-authorized temporary residen
       "temporary_work",
     ],
     sinRequired: true,
-    arrivalOnOrAfter: "2019-01-01",
+    arrivalOnOrAfter: "2020-01-01",
     ageRange: { min: 18 },
   };
   const validAnswers = {
     legalStatus: "temporary_work",
     sinStatus: "yes",
-    canadaArrival: "after_2019",
+    canadaArrival: "after_2020",
     ageBand: "eighteen_thirty",
   };
   assert.equal(evaluate("artist", eligibility, validAnswers).state, "possible");
@@ -122,6 +122,27 @@ test("Toronto newcomer mentorship can accept a work-authorized temporary residen
     evaluate("artist", eligibility, { ...validAnswers, sinStatus: "no" }).state,
     "ineligible",
   );
+});
+
+test("Canada arrival bands follow each newcomer cutoff", () => {
+  const cases = [
+    ["2019-01-01", "after_2020", "possible", []],
+    ["2019-01-01", "in_2019", "possible", []],
+    ["2019-01-01", "before_2019", "ineligible", ["arrivalTooEarly"]],
+    ["2019-01-01", "unsure", "verify", ["arrivalUnknown"]],
+    ["2020-01-01", "after_2020", "possible", []],
+    ["2020-01-01", "in_2019", "ineligible", ["arrivalTooEarly"]],
+    ["2020-01-01", "before_2019", "ineligible", ["arrivalTooEarly"]],
+    ["2020-01-01", "unsure", "verify", ["arrivalUnknown"]],
+    ["2021-01-01", "after_2020", "verify", ["arrivalUnknown"]],
+  ];
+  for (const [arrivalOnOrAfter, canadaArrival, state, reasonKeys] of cases) {
+    assert.deepEqual(
+      evaluate("artist", { arrivalOnOrAfter }, { canadaArrival }),
+      { state, reasonKeys },
+      `${arrivalOnOrAfter}: ${canadaArrival}`,
+    );
+  }
 });
 
 test("ArtWorksTO marks work-authorized temporary status as conditional", () => {

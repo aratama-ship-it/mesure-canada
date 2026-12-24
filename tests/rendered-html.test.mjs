@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { runInNewContext } from "node:vm";
 import { supportsResidence } from "../app/eligibility.mjs";
 
 const root = new URL("../", import.meta.url);
@@ -163,6 +164,36 @@ test("offers regional grants for both call types and every default-profile resid
   }
 });
 
+test("places closed regional grants last and keeps eligibility and name order within each group", async () => {
+  const workbenchSource = await readFile(new URL("app/OpportunityWorkbench.tsx", root), "utf8");
+  const regionalPrograms = workbenchSource.match(/const regionalPrograms = useMemo\(\(\) => \{([\s\S]*?)\n  \},/)?.[1] ?? "";
+  const comparator = regionalPrograms.match(/\.sort\(([\s\S]+)\);/)?.[1];
+  assert.ok(comparator, "Expected a regional grant comparator");
+
+  const compare = runInNewContext(comparator, { stateOrder: { possible: 0, conditional: 1, verify: 2, ineligible: 3 } });
+  const programs = [
+    ["A closed", "closed", "verify"],
+    ["B not marked closed", undefined, "verify"],
+    ["Z closed", "closed", "possible"],
+    ["C open", "open", "verify"],
+    ["Z open", "open", "conditional"],
+    ["B closed", "closed", "verify"],
+  ].map(([name, availability, state]) => ({ funding: { name, availability }, assessment: { state } }));
+  assert.deepEqual(programs.sort(compare).map(({ funding }) => funding.name), [
+    "Z open", "B not marked closed", "C open", "Z closed", "A closed", "B closed",
+  ], "Closed regional grants must follow all other grants, with eligibility and name order inside each group");
+});
+
+test("shows the shared disclosure triangle on the regional grants heading", async () => {
+  const css = await readFile(new URL("app/globals.css", root), "utf8");
+  const triangle = css.match(/\.about-disclosure > summary::after,\s*\.regional-programs > summary::after\s*\{([^}]+)\}/)?.[1];
+  assert.ok(triangle, "Regional grant headings must share the About disclosure triangle");
+  assert.match(triangle, /border-left:\s*10px solid var\(--ink\)/);
+  assert.match(triangle, /content:\s*""/);
+  assert.match(css, /\.about-disclosure\[open\] > summary::after,\s*\.regional-programs\[open\] > summary::after\s*\{\s*transform:\s*rotate\(90deg\)/);
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)\s*\{[^]*?\.about-disclosure > summary::after,\s*\.regional-programs > summary::after\s*\{\s*transition:\s*none/);
+});
+
 test("server-renders the monitoring ledger on its own route", async () => {
   const response = await render("/radar");
   assert.equal(response.status, 200);
@@ -204,6 +235,24 @@ test("serves search discovery metadata from the custom domain", async () => {
   const sitemap = await sitemapResponse.text();
   assert.match(sitemap, /<loc>https:\/\/mesure\.art-monosashi\.com<\/loc>/);
   assert.match(sitemap, /<loc>https:\/\/mesure\.art-monosashi\.com\/radar<\/loc>/);
+});
+
+test("funding eligibility reflects program-specific applicant rules", async () => {
+  const funding = JSON.parse(await readFile(new URL("data/funding.json", root), "utf8"));
+  const fundingById = new Map(funding.map((record) => [record.id, record]));
+
+  const representation = fundingById.get("cca-representation").eligibility;
+  assert.equal(Object.hasOwn(representation, "organizationRegisteredInCanada"), false);
+  assert.equal(representation.organizationVerificationRequired, true);
+
+  const usArtists = fundingById.get("usartists-international-2026").eligibility;
+  assert.equal(Object.hasOwn(usArtists, "representativeStatuses"), false);
+
+  const creativeProjects = fundingById.get("iac-creative-projects-fy27").eligibility;
+  assert.deepEqual(creativeProjects.individualStatuses, ["citizen", "permanent"]);
+  assert.deepEqual(creativeProjects.verificationStatuses, [
+    "protected", "permanent_pending", "temporary_work", "temporary_no_work",
+  ]);
 });
 
 test("opportunity and funding records preserve evidence fields", async () => {
@@ -361,14 +410,15 @@ test("opportunity and funding records preserve evidence fields", async () => {
   }
 
   assert.equal(funding.length, 75);
-  assert.equal(funding.filter((record) => record.deadlineDate !== null).length, 50);
-  assert.equal(funding.filter((record) => record.deadlineDate === null).length, 25);
+  assert.equal(funding.filter((record) => record.deadlineDate !== null).length, 53);
+  assert.equal(funding.filter((record) => record.deadlineDate === null).length, 22);
   assert.equal(fundingById.get("cca-touring").deadlineDate, "2027-02-03");
   assert.equal(fundingById.get("calq-travel").deadlineDate, null);
   assert.equal(fundingById.get("bcac-performing-artists-2026").deadlineDate, "2026-05-27");
   assert.equal(fundingById.get("nunavut-commissioners-arts-award").availability, "closed");
   assert.equal(fundingById.get("nunavut-commissioners-arts-award").deadlineDate, "2025-12-15");
-  assert.equal(fundingById.get("nunavut-arts-contributions-2026-27").availability, "closed");
+  assert.equal(fundingById.get("nunavut-arts-contributions-2026-27").availability, undefined);
+  assert.equal(fundingById.get("nunavut-arts-contributions-2026-27").deadlineDate, "2027-01-31");
   assert.equal(fundingById.get("fca-emergency-grants").deadlineDate, null);
   assert.equal(fundingById.get("nefa-nest-fy27").deadlineDate, "2027-04-01");
   assert.equal(fundingById.get("nysca-support-for-artists-fy27").eligibility.fiscalSponsorRequired, true);
@@ -1375,7 +1425,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
   const newcomer = funding.find((record) => record.id === "tac-newcomer-mentorship");
   assert.ok(newcomer.eligibility.individualStatuses.includes("temporary_work"));
   assert.equal(newcomer.eligibility.sinRequired, true);
-  assert.equal(newcomer.eligibility.arrivalOnOrAfter, "2019-01-01");
+  assert.equal(newcomer.eligibility.arrivalOnOrAfter, "2020-01-01");
 
   const ottawa = funding.find((record) => record.id === "ottawa-creation-production");
   assert.deepEqual(ottawa.residencies, ["ottawa"]);
@@ -1383,6 +1433,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
 
   const artworks = funding.find((record) => record.id === "artworks-to-newcomer");
   assert.equal(artworks.kind, "paid_program");
+  assert.equal(artworks.eligibility.arrivalOnOrAfter, "2019-01-01");
   assert.ok(artworks.eligibility.conditionalStatuses.includes("temporary_work"));
 
   const leLevier = funding.find((record) => record.id === "quebec-city-le-levier");
@@ -1412,7 +1463,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
 
   const microGrants = funding.find((record) => record.id === "cca-microgrants");
   assert.equal(microGrants.name, "Canada Council — Micro-grants");
-  assert.equal(microGrants.verifiedAt, "2026-07-22");
+  assert.equal(microGrants.verifiedAt, "2026-12-24");
   assert.equal(microGrants.sourceUrl, "https://canadacouncil.ca/funding/grants/arts-across-canada-and-abroad");
 
   for (const record of opportunities.filter((item) => item.country !== "Canada")) {

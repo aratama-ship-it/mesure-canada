@@ -1790,15 +1790,16 @@ a {
 }
 
 .regional-programs > summary {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content 10px;
   gap: 12px;
-  justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   padding: 15px 2px 12px;
   cursor: pointer;
   font-size: 0.86rem;
   font-weight: 850;
-  list-style-position: inside;
+  list-style: none;
+  overflow-wrap: anywhere;
 }
 
 .regional-programs > summary:hover,
@@ -2075,11 +2076,13 @@ a {
   list-style: none;
 }
 
-.about-disclosure > summary::-webkit-details-marker {
+.about-disclosure > summary::-webkit-details-marker,
+.regional-programs > summary::-webkit-details-marker {
   display: none;
 }
 
-.about-disclosure > summary::after {
+.about-disclosure > summary::after,
+.regional-programs > summary::after {
   width: 0;
   height: 0;
   border-top: 7px solid transparent;
@@ -2089,7 +2092,8 @@ a {
   transition: transform 160ms ease;
 }
 
-.about-disclosure[open] > summary::after {
+.about-disclosure[open] > summary::after,
+.regional-programs[open] > summary::after {
   transform: rotate(90deg);
 }
 
@@ -2624,5 +2628,10 @@ a.series-card:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .about-disclosure > summary::after,
+  .regional-programs > summary::after {
+    transition: none;
   }
 }

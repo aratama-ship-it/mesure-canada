@@ -193,11 +193,13 @@ export function evaluateFundingEligibility({
     }
   }
 
-  if (profile === "artist" && rules.arrivalOnOrAfter === "2019-01-01") {
-    if (canadaArrival === "unsure") {
+  const arrivalCutoff = rules.arrivalOnOrAfter;
+  if (profile === "artist" && arrivalCutoff !== undefined) {
+    const knownCutoff = arrivalCutoff === "2019-01-01" || arrivalCutoff === "2020-01-01";
+    if (canadaArrival === "unsure" || !knownCutoff) {
       state = raiseState(state, "verify");
       addReason("arrivalUnknown");
-    } else if (canadaArrival === "before_2019") {
+    } else if (canadaArrival === "before_2019" || (arrivalCutoff === "2020-01-01" && canadaArrival === "in_2019")) {
       state = "ineligible";
       addReason("arrivalTooEarly");
     }

@@ -59,7 +59,7 @@ type CollectiveComposition =
 type CollectiveSize = "two" | "three_plus" | "unsure";
 type OrganizationRegistration = "yes" | "no" | "unsure";
 type YesNoUnsure = "yes" | "no" | "unsure";
-type CanadaArrival = "after_2019" | "before_2019" | "unsure";
+type CanadaArrival = "after_2020" | "in_2019" | "before_2019" | "unsure";
 type AgeBand = "under_18" | "eighteen_thirty" | "over_thirty" | "unsure";
 type EligibilityReasonKey =
   | "statusUnknown"
@@ -213,7 +213,7 @@ type Funding = {
     professionalPracticeVerificationRequired?: true;
     sinRequired?: true;
     usPaymentEligibilityRequired?: true;
-    arrivalOnOrAfter?: "2019-01-01";
+    arrivalOnOrAfter?: "2019-01-01" | "2020-01-01";
     ageRange?: { min?: 16 | 18; max?: 30 };
     note: Localized;
     sourceUrl: string;
@@ -460,7 +460,7 @@ const copy = {
     usPaymentStatus: "Pour la voie destinée aux personnes qui n’ont pas la citoyenneté américaine à Houston, remplissez-vous les trois conditions : SSN actif, compte de chèques américain et capacité à recevoir directement la subvention?",
     yesNoUnsure: { unsure: "Je ne sais pas / à vérifier", yes: "Oui", no: "Non" },
     canadaArrival: "Date d’arrivée au Canada",
-    canadaArrivals: { unsure: "Je ne sais pas / à vérifier", after_2019: "Le 1er janvier 2019 ou après", before_2019: "Avant le 1er janvier 2019" },
+    canadaArrivals: { unsure: "Je ne sais pas / à vérifier", after_2020: "Après le 1er janvier 2020", in_2019: "Du 1er janvier 2019 au 1er janvier 2020", before_2019: "Avant le 1er janvier 2019" },
     ageBand: "Votre tranche d’âge",
     ageBands: { unsure: "Je préfère vérifier", under_18: "Moins de 18 ans", eighteen_thirty: "18 à 30 ans", over_thirty: "Plus de 30 ans" },
     collectiveSize: "Taille du collectif",
@@ -712,7 +712,7 @@ const copy = {
     usPaymentStatus: "For Houston applicants who are not U.S. citizens, can you meet all three conditions: an active SSN, a domestic U.S. checking account and the ability to accept the grant directly?",
     yesNoUnsure: { unsure: "Not sure / needs checking", yes: "Yes", no: "No" },
     canadaArrival: "When did you arrive in Canada?",
-    canadaArrivals: { unsure: "Not sure / needs checking", after_2019: "January 1, 2019 or later", before_2019: "Before January 1, 2019" },
+    canadaArrivals: { unsure: "Not sure / needs checking", after_2020: "After January 1, 2020", in_2019: "January 1, 2019 to January 1, 2020", before_2019: "Before January 1, 2019" },
     ageBand: "Your age range",
     ageBands: { unsure: "Prefer to check", under_18: "Under 18", eighteen_thirty: "18–30", over_thirty: "Over 30" },
     collectiveSize: "Collective size",
@@ -930,7 +930,7 @@ const copy = {
     usPaymentStatus: "ヒューストンの非米国市民ルートで必要な3条件（有効なSSN、米国内の当座預金口座、助成金を直接受領できること）をすべて満たせますか？",
     yesNoUnsure: { unsure: "不明・要確認", yes: "はい", no: "いいえ" },
     canadaArrival: "カナダへの到着時期",
-    canadaArrivals: { unsure: "不明・要確認", after_2019: "2019年1月1日以降", before_2019: "2019年1月1日より前" },
+    canadaArrivals: { unsure: "不明・要確認", after_2020: "2020年1月1日より後", in_2019: "2019年1月1日〜2020年1月1日", before_2019: "2019年1月1日より前" },
     ageBand: "年齢区分",
     ageBands: { unsure: "不明・要確認", under_18: "18歳未満", eighteen_thirty: "18〜30歳", over_thirty: "31歳以上" },
     collectiveSize: "コレクティブの主要メンバー数",
@@ -1062,7 +1062,7 @@ const copy = {
     eligibilityHeading: "申請資格の確認",
     eligibilitySource: "申請資格の公式条件を確認 ↗",
     eligibilityReasons: {
-      statusUnknown: "在留資格を確認してください。", statusNotAccepted: "選択した在留資格は、この制度で認められていません。", statusConditional: "有効な許可と受入枠を条件に検討対象となる可能性があります。", statusVerification: "公式ページだけではこの在留資格を判定できません。制度担当へ確認してください。", provinceHistoryUnknown: "州・準州・地域内の居住期間を確認してください。", provinceHistoryTooShort: "居住期間がこの制度の最低条件を満たしていません。", torontoHistoryUnknown: "トロント市内の居住期間を確認してください。", torontoHistoryTooShort: "この制度はトロント市内で1年以上の居住を必要とします。", groupUnknown: "コレクティブの構成を確認してください。", groupNotEnough: "対象条件を満たす主要メンバーの割合が基準に達していません。", groupSizeUnknown: "主要メンバー数を確認してください。", organizationUnknown: "カナダでの法人化・登録状況を確認してください。", organizationNotEligible: "カナダで法人化または登録された団体である必要があります。", usOrganizationUnknown: "米国で対象となる団体資格を確認してください。", usOrganizationNotEligible: "対象となる米国の団体資格が必要です。", fiscalSponsorUnknown: "Fiscal Sponsorの有無を確認してください。", fiscalSponsorMissing: "この制度には対象となるFiscal Sponsorが必要です。", organizationProgramCheck: "団体固有の条件を公式要項で追加確認してください。", sinUnknown: "SINの有無を確認してください。", sinMissing: "この制度には有効なSINが必要です。", usPaymentUnknown: "ヒューストンの非米国市民ルートに必要な受領条件を確認してください。", usPaymentMissing: "ヒューストンの非米国市民ルートには、有効なSSN、米国内の当座預金口座、助成金を直接受領できることが必要です。", arrivalUnknown: "カナダへの到着時期を確認してください。", arrivalTooEarly: "到着時期が新人向けプログラムの対象期間外です。", ageUnknown: "年齢を確認してください。", ageOutOfRange: "選択した年齢区分は制度の対象外です。", professionalPracticeCheck: "プロとしての活動実績、同業者からの評価、収入証明を確認してください。"
+      statusUnknown: "在留資格を確認してください。", statusNotAccepted: "選択した在留資格は、この制度で認められていません。", statusConditional: "有効な許可と受入枠を条件に検討対象となる可能性があります。", statusVerification: "公式ページだけではこの在留資格を判定できません。制度担当へ確認してください。", provinceHistoryUnknown: "州・準州・地域内の居住期間を確認してください。", provinceHistoryTooShort: "居住期間がこの制度の最低条件を満たしていません。", torontoHistoryUnknown: "トロント市内の居住期間を確認してください。", torontoHistoryTooShort: "この制度はトロント市内で1年以上の居住を必要とします。", groupUnknown: "コレクティブの構成を確認してください。", groupNotEnough: "対象条件を満たす主要メンバーの割合が基準に達していません。", groupSizeUnknown: "主要メンバー数を確認してください。", organizationUnknown: "カナダでの法人化・登録状況を確認してください。", organizationNotEligible: "カナダで法人化または登録された団体である必要があります。", usOrganizationUnknown: "米国で対象となる団体資格を確認してください。", usOrganizationNotEligible: "対象となる米国の団体資格が必要です。", fiscalSponsorUnknown: "Fiscal Sponsorの有無を確認してください。", fiscalSponsorMissing: "この制度には対象となるFiscal Sponsorが必要です。", organizationProgramCheck: "団体固有の条件を公式要項で追加確認してください。", sinUnknown: "SINの有無を確認してください。", sinMissing: "この制度には有効なSINが必要です。", usPaymentUnknown: "ヒューストンの非米国市民ルートに必要な受領条件を確認してください。", usPaymentMissing: "ヒューストンの非米国市民ルートには、有効なSSN、米国内の当座預金口座、助成金を直接受領できることが必要です。", arrivalUnknown: "カナダへの到着時期を確認してください。", arrivalTooEarly: "到着時期が、カナダに来て間もない人向けプログラムの対象期間外です。", ageUnknown: "年齢を確認してください。", ageOutOfRange: "選択した年齢区分は制度の対象外です。", professionalPracticeCheck: "プロとしての活動実績、同業者からの評価、収入証明を確認してください。"
     },
     states: { possible: "公表条件には適合", conditional: "条件を満たせば可能性あり", verify: "個別確認が必要", ineligible: "入力条件では対象外" },
     purposes: { mobility_export: "渡航・国外展開", home_base_creation: "居住地での創作", career_support: "キャリア・メンタリング" },
@@ -1179,7 +1179,7 @@ const collectiveCompositionOptions: CollectiveComposition[] = ["unsure", "all", 
 const collectiveSizeOptions: CollectiveSize[] = ["unsure", "two", "three_plus"];
 const organizationRegistrationOptions: OrganizationRegistration[] = ["unsure", "yes", "no"];
 const yesNoUnsureOptions: YesNoUnsure[] = ["unsure", "yes", "no"];
-const canadaArrivalOptions: CanadaArrival[] = ["unsure", "after_2019", "before_2019"];
+const canadaArrivalOptions: CanadaArrival[] = ["unsure", "after_2020", "in_2019", "before_2019"];
 const ageBandOptions: AgeBand[] = ["unsure", "under_18", "eighteen_thirty", "over_thirty"];
 const stateOrder: Record<MatchState, number> = { possible: 0, conditional: 1, verify: 2, ineligible: 3 };
 
@@ -1601,7 +1601,11 @@ export function OpportunityWorkbench() {
       .filter((funding) => supportsResidence(funding, residence))
       .filter((funding) => discipline === "all" || funding.disciplines.includes("all") || funding.disciplines.includes(discipline))
       .map((funding) => ({ funding, assessment: evaluateFundingEligibility({ funding, baseState: "possible", ...answers }) as Assessment }))
-      .sort((a, b) => stateOrder[a.assessment.state] - stateOrder[b.assessment.state] || a.funding.name.localeCompare(b.funding.name));
+      .sort((a, b) => (
+        Number(a.funding.availability === "closed") - Number(b.funding.availability === "closed")
+        || stateOrder[a.assessment.state] - stateOrder[b.assessment.state]
+        || a.funding.name.localeCompare(b.funding.name)
+      ));
   }, [answers, discipline, profile, residence, selectedCandidate]);
 
   const fundingContextKey = [
