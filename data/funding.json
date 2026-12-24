@@ -194,8 +194,8 @@
   },
   {
     "id": "cca-touring",
-    "deadlineDate": "2026-10-07",
-    "nextCheckDate": "2026-09-07",
+    "deadlineDate": "2027-02-03",
+    "nextCheckDate": "2027-01-04",
     "name": "Canada Council — Circulation and Touring",
     "funder": "Canada Council for the Arts",
     "profiles": ["artist", "collective", "organization"],
@@ -203,7 +203,7 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "Prochaine échéance : 7 octobre 2026", "en": "Next deadline: October 7, 2026", "ja": "次回締切：2026年10月7日" },
+    "deadline": { "fr": "Prochaine échéance : 3 février 2027; puis 9 juin et 6 octobre 2027", "en": "Next deadline: February 3, 2027; then June 9 and October 6, 2027", "ja": "次回締切：2027年2月3日（その後は6月9日、10月6日）" },
     "amount": {
       "fr": "Jusqu’à 200 000 $, maximum 50 % des coûts admissibles",
       "en": "Up to $200,000, maximum 50% of eligible costs",
@@ -224,12 +224,12 @@
       "verifiedAt": "2026-07-20"
     },
     "sourceUrl": "https://canadacouncil.ca/funding/grants/arts-across-canada-and-abroad",
-    "verifiedAt": "2026-07-20"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "cca-residencies",
-    "deadlineDate": "2026-10-21",
-    "nextCheckDate": "2026-09-21",
+    "deadlineDate": "2027-02-17",
+    "nextCheckDate": "2027-01-18",
     "name": "Canada Council — International Residencies",
     "funder": "Canada Council for the Arts",
     "profiles": ["artist", "collective", "organization"],
@@ -237,7 +237,7 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "Prochaine échéance : 21 octobre 2026", "en": "Next deadline: October 21, 2026", "ja": "次回締切：2026年10月21日" },
+    "deadline": { "fr": "Prochaine échéance : 17 février 2027; puis 16 juin et 13 octobre 2027", "en": "Next deadline: February 17, 2027; then June 16 and October 13, 2027", "ja": "次回締切：2027年2月17日（その後は6月16日、10月13日）" },
     "amount": { "fr": "Montant déterminé dans le portail selon le profil", "en": "Amount determined in the portal by applicant profile", "ja": "申請者区分に応じてポータル上で金額を確認" },
     "coverage": ["travel", "stay", "production"],
     "cashflow": { "fr": "Délai de réponse habituel d’environ 5 mois", "en": "Typical decision time is about 5 months", "ja": "通常、審査結果まで約5か月" },
@@ -254,12 +254,12 @@
       "verifiedAt": "2026-07-20"
     },
     "sourceUrl": "https://canadacouncil.ca/funding/grants/arts-across-canada-and-abroad",
-    "verifiedAt": "2026-07-20"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "cca-coproductions",
-    "deadlineDate": "2026-11-04",
-    "nextCheckDate": "2026-10-05",
+    "deadlineDate": "2027-04-14",
+    "nextCheckDate": "2027-03-15",
     "name": "Canada Council — International Co-productions",
     "funder": "Canada Council for the Arts",
     "profiles": ["collective", "organization"],
@@ -267,7 +267,7 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "Prochaine échéance : 4 novembre 2026", "en": "Next deadline: November 4, 2026", "ja": "次回締切：2026年11月4日" },
+    "deadline": { "fr": "Prochaine échéance : 14 avril 2027; puis 10 novembre 2027", "en": "Next deadline: April 14, 2027; then November 10, 2027", "ja": "次回締切：2027年4月14日（その後は11月10日）" },
     "amount": { "fr": "Montant déterminé dans le portail selon le profil", "en": "Amount determined in the portal by applicant profile", "ja": "申請者区分に応じてポータル上で金額を確認" },
     "coverage": ["production", "fees", "travel"],
     "cashflow": { "fr": "Délai de réponse habituel d’environ 5 mois", "en": "Typical decision time is about 5 months", "ja": "通常、審査結果まで約5か月" },
@@ -283,12 +283,12 @@
       "verifiedAt": "2026-07-20"
     },
     "sourceUrl": "https://canadacouncil.ca/funding/grants/arts-across-canada-and-abroad",
-    "verifiedAt": "2026-07-20"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "cam-collectives",
-    "deadlineDate": "2026-08-19",
-    "nextCheckDate": "2026-11-01",
+    "deadlineDate": "2027-02-24",
+    "nextCheckDate": "2027-01-25",
     "name": "CAM — Aide aux projets pour les collectifs d’artistes",
     "funder": "Conseil des arts de Montréal",
     "profiles": ["collective"],
@@ -296,8 +296,7 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "availability": "closed",
-    "deadline": { "fr": "Échéance 2026 : 19 août à 17 h (terminée)", "en": "2026 deadline: August 19 at 5:00 p.m. (closed)", "ja": "2026年8月19日17:00締切（受付終了）" },
+    "deadline": { "fr": "Prochaine échéance : 24 février 2027; puis 18 août 2027", "en": "Next deadline: February 24, 2027; then August 18, 2027", "ja": "次回締切：2027年2月24日（その後は8月18日）" },
     "amount": { "fr": "Montant selon le projet et le cadre du programme", "en": "Amount varies by project and program framework", "ja": "プロジェクト内容と制度の枠組みにより異なる" },
     "coverage": ["research", "creation", "production"],
     "cashflow": { "fr": "Modalités de versement décrites dans le programme", "en": "Payment terms are described in the program", "ja": "支給条件は制度要項に記載" },
@@ -310,15 +309,15 @@
         "ja": "申請代表者は市民または永住者でモントリオール島内居住が必要です。メンバーの3分の2以上も市民または永住者でなければなりません。"
       },
       "sourceUrl": "https://www.artsmontreal.org/aides/programmes/aide-projets-collectifs-artistes",
-      "verifiedAt": "2026-08-06"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.artsmontreal.org/aides/programmes/aide-projets-collectifs-artistes",
-    "verifiedAt": "2026-08-24"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "oac-touring",
     "deadlineDate": "2026-10-22",
-    "nextCheckDate": "2026-09-22",
+    "nextCheckDate": "2027-02-01",
     "name": "Ontario Arts Council — Touring and Circulation Projects",
     "funder": "Ontario Arts Council",
     "profiles": ["artist", "collective", "organization"],
@@ -326,10 +325,11 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "Prochaine échéance : 22 octobre 2026 à 13 h HE", "en": "Next deadline: October 22, 2026 at 1 p.m. ET", "ja": "次回締切：2026年10月22日 午後1時（東部時間）" },
+    "availability": "closed",
+    "deadline": { "fr": "Programme terminé; remplacé en 2027 par l’Ontario Arts Presentation and Touring Fund, ouverture prévue en février 2027", "en": "Program ended; replaced in 2027 by the Ontario Arts Presentation and Touring Fund, expected to open in February 2027", "ja": "この制度は終了。2027年から後継のOntario Arts Presentation and Touring Fundに移行（2027年2月に受付開始予定）" },
     "amount": { "fr": "Jusqu’à 30 000 $; jusqu’à 60 000 $ pour certains organismes", "en": "Up to $30,000; up to $60,000 for some organizations", "ja": "最大3万カナダドル。一部団体は最大6万カナダドル" },
     "coverage": ["travel", "stay", "visa", "transport", "promotion", "fees", "touring"],
-    "cashflow": { "fr": "Au moins 3 engagements avec des hôtes distincts et une invitation confirmée", "en": "At least 3 engagements with distinct hosts and one confirmed presenter invitation", "ja": "異なる主催者による3件以上の公演と、少なくとも1件の確定した招待が必要" },
+    "cashflow": { "fr": "Ancien programme : au moins 3 engagements avec des hôtes distincts et une invitation confirmée", "en": "Former program: at least 3 engagements with distinct hosts and one confirmed presenter invitation", "ja": "旧制度の条件：異なる主催者による3件以上の公演と、少なくとも1件の確定した招待" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "permanent_pending"],
       "representativeStatuses": ["citizen", "permanent", "permanent_pending"],
@@ -338,15 +338,15 @@
       "organizationRegisteredInCanada": true,
       "organizationVerificationRequired": true,
       "note": {
-        "fr": "Les individus doivent avoir 18 ans, un statut accepté et 12 mois de résidence en Ontario. Les critères propres aux groupes et organismes doivent aussi être vérifiés. Les concours sont généralement exclus.",
-        "en": "Individuals must be 18+, hold an accepted status and have 12 months in Ontario. Group and organization rules also require checking. Competitions are generally ineligible.",
-        "ja": "個人は18歳以上、対象となる在留資格、直近12か月のオンタリオ居住が必要です。グループ・団体固有の条件も確認してください。コンペ参加は原則対象外です。"
+        "fr": "L’ancien programme exigeait d’avoir 18 ans ou plus, un statut accepté et 12 mois de résidence en Ontario. Les conditions définitives du nouveau fonds ne sont pas encore publiées; elles sont attendues d’ici février 2027.",
+        "en": "The former program required individuals to be 18 or older, hold an accepted status and have 12 months in Ontario. The new fund’s final conditions are not published yet; they are expected by February 2027.",
+        "ja": "旧制度では、個人は18歳以上、対象となる在留資格、直近12か月のオンタリオ居住が条件でした。新しい基金の確定した条件は未公表で、2027年2月までに公表予定です。"
       },
-      "sourceUrl": "https://www.arts.on.ca/grants/general-granting-information/guide-to-project-programs",
-      "verifiedAt": "2026-07-20"
+      "sourceUrl": "https://www.arts.on.ca/grants/grant-programs/ontario-arts-presentation-and-touring-fund/",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.arts.on.ca/grants/touring-and-circulation-projects",
-    "verifiedAt": "2026-07-20"
+    "sourceUrl": "https://www.arts.on.ca/news-impact/2026/new-oac-project-grant-programs-launching-in-2027/",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "oac-market-travel",
@@ -385,7 +385,7 @@
   {
     "id": "tac-music",
     "deadlineDate": "2026-09-03",
-    "nextCheckDate": "2026-12-01",
+    "nextCheckDate": "2027-03-01",
     "name": "Toronto Arts Council — Music Creation & Audio Recording",
     "funder": "Toronto Arts Council",
     "profiles": ["artist"],
@@ -394,7 +394,7 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "3 septembre 2026 (terminée)", "en": "September 3, 2026 (closed)", "ja": "2026年9月3日締切（受付終了）" },
+    "deadline": { "fr": "3 septembre 2026 (terminée); prochaine date non publiée", "en": "September 3, 2026 (closed); next date not published", "ja": "2026年9月3日締切（受付終了）。次回日程は未公表" },
     "amount": { "fr": "Création 10 000 $; démo/EP 8 000 $; album 15 000 $", "en": "Creation $10,000; demo/EP $8,000; full-length $15,000", "ja": "創作1万、デモ／EP 8,000、フルアルバム1万5,000カナダドルまで" },
     "coverage": ["creation", "production", "recording", "fees"],
     "cashflow": { "fr": "Les tournées, voyages et dépenses hors Toronto ne sont pas admissibles", "en": "Touring, travel and expenses outside Toronto are ineligible", "ja": "ツアー、渡航、トロント市外の支出は対象外" },
@@ -409,10 +409,10 @@
         "ja": "18歳以上の個人アーティストで、トロント市に現在居住し、1年以上の居住歴とSINが必要です。制度ページでは市民、永住者、永住申請中が対象です。"
       },
       "sourceUrl": "https://torontoartscouncil.org/grants/music-creation-and-recording/",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://torontoartscouncil.org/grants/music-creation-and-recording/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "tac-newcomer-mentorship",
@@ -482,7 +482,7 @@
   {
     "id": "ottawa-creation-production",
     "deadlineDate": "2026-12-02",
-    "nextCheckDate": "2026-11-02",
+    "nextCheckDate": "2027-09-01",
     "name": "City of Ottawa — Creation and Production Fund for Professional Artists",
     "funder": "City of Ottawa",
     "profiles": ["artist"],
@@ -490,7 +490,8 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "Programme 2027 : 2 décembre 2026", "en": "2027 program: December 2, 2026", "ja": "2027年度締切：2026年12月2日" },
+    "availability": "closed",
+    "deadline": { "fr": "Programme 2027 : 2 décembre 2026 (terminée); prochaine date non publiée", "en": "2027 program: December 2, 2026 (closed); next date not published", "ja": "2027年度分は2026年12月2日締切（受付終了）。次回日程は未公表" },
     "amount": { "fr": "Jusqu’à 10 000 $ pour la création; 15 000 $ pour la production", "en": "Up to $10,000 for creation; $15,000 for production", "ja": "創作は最大1万、制作は最大1万5,000カナダドル" },
     "coverage": ["research", "creation", "production", "fees"],
     "cashflow": { "fr": "Artiste professionnel de 18 ans ou plus, résident actuel de la ville d’Ottawa", "en": "Professional artist age 18+, currently resident in the City of Ottawa", "ja": "18歳以上のプロアーティストで、オタワ市に現在居住していること" },
@@ -507,7 +508,7 @@
       "verifiedAt": "2026-07-20"
     },
     "sourceUrl": "https://ottawa.ca/en/arts-heritage-and-events/funding-calls-and-opportunities/cultural-funding/creation-and-production-fund-artists/program-information-and-deadline-dates",
-    "verifiedAt": "2026-07-20"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "ottawa-youth-culture",
@@ -542,8 +543,8 @@
   },
   {
     "id": "quebec-city-le-levier",
-    "deadlineDate": "2026-12-01",
-    "nextCheckDate": "2026-11-01",
+    "deadlineDate": "2027-05-01",
+    "nextCheckDate": "2027-04-01",
     "name": "Ville de Québec — Le Levier",
     "funder": "Ville de Québec",
     "profiles": ["artist"],
@@ -552,9 +553,9 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": {
-      "fr": "1er décembre 2026; volet Circuler en continu, au moins 1 mois avant le projet",
-      "en": "December 1, 2026; the Circuler stream is rolling, at least 1 month before the project",
-      "ja": "通常枠の次回締切：2026年12月1日。Circuler枠は随時で、プロジェクトの少なくとも1か月前"
+      "fr": "Dates limites : 1er mai et 1er décembre; volet Circuler en continu, au moins 1 mois avant le projet",
+      "en": "Deadlines: May 1 and December 1; the Circuler stream is rolling, at least 1 month before the project",
+      "ja": "通常枠の締切は5月1日と12月1日。Circuler枠は随時で、プロジェクトの少なくとも1か月前"
     },
     "amount": {
       "fr": "Jusqu’à 5 000 $ (Concrétiser); jusqu’à 2 500 $ (Écrire et développer); 500 à 1 500 $ (Circuler)",
@@ -576,15 +577,15 @@
         "ja": "ケベック・シティ在住の個人プロアーティスト向けで、カナダ市民または永住者が対象です。関与するアーティストの過半数も市内在住であること、プロとしての評価と直近2回の税申告での十分な自営業収入が必要です。一時滞在者は対象外です。"
       },
       "sourceUrl": "https://www.ville.quebec.qc.ca/apropos/programmes-subventions/art-culture/levier/docs/description-mesure-levier.pdf",
-      "verifiedAt": "2026-07-21"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.ville.quebec.qc.ca/apropos/programmes-subventions/art-culture/levier/docs/description-mesure-levier.pdf",
-    "verifiedAt": "2026-07-21"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "oif-artist-mobility-2026",
-    "deadlineDate": "2026-09-14",
-    "nextCheckDate": "2026-09-07",
+    "deadlineDate": "2026-12-18",
+    "nextCheckDate": "2027-03-15",
     "name": "OIF — Soutien à la mobilité des artistes 2026",
     "funder": "Organisation internationale de la Francophonie",
     "profiles": ["artist", "collective"],
@@ -592,10 +593,11 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
+    "availability": "closed",
     "deadline": {
-      "fr": "31 août 2026; sélections trimestrielles, dernière sélection à partir du 14 septembre",
-      "en": "August 31, 2026; quarterly selections, with the final selection beginning September 14",
-      "ja": "2026年8月31日締切。四半期ごとに選考し、最終選考は9月14日開始"
+      "fr": "Appel pour la période de mars à juin 2027 clos le 18 décembre 2026; prochain appel non publié",
+      "en": "Call for March–June 2027 closed December 18, 2026; next call not published",
+      "ja": "2027年3〜6月分は2026年12月18日締切（受付終了）。次回募集は未公表"
     },
     "amount": {
       "fr": "Jusqu’à 5 000 € pour la mobilité; jusqu’à 2 500 € pour la circulation de biens culturels, cumulables",
@@ -616,16 +618,16 @@
         "en": "Applicants must be professional artists or constituted collectives, show a genuine Francophone connection, originate from and reside in an OIF member state or government, and have at least two years of practice. Canada–Québec is a member, but Québec residence alone does not prove the “originate from” rule; circus is not named in the live-performance sector list and should be confirmed with OIF.",
         "ja": "プロの個人または正式なコレクティブで、フランコフォニー圏との明確な関係、OIF加盟国・政府の出身かつ居住、2年以上の活動歴が必要です。Canada–Québecは加盟していますが、ケベック居住だけでは「出身」条件を満たすと断定できません。また舞台芸術の列挙にサーカスが明記されていないためOIFへの確認が必要です。"
       },
-      "sourceUrl": "https://www.francophonie.org/sites/default/files/2026-02/AAP_Mobilite_artistes_2026.pdf",
-      "verifiedAt": "2026-08-19"
+      "sourceUrl": "https://www.francophonie.org/sites/default/files/2026-11/AAP_Mobilite_artistes_mars_juin_2027.pdf",
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.francophonie.org/index.php/soutien-la-mobilite-des-artistes-et-circulation-des-biens-culturels-8385",
-    "verifiedAt": "2026-08-19"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "en-piste-training-expense-reimbursement-2026",
-    "deadlineDate": "2026-10-10",
-    "nextCheckDate": "2026-10-08",
+    "deadlineDate": "2027-01-10",
+    "nextCheckDate": "2027-01-08",
     "name": "En Piste — Remboursement des dépenses d’entraînement",
     "funder": "En Piste",
     "profiles": ["artist"],
@@ -634,9 +636,9 @@
     "purpose": "career_support",
     "kind": "grant",
     "deadline": {
-      "fr": "Prochaine fenêtre : du 1er au 10 octobre 2026 pour les factures de juillet à septembre",
-      "en": "Next window: October 1–10, 2026, for July–September invoices",
-      "ja": "次回：2026年10月1〜10日。7〜9月発行の請求書が対象"
+      "fr": "Prochaine période : du 1er au 10 janvier 2027, pour les factures d’octobre à décembre 2026",
+      "en": "Next window: January 1–10, 2027, for October–December 2026 invoices",
+      "ja": "次回受付：2027年1月1〜10日（2026年10〜12月発行の請求書が対象）"
     },
     "amount": {
       "fr": "Jusqu’à 300 $ par trimestre et 650 $ par année civile",
@@ -657,10 +659,10 @@
         "ja": "公式ページでは、対象区分のEn Piste有料会員であること、ケベック居住証明、入会後にケベック州内で発生した対象トレーニング費を求めています。市民権・永住権条件は公開されていないため一時滞在者を自動除外しませんが、プロ会員としての加入資格は確認が必要です。"
       },
       "sourceUrl": "https://enpiste.qc.ca/programme/remboursement-depenses/",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://enpiste.qc.ca/programme/remboursement-depenses/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "en-piste-personalized-training-2026",
@@ -756,7 +758,7 @@
   {
     "id": "bcac-circulation-touring-individuals-2026",
     "deadlineDate": "2026-09-23",
-    "nextCheckDate": "2026-09-17",
+    "nextCheckDate": "2027-02-15",
     "name": "BC Arts Council — Arts Circulation and Touring (Individuals)",
     "funder": "BC Arts Council",
     "profiles": ["artist"],
@@ -764,10 +766,11 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
+    "availability": "closed",
     "deadline": {
-      "fr": "Automne 2026 : demandes acceptées jusqu’au 23 septembre 2026 (traitement des inscriptions suspendu le 16 septembre 23 h 59)",
-      "en": "Fall 2026: applications accepted until September 23, 2026 (registration processing pauses September 16 at 11:59 p.m.)",
-      "ja": "2026年秋期：2026年9月23日まで受付（登録処理は9月16日23:59で一旦停止）"
+      "fr": "Période d’automne 2026 close le 23 septembre; prochaine période non publiée",
+      "en": "Fall 2026 intake closed September 23; next intake not published",
+      "ja": "2026年秋期は9月23日に終了。次回日程は未公表"
     },
     "amount": {
       "fr": "Jusqu’à 25 000 $ pour une tournée rémunérée; jusqu’à 15 000 $ pour les déplacements entrants ou sortants",
@@ -776,9 +779,9 @@
     },
     "coverage": ["travel", "stay", "touring", "fees", "transport"],
     "cashflow": {
-      "fr": "Le premier cycle 2026 prévoyait les résultats au début d’août; le calendrier de paiement du prochain cycle doit être confirmé",
-      "en": "The first 2026 intake expected results in early August; confirm the next intake’s payment schedule",
-      "ja": "2026年第1期は8月上旬に結果予定。次回の支払時期は要確認"
+      "fr": "Résultats de l’automne 2026 attendus au début de janvier 2027; le calendrier du prochain cycle doit être confirmé",
+      "en": "Fall 2026 results are expected in early January 2027; confirm the next intake’s schedule",
+      "ja": "2026年秋期の結果は2027年1月上旬の予定。次回の日程は要確認"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
@@ -789,11 +792,11 @@
         "en": "Established professional artist who is a citizen or permanent resident and has ordinarily lived in B.C. for 12 continuous months. An invitation or confirmation is required; outbound activity generally must be at least 80 km from home base.",
         "ja": "カナダ市民または永住者で、BC州に連続12か月通常居住する確立したプロアーティストが対象。招待・確認書が必要で、州外向け活動は原則として拠点から80km以上離れている必要があります。"
       },
-      "sourceUrl": "https://www.bcartscouncil.ca/app/uploads/sites/508/2026/03/FY2026-27-ACT-Program_Guidelines_Individuals_Intake-1.pdf",
-      "verifiedAt": "2026-09-04"
+      "sourceUrl": "https://www.bcartscouncil.ca/app/uploads/sites/508/2026/08/FY2026-27_Arts-Circulation-and-Touring-Guidelines-for-INDIVIDUALS_Program-Guidelines.pdf",
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.bcartscouncil.ca/program/arts-circulation-and-touring/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "bcac-performing-artists-2026",
@@ -845,7 +848,7 @@
     "disciplines": ["circus", "theatre"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "1er septembre 2026; puis 1er mars 2027", "en": "September 1, 2026; then March 1, 2027", "ja": "2026年9月1日、次回2027年3月1日" },
+    "deadline": { "fr": "Prochaine échéance : 1er mars 2027; puis 1er septembre 2027", "en": "Next deadline: March 1, 2027; then September 1, 2027", "ja": "次回締切：2027年3月1日（その後は9月1日）" },
     "amount": { "fr": "Jusqu’à 18 000 $, jusqu’à 100 % des dépenses admissibles", "en": "Up to $18,000 and up to 100% of eligible expenses", "ja": "最大18,000カナダドル。対象経費の100％まで" },
     "coverage": ["research", "creation", "production", "promotion", "travel", "stay", "training", "fees"],
     "cashflow": { "fr": "Décision généralement quatre à six mois après la date limite", "en": "Decision generally four to six months after the deadline", "ja": "通常、締切から4〜6か月後に結果通知" },
@@ -861,10 +864,10 @@
         "ja": "アルバータ州を主たる住居として1年以上、かつ通常は年6か月以上居住すること。Protected Personはカナダ国内で発給されたオープン就労・就学許可が必要です。法人格のないグループでは、作品の共同所有者全員が条件を満たす必要があります。"
       },
       "sourceUrl": "https://www.affta.ab.ca/funding/find-funding/theatre-individual-project-funding",
-      "verifiedAt": "2026-08-05"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.affta.ab.ca/funding/find-funding/theatre-individual-project-funding",
-    "verifiedAt": "2026-08-05"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "afa-dance-individual-project-2026",
@@ -877,7 +880,7 @@
     "disciplines": ["dance"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "1er septembre 2026; puis 1er mars 2027", "en": "September 1, 2026; then March 1, 2027", "ja": "2026年9月1日、次回2027年3月1日" },
+    "deadline": { "fr": "Prochaine échéance : 1er mars 2027; puis 1er septembre 2027", "en": "Next deadline: March 1, 2027; then September 1, 2027", "ja": "次回締切：2027年3月1日（その後は9月1日）" },
     "amount": { "fr": "Jusqu’à 18 000 $, jusqu’à 100 % des dépenses admissibles", "en": "Up to $18,000 and up to 100% of eligible expenses", "ja": "最大18,000カナダドル。対象経費の100％まで" },
     "coverage": ["research", "creation", "production", "promotion", "travel", "stay", "training", "fees"],
     "cashflow": { "fr": "Décision généralement quatre à six mois après la date limite", "en": "Decision generally four to six months after the deadline", "ja": "通常、締切から4〜6か月後に結果通知" },
@@ -893,15 +896,15 @@
         "ja": "アルバータ州を主たる住居として1年以上、かつ通常は年6か月以上居住すること。Protected Personにはオープン許可が必要です。共同プロジェクトの所有者全員が同じ条件を満たす必要があります。"
       },
       "sourceUrl": "https://www.affta.ab.ca/funding/find-funding/dance-individual-project-funding",
-      "verifiedAt": "2026-08-05"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.affta.ab.ca/funding/find-funding/dance-individual-project-funding",
-    "verifiedAt": "2026-08-05"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "sk-arts-independent-artists-2026",
-    "deadlineDate": "2026-10-01",
-    "nextCheckDate": "2026-09-28",
+    "deadlineDate": "2027-03-15",
+    "nextCheckDate": "2027-02-15",
     "name": "SK Arts — Independent Artists",
     "funder": "SK Arts",
     "profiles": ["artist", "collective"],
@@ -909,14 +912,14 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "1er octobre 2026; puis 15 mars 2027", "en": "October 1, 2026; then March 15, 2027", "ja": "2026年10月1日、次回2027年3月15日" },
+    "deadline": { "fr": "Prochaine échéance : 15 mars 2027; puis 1er octobre 2027", "en": "Next deadline: March 15, 2027; then October 1, 2027", "ja": "次回締切：2027年3月15日（その後は10月1日）" },
     "amount": {
       "fr": "Création: 7 500 $ émergent·e / 18 000 $ établi·e ou collectif; production-présentation: 18 000 $; développement-recherche: 5 000 $",
       "en": "Creation: $7,500 emerging / $18,000 established or collective; production-presentation: $18,000; professional development-research: $5,000",
       "ja": "創作：若手7,500／確立した作家・コレクティブ18,000カナダドル、制作・発表：18,000、研修・調査：5,000"
     },
     "coverage": ["research", "creation", "production", "touring", "travel", "stay", "training", "fees"],
-    "cashflow": { "fr": "Le calendrier public ne précise pas la date de versement; prévoir une marge de trésorerie", "en": "The public guide does not give a payment date; allow for cash-flow margin", "ja": "公開要項に支払日は明記されていないため、立替余力を見込む必要があります" },
+    "cashflow": { "fr": "Résultats en 9 à 12 semaines en moyenne; versement au plus tôt 30 jours avant le début du projet, après approbation du formulaire de paiement", "en": "Results take 9–12 weeks on average; payment comes no earlier than 30 days before the project starts, once the payment form is approved", "ja": "結果は平均9〜12週間。支払いは請求書式の承認後で、早くてもプロジェクト開始の30日前" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
       "representativeStatuses": ["citizen", "permanent"],
@@ -928,16 +931,16 @@
         "en": "Professional artist with a permanent Saskatchewan address for at least one year, living there at least six months per year and practising there for one year. For a collective, at least 50% of members must be professional artists and at least 50% eligible Saskatchewan residents.",
         "ja": "サスカチュワン州に恒久的住所を1年以上置き、年6か月以上居住し、州内で1年以上活動するプロアーティストが対象。コレクティブはメンバーの50％以上がプロ、かつ50％以上が同州の対象居住者である必要があります。"
       },
-      "sourceUrl": "https://www.sk-arts.ca/files/funding/packages/IA_Guidelines_-_2025-01.pdf",
-      "verifiedAt": "2026-09-04"
+      "sourceUrl": "https://sk-arts.ca/wp-content/uploads/2026/08/IA-Guidelines-2026-06-1.pdf",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.sk-arts.ca/grants/grants-by-type/artists/independent-artists.html",
-    "verifiedAt": "2026-09-04"
+    "sourceUrl": "https://www.sk-arts.ca/independent-artists/",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "mac-create-2026",
-    "deadlineDate": "2026-10-10",
-    "nextCheckDate": "2026-09-10",
+    "deadlineDate": "2027-03-20",
+    "nextCheckDate": "2027-02-22",
     "name": "Manitoba Arts Council — Create",
     "funder": "Manitoba Arts Council",
     "profiles": ["artist"],
@@ -945,25 +948,25 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "10 octobre 2026; puis 20 mars 2027", "en": "October 10, 2026; then March 20, 2027", "ja": "2026年10月10日、次回2027年3月20日" },
+    "deadline": { "fr": "Prochaine échéance : 20 mars 2027; puis 10 octobre 2027", "en": "Next deadline: March 20, 2027; then October 10, 2027", "ja": "次回締切：2027年3月20日（その後は10月10日）" },
     "amount": { "fr": "Jusqu’à 7 500 $ (émergent), 10 000 $ (mi-carrière) ou 15 000 $ (établi)", "en": "Up to $7,500 emerging, $10,000 mid-career or $15,000 established", "ja": "若手最大7,500、中堅10,000、確立した作家15,000カナダドル" },
     "coverage": ["research", "creation", "fees", "stay"],
-    "cashflow": { "fr": "Résultats normalement communiqués dans les 12 semaines suivant la date limite", "en": "Results are normally communicated within 12 weeks of the deadline", "ja": "通常、締切から12週間以内に結果通知" },
+    "cashflow": { "fr": "Résultats normalement communiqués de 14 à 16 semaines après la date limite", "en": "Results are normally communicated 14–16 weeks after the deadline", "ja": "通常、締切から14〜16週間後に結果通知" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
       "minimumProvinceMonths": 12,
       "professionalPracticeVerificationRequired": true,
       "note": { "fr": "Artiste professionnel·le, citoyen·ne ou résident·e permanent·e, avec adresse physique au Manitoba et au moins une année complète de résidence.", "en": "Professional artist who is a citizen or permanent resident, with a physical Manitoba address and at least one full year of residence.", "ja": "カナダ市民または永住者のプロアーティストで、マニトバ州に住所を持ち、1年以上居住していることが必要です。" },
       "sourceUrl": "https://artscouncil.mb.ca/grants/general-guidelines/",
-      "verifiedAt": "2026-07-22"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://artscouncil.mb.ca/grants/create/",
-    "verifiedAt": "2026-07-22"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "mac-travel-professional-development-2026",
-    "deadlineDate": "2026-11-01",
-    "nextCheckDate": "2026-10-15",
+    "deadlineDate": null,
+    "nextCheckDate": "2027-02-15",
     "name": "Manitoba Arts Council — Learn: Travel / Professional Development",
     "funder": "Manitoba Arts Council",
     "profiles": ["artist"],
@@ -971,25 +974,25 @@
     "disciplines": ["all"],
     "purpose": "career_support",
     "kind": "grant",
-    "deadline": { "fr": "1er septembre 2026; puis 1er novembre 2026", "en": "September 1, 2026; then November 1, 2026", "ja": "2026年9月1日、次回11月1日" },
+    "deadline": { "fr": "Six dates limites par an : 1er janvier, 1er mars, 1er mai, 1er juillet, 1er septembre et 1er novembre", "en": "Six deadlines a year: January 1, March 1, May 1, July 1, September 1 and November 1", "ja": "年6回締切：1月1日、3月1日、5月1日、7月1日、9月1日、11月1日" },
     "amount": { "fr": "Jusqu’à 1 000 $", "en": "Up to $1,000", "ja": "最大1,000カナダドル" },
     "coverage": ["travel", "stay", "training", "mentorship", "fees"],
-    "cashflow": { "fr": "Résultats normalement communiqués dans les 12 semaines; ne pas commencer avant la date limite", "en": "Results are normally communicated within 12 weeks; the activity must begin after the deadline", "ja": "通常12週間以内に結果通知。活動開始は締切後である必要があります" },
+    "cashflow": { "fr": "Résultats normalement communiqués dans les 2 mois; ne pas commencer avant la date limite", "en": "Results are normally communicated within 2 months; the activity must begin after the deadline", "ja": "通常2か月以内に結果通知。活動開始は締切後である必要があります" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent"],
       "minimumProvinceMonths": 12,
       "professionalPracticeVerificationRequired": true,
       "note": { "fr": "Pour les artistes professionnel·les et professionnel·les des arts citoyen·nes ou résident·es permanent·es, résidant au Manitoba depuis au moins un an. Soutient notamment ateliers, formation spécialisée, mentorat, lectures et présentations.", "en": "For professional artists and arts/cultural professionals who are citizens or permanent residents and have lived in Manitoba for at least one year. Supports workshops, specialized training, mentorships, readings and presentations.", "ja": "カナダ市民または永住者で、マニトバ州に1年以上居住するプロアーティスト／芸術文化専門職が対象。ワークショップ、専門研修、メンタリング、朗読・発表などを支援します。" },
       "sourceUrl": "https://artscouncil.mb.ca/grants/general-guidelines/",
-      "verifiedAt": "2026-07-22"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://artscouncil.mb.ca/grants/travel-professional-development/",
-    "verifiedAt": "2026-08-05"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "artsnb-creation-2026",
-    "deadlineDate": "2026-10-01",
-    "nextCheckDate": "2026-09-25",
+    "deadlineDate": "2027-04-01",
+    "nextCheckDate": "2027-03-01",
     "name": "artsnb — Creation",
     "funder": "New Brunswick Arts Board / artsnb",
     "profiles": ["artist"],
@@ -997,10 +1000,10 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "1er octobre 2026; puis 1er avril 2027", "en": "October 1, 2026; then April 1, 2027", "ja": "2026年10月1日、次回2027年4月1日" },
+    "deadline": { "fr": "Prochaine échéance : 1er avril 2027; puis 1er octobre 2027", "en": "Next deadline: April 1, 2027; then October 1, 2027", "ja": "次回締切：2027年4月1日（その後は10月1日）" },
     "amount": { "fr": "Jusqu’à 20 000 $; 12 000 $ pour les artistes en début de carrière", "en": "Up to $20,000; $12,000 for early-career artists", "ja": "最大20,000カナダドル。若手区分は12,000カナダドル" },
     "coverage": ["research", "creation", "production", "fees"],
-    "cashflow": { "fr": "Le calendrier public ne précise pas la date de versement; aucune dépense antérieure au dépôt n’est financée", "en": "The public guide does not state a payment date; pre-submission expenses are not funded", "ja": "公開要項に支払日は明記なし。申請前に実施した活動は対象外です" },
+    "cashflow": { "fr": "Résultats dans les 3 mois suivant la date limite; versement intégral dès l’approbation; aucune dépense antérieure au dépôt n’est financée", "en": "Results within 3 months of the deadline; paid in full upon approval; pre-submission expenses are not funded", "ja": "結果通知は締切から3か月以内。承認後に全額支払い。申請前に実施した活動は対象外です" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "permanent_pending"],
       "verificationStatuses": ["protected", "temporary_work", "temporary_no_work"],
@@ -1008,15 +1011,15 @@
       "professionalPracticeVerificationRequired": true,
       "note": { "fr": "Il faut résider au Nouveau-Brunswick depuis 12 mois et être citoyen·ne, résident·e permanent·e, avoir une demande de résidence permanente en cours, ou être affilié·e à une Première Nation de l’Île de la Tortue. La dernière possibilité exige une vérification directe si votre statut n’est pas autrement admissible.", "en": "Applicants must have lived in New Brunswick for 12 months and be a citizen, permanent resident, have a permanent-residence application in process, or have an affiliation with a First Nation on Turtle Island. The last route needs direct confirmation when immigration status does not otherwise qualify.", "ja": "ニューブランズウィック州に12か月居住し、市民、永住者、永住権申請中、またはタートル・アイランドのFirst Nationとの所属関係があること。最後の条件で申請する場合、在留資格だけでは判定できないため制度担当への確認が必要です。" },
       "sourceUrl": "https://artsnb.ca/web/wp-content/uploads/2019/07/Creation-Guidelines_Lignes-directrices-Creation-2.pdf",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://artsnb.ca/web/programs/creation/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "artsnb-career-arts-by-invitation-2026",
-    "deadlineDate": "2026-11-01",
-    "nextCheckDate": "2026-10-01",
+    "deadlineDate": "2027-03-01",
+    "nextCheckDate": "2027-02-01",
     "name": "artsnb — Career Development: Arts by Invitation",
     "funder": "New Brunswick Arts Board / artsnb",
     "profiles": ["artist"],
@@ -1024,10 +1027,10 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "1er novembre 2026", "en": "November 1, 2026", "ja": "2026年11月1日" },
+    "deadline": { "fr": "Prochaine échéance : 1er mars 2027; puis 1er juillet et 1er novembre, ou le jour ouvrable suivant", "en": "Next deadline: March 1, 2027; then July 1 and November 1, or the next business day", "ja": "次回締切：2027年3月1日（その後は7月1日、11月1日。休日の場合は翌営業日）" },
     "amount": { "fr": "Jusqu’à 3 000 $", "en": "Up to $3,000", "ja": "最大3,000カナダドル" },
     "coverage": ["travel", "stay", "fees"],
-    "cashflow": { "fr": "Le calendrier public ne précise pas la date de versement; le projet doit commencer après le dépôt", "en": "The public guide does not state a payment date; the project must start after submission", "ja": "公開要項に支払日は明記なし。プロジェクト開始は申請後である必要があります" },
+    "cashflow": { "fr": "Résultats dans les 8 semaines suivant la date limite; versement intégral dès l’approbation; le projet doit commencer après le dépôt", "en": "Results within 8 weeks of the deadline; paid in full upon approval; the project must start after submission", "ja": "結果通知は締切から8週間以内。承認後に全額支払い。プロジェクト開始は申請後である必要があります" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "permanent_pending"],
       "verificationStatuses": ["protected", "temporary_work", "temporary_no_work"],
@@ -1035,15 +1038,15 @@
       "professionalPracticeVerificationRequired": true,
       "note": { "fr": "Artiste professionnel·le invité·e à présenter son œuvre dans un événement artistique établi à plus de 150 km du domicile. Les mêmes règles de citoyenneté, résidence permanente, demande en cours ou affiliation à une Première Nation s’appliquent.", "en": "Professional artist invited to present work at an established arts event more than 150 km from home. The same citizenship, permanent-residence, pending-application or First Nation affiliation rules apply.", "ja": "自宅から150kmを超える場所の確立した芸術イベントで作品を発表する正式な招待を受けたプロアーティスト向け。市民、永住者、永住権申請中、またはFirst Nation所属関係の条件が適用されます。" },
       "sourceUrl": "https://artsnb.ca/web/wp-content/uploads/2019/07/CD-Arts-by-Invitation_2025_DC-Arts-sur-invitation-1.pdf",
-      "verifiedAt": "2026-07-22"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://artsnb.ca/web/programs/career-development/",
-    "verifiedAt": "2026-07-22"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "artsnb-artist-in-residence-2026",
-    "deadlineDate": "2026-09-01",
-    "nextCheckDate": "2026-11-01",
+    "deadlineDate": null,
+    "nextCheckDate": "2027-04-01",
     "name": "artsnb — Artist in Residence (Artists)",
     "funder": "New Brunswick Arts Board / artsnb",
     "profiles": ["artist"],
@@ -1051,11 +1054,10 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "availability": "closed",
-    "deadline": { "fr": "1er septembre 2026 (terminée)", "en": "September 1, 2026 (closed)", "ja": "2026年9月1日締切（受付終了）" },
+    "deadline": { "fr": "Trois dates limites par an : 1er janvier, 1er mai et 1er septembre, ou le jour ouvrable suivant", "en": "Three deadlines a year: January 1, May 1 and September 1, or the next business day", "ja": "年3回締切：1月1日、5月1日、9月1日（休日の場合は翌営業日）" },
     "amount": { "fr": "Jusqu’à 10 000 $", "en": "Up to $10,000", "ja": "最大10,000カナダドル" },
     "coverage": ["travel", "stay", "research", "creation", "mentorship", "fees"],
-    "cashflow": { "fr": "Le calendrier public ne précise pas la date de versement; la résidence doit commencer après le dépôt", "en": "The public guide does not state a payment date; the residency must start after submission", "ja": "公開要項に支払日は明記なし。レジデンス開始は申請後である必要があります" },
+    "cashflow": { "fr": "Résultats dans les 3 mois suivant la date limite; versement intégral à la réception du rapport de confirmation du projet signé; la résidence doit commencer après le dépôt", "en": "Results within 3 months of the deadline; paid in full once artsnb receives the signed project confirmation report; the residency must start after submission", "ja": "結果通知は締切から3か月以内。署名済みのプロジェクト確認書がartsnbに届いた後に全額支払い。レジデンス開始は申請後である必要があります" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "permanent_pending"],
       "verificationStatuses": ["protected", "temporary_work", "temporary_no_work"],
@@ -1063,15 +1065,15 @@
       "professionalPracticeVerificationRequired": true,
       "note": { "fr": "Artiste professionnel·le du Nouveau-Brunswick accepté·e par un organisme hôte pour une résidence pouvant aller jusqu’à 12 mois, dans la province, ailleurs ou en ligne. Les mêmes voies de statut, y compris la demande de résidence permanente en cours et l’affiliation à une Première Nation, s’appliquent.", "en": "Professional New Brunswick artist accepted by a host organization for a residency of up to 12 months in the province, elsewhere or virtually. The same status routes apply, including a pending permanent-residence application and First Nation affiliation.", "ja": "ニューブランズウィック州のプロアーティストが、州内・州外・オンラインで最長12か月のレジデンスに受入決定されていること。永住権申請中やFirst Nation所属関係を含む同州の資格条件が適用されます。" },
       "sourceUrl": "https://artsnb.ca/web/wp-content/uploads/2019/07/AIR-Artists-Guidelines_2025_Lignes-directrices-AER-Artistes-4.pdf",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://artsnb.ca/web/programs/artist-in-residence/",
-    "verifiedAt": "2026-08-05"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "artsns-grants-individuals-2026",
-    "deadlineDate": "2026-11-15",
-    "nextCheckDate": "2026-10-15",
+    "deadlineDate": "2027-05-15",
+    "nextCheckDate": "2027-04-15",
     "name": "Arts Nova Scotia — Grants to Individuals",
     "funder": "Arts Nova Scotia",
     "profiles": ["artist"],
@@ -1080,9 +1082,9 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": {
-      "fr": "15 novembre 2026; le formulaire rouvre le 15 octobre",
-      "en": "November 15, 2026; the form reopens October 15",
-      "ja": "2026年11月15日締切。申請フォームは10月15日に再開"
+      "fr": "Prochaine échéance : 15 mai 2027, ou le jour ouvrable suivant; le formulaire rouvre le 15 avril",
+      "en": "Next deadline: May 15, 2027, or the next business day; the form reopens April 15",
+      "ja": "次回締切：2027年5月15日（休日の場合は翌営業日）。申請フォームは4月15日に再開"
     },
     "amount": {
       "fr": "Création jusqu’à 15 000 $; présentation ou développement professionnel jusqu’à 5 000 $",
@@ -1105,15 +1107,15 @@
         "ja": "カナダ市民または永住者のプロアーティストで、ノバスコシア州に12か月以上居住していること。一時的な州外滞在は12か月を超えないことが条件です。"
       },
       "sourceUrl": "https://artsns.ca/programs/grants-individuals",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://artsns.ca/programs/grants-individuals",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "artsns-organizations-groups-2026",
-    "deadlineDate": "2026-10-15",
-    "nextCheckDate": "2026-09-15",
+    "deadlineDate": "2027-03-15",
+    "nextCheckDate": "2027-02-15",
     "name": "Arts Nova Scotia — Grants to Organizations and Groups",
     "funder": "Arts Nova Scotia",
     "profiles": ["collective", "organization"],
@@ -1122,9 +1124,9 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "deadline": {
-      "fr": "15 octobre 2026; puis 15 mars 2027",
-      "en": "October 15, 2026; then March 15, 2027",
-      "ja": "2026年10月15日、次回2027年3月15日"
+      "fr": "Prochaine échéance : 15 mars 2027; puis 15 octobre 2027",
+      "en": "Next deadline: March 15, 2027; then October 15, 2027",
+      "ja": "次回締切：2027年3月15日（その後は10月15日）"
     },
     "amount": {
       "fr": "Création-présentation jusqu’à 20 000 $; commande ou développement professionnel jusqu’à 7 500 $",
@@ -1133,9 +1135,9 @@
     },
     "coverage": ["creation", "production", "promotion", "fees", "training"],
     "cashflow": {
-      "fr": "La date de versement n’est pas publiée; les travaux antérieurs à la date limite ne sont pas admissibles",
-      "en": "The payment date is not published; work completed before the deadline is ineligible",
-      "ja": "支払日は公開されていません。締切前に完了した活動は対象外です"
+      "fr": "Résultats de 10 à 12 semaines après la date limite; la date de versement n’est pas publiée; les travaux antérieurs à la date limite ne sont pas admissibles",
+      "en": "Results 10–12 weeks after the deadline; the payment date is not published; work completed before the deadline is ineligible",
+      "ja": "結果通知は締切から10〜12週間後。支払日は公開されていません。締切前に完了した活動は対象外です"
     },
     "eligibility": {
       "representativeStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
@@ -1149,15 +1151,15 @@
         "ja": "コレクティブは3人以上のプロアーティストで構成され、過半数がノバスコシア州在住であること。団体は対象となる州内登録区分を満たす必要があります。代表者の在留資格は公開ページに明記されていないため個別確認が必要です。"
       },
       "sourceUrl": "https://artsns.ca/programs/grants-organizations-and-groups",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://artsns.ca/programs/grants-organizations-and-groups",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "pei-arts-create-fall-2026",
     "deadlineDate": "2026-10-19",
-    "nextCheckDate": "2026-09-21",
+    "nextCheckDate": "2027-03-01",
     "name": "PEI Arts Grants — Create",
     "funder": "Innovation PEI",
     "profiles": ["artist", "collective"],
@@ -1165,10 +1167,11 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
+    "availability": "closed",
     "deadline": {
-      "fr": "Du 21 septembre au 19 octobre 2026 à 16 h",
-      "en": "Opens September 21 and closes October 19, 2026 at 4 p.m.",
-      "ja": "2026年9月21日受付開始、10月19日16時締切"
+      "fr": "Période d’automne close le 19 octobre 2026; prochaine ouverture prévue au printemps 2027",
+      "en": "Fall intake closed October 19, 2026; next opening expected in spring 2027",
+      "ja": "2026年秋期は10月19日に終了。次回は2027年春に受付開始予定"
     },
     "amount": {
       "fr": "Jusqu’à 8 000 $ pour les artistes établi·es ou 5 000 $ pour les artistes émergent·es",
@@ -1177,9 +1180,9 @@
     },
     "coverage": ["research", "creation", "production", "travel", "stay"],
     "cashflow": {
-      "fr": "La page officielle ne précise pas la date de décision ou de versement",
-      "en": "The official page does not state the decision or payment date",
-      "ja": "公式ページに結果通知日・支払日は明記されていません"
+      "fr": "Décision par courriel 6 à 8 semaines après la date limite; versement organisé après la signature de l’entente",
+      "en": "Decision by email 6–8 weeks after the deadline; payment is arranged once the grant agreement is signed",
+      "ja": "結果は締切から6〜8週間でメール通知。支払いは助成契約の署名後に手配"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
@@ -1194,15 +1197,15 @@
         "ja": "PEIを主たる居住地として連続12か月居住すること。グループは過半数が州内在住であること。在留資格は公式ページに明記されていないため、すべての申請者が制度担当へ確認する必要があります。"
       },
       "sourceUrl": "https://www.princeedwardisland.ca/en/service/pei-arts-grants-funding",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.princeedwardisland.ca/en/service/pei-arts-grants-funding",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "pei-arts-share-fall-2026",
     "deadlineDate": "2026-10-19",
-    "nextCheckDate": "2026-09-21",
+    "nextCheckDate": "2027-03-01",
     "name": "PEI Arts Grants — Share",
     "funder": "Innovation PEI",
     "profiles": ["artist", "collective"],
@@ -1210,10 +1213,11 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
+    "availability": "closed",
     "deadline": {
-      "fr": "Du 21 septembre au 19 octobre 2026 à 16 h",
-      "en": "Opens September 21 and closes October 19, 2026 at 4 p.m.",
-      "ja": "2026年9月21日受付開始、10月19日16時締切"
+      "fr": "Période d’automne close le 19 octobre 2026; prochaine ouverture prévue au printemps 2027",
+      "en": "Fall intake closed October 19, 2026; next opening expected in spring 2027",
+      "ja": "2026年秋期は10月19日に終了。次回は2027年春に受付開始予定"
     },
     "amount": {
       "fr": "Jusqu’à 2 500 $ pour les artistes établi·es ou 2 000 $ pour les artistes émergent·es",
@@ -1222,9 +1226,9 @@
     },
     "coverage": ["travel", "stay", "transport", "touring", "fees", "production"],
     "cashflow": {
-      "fr": "Soutient les tournées et présentations dans la province, au Canada ou à l’international; date de versement non publiée",
-      "en": "Supports tours and presentations provincially, nationally or internationally; payment date is not published",
-      "ja": "州内・カナダ国内・海外でのツアーや発表が対象。支払日は公開されていません"
+      "fr": "Soutient les tournées et présentations dans la province, au Canada ou à l’international; versement organisé après la signature de l’entente",
+      "en": "Supports tours and presentations provincially, nationally or internationally; payment is arranged once the grant agreement is signed",
+      "ja": "州内・カナダ国内・海外でのツアーや発表が対象。支払いは助成契約の署名後に手配"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
@@ -1239,15 +1243,15 @@
         "ja": "PEIを主たる居住地として12か月居住し、グループは過半数が州内在住であること。在留資格は公表されていないため、対象と判断する前に確認が必要です。"
       },
       "sourceUrl": "https://www.princeedwardisland.ca/en/service/pei-arts-grants-funding",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.princeedwardisland.ca/en/service/pei-arts-grants-funding",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "pei-arts-learn-fall-2026",
     "deadlineDate": "2026-10-19",
-    "nextCheckDate": "2026-09-21",
+    "nextCheckDate": "2027-03-01",
     "name": "PEI Arts Grants — Learn",
     "funder": "Innovation PEI",
     "profiles": ["artist", "collective"],
@@ -1255,10 +1259,11 @@
     "disciplines": ["all"],
     "purpose": "career_support",
     "kind": "grant",
+    "availability": "closed",
     "deadline": {
-      "fr": "Du 21 septembre au 19 octobre 2026 à 16 h",
-      "en": "Opens September 21 and closes October 19, 2026 at 4 p.m.",
-      "ja": "2026年9月21日受付開始、10月19日16時締切"
+      "fr": "Période d’automne close le 19 octobre 2026; prochaine ouverture prévue au printemps 2027",
+      "en": "Fall intake closed October 19, 2026; next opening expected in spring 2027",
+      "ja": "2026年秋期は10月19日に終了。次回は2027年春に受付開始予定"
     },
     "amount": {
       "fr": "Jusqu’à 2 500 $ établi·e, 2 000 $ émergent·e ou 1 000 $ amateur·rice",
@@ -1283,10 +1288,10 @@
         "ja": "PEIを主たる居住地として12か月居住し、グループは過半数が州内在住であること。アマチュアも対象ですが、在留資格は明記されていないため確認が必要です。"
       },
       "sourceUrl": "https://www.princeedwardisland.ca/en/service/pei-arts-grants-funding",
-      "verifiedAt": "2026-07-23"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.princeedwardisland.ca/en/service/pei-arts-grants-funding",
-    "verifiedAt": "2026-07-23"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "artsnl-professional-projects-2026",
@@ -1420,8 +1425,8 @@
   },
   {
     "id": "yukon-advanced-artist-award-2026",
-    "deadlineDate": "2026-10-01",
-    "nextCheckDate": "2026-09-25",
+    "deadlineDate": "2027-04-01",
+    "nextCheckDate": "2027-03-01",
     "name": "Yukon — Advanced Artist Award",
     "funder": "Government of Yukon — Arts Section",
     "profiles": ["artist"],
@@ -1430,9 +1435,9 @@
     "purpose": "career_support",
     "kind": "grant",
     "deadline": {
-      "fr": "1er octobre 2026, 16 h 30; puis 1er avril 2027",
-      "en": "October 1, 2026 at 4:30 p.m.; then April 1, 2027",
-      "ja": "2026年10月1日16時30分、次回2027年4月1日"
+      "fr": "Prochaine échéance : 1er avril 2027 à 16 h 30; puis 1er octobre 2027",
+      "en": "Next deadline: April 1, 2027 at 4:30 p.m.; then October 1, 2027",
+      "ja": "次回締切：2027年4月1日16時30分（その後は10月1日）"
     },
     "amount": {
       "fr": "Jusqu’à 10 000 $ au niveau A ou 5 000 $ au niveau B",
@@ -1441,9 +1446,9 @@
     },
     "coverage": ["creation", "training", "research", "travel", "stay"],
     "cashflow": {
-      "fr": "La page officielle ne précise pas la date de décision ou de versement",
-      "en": "The official page does not state the decision or payment date",
-      "ja": "公式ページに結果通知日・支払日は明記されていません"
+      "fr": "Décision dans les 8 semaines suivant la date limite; avance de 90 %, puis 10 % après le rapport final",
+      "en": "Decision within 8 weeks of the deadline; 90% paid in advance, 10% after the final report",
+      "ja": "締切から8週間以内に結果通知。90％を前払い、残り10％は最終報告後"
     },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
@@ -1451,20 +1456,20 @@
       "minimumProvinceMonths": 12,
       "professionalPracticeVerificationRequired": true,
       "note": {
-        "fr": "Réservé aux individus ayant vécu au Yukon pendant une année continue et ayant atteint un niveau avancé de pratique. Le statut d’immigration n’est pas précisé sur la page officielle et doit être confirmé.",
-        "en": "For individuals who have lived in Yukon for one continuous year and have reached an advanced level of practice. Immigration status is not specified on the official page and must be confirmed.",
-        "ja": "ユーコンに連続1年間居住し、高度な活動実績を持つ個人アーティストが対象。在留資格は公式ページに明記されていないため確認が必要です。"
+        "fr": "Réservé aux individus ayant vécu au Yukon pendant une année continue avant la date limite et ayant atteint un niveau avancé de pratique. Le guide de financement du gouvernement du Yukon exige la citoyenneté canadienne ou la résidence permanente.",
+        "en": "For individuals who have lived in Yukon for one continuous year before the deadline and have reached an advanced level of practice. The Yukon government’s funding guide requires Canadian citizenship or permanent residence.",
+        "ja": "締切前にユーコンに連続1年間居住し、高度な活動実績を持つ個人アーティストが対象。ユーコン政府の助成案内では、カナダ市民権または永住権が条件とされています。"
       },
       "sourceUrl": "https://yukon.ca/en/arts-and-culture/programs-and-funding/apply-professional-artistic-development-funding",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://yukon.ca/en/arts-and-culture/programs-and-funding/apply-professional-artistic-development-funding",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "yukon-touring-artist-fund-2026",
-    "deadlineDate": "2026-09-15",
-    "nextCheckDate": "2026-09-08",
+    "deadlineDate": "2027-03-15",
+    "nextCheckDate": "2027-02-15",
     "name": "Yukon — Touring Artist Fund",
     "funder": "Government of Yukon — Arts Section",
     "profiles": ["artist", "collective", "organization"],
@@ -1473,9 +1478,9 @@
     "purpose": "mobility_export",
     "kind": "grant",
     "deadline": {
-      "fr": "15 septembre 2026; puis 15 décembre 2026",
-      "en": "September 15, 2026; then December 15, 2026",
-      "ja": "2026年9月15日、次回12月15日"
+      "fr": "Prochaine échéance : 15 mars 2027 à 16 h 30; puis 15 juin, 15 septembre et 15 décembre 2027",
+      "en": "Next deadline: March 15, 2027 at 4:30 p.m.; then June 15, September 15 and December 15, 2027",
+      "ja": "次回締切：2027年3月15日16時30分（その後は6月15日、9月15日、12月15日）"
     },
     "amount": {
       "fr": "Jusqu’à 10 000 $ par tournée",
@@ -1501,10 +1506,10 @@
         "ja": "ユーコンに連続1年間居住するプロのアーティスト、アンサンブル、カンパニー向け。専門的な選考を経た正式招待、2件以上の催事、公演の一般公開が必要です。在留資格は明記されていないため確認が必要です。"
       },
       "sourceUrl": "https://yukon.ca/en/touring-artist-fund",
-      "verifiedAt": "2026-08-19"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://yukon.ca/en/touring-artist-fund",
-    "verifiedAt": "2026-08-19"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nwt-small-arts-project-fund-2026",
@@ -1553,7 +1558,7 @@
   {
     "id": "nwt-medium-arts-project-grant-2026",
     "deadlineDate": "2026-10-31",
-    "nextCheckDate": "2026-10-01",
+    "nextCheckDate": "2027-02-01",
     "name": "Northwest Territories — Medium Arts Project Grant",
     "funder": "Government of the Northwest Territories — Industry, Tourism and Investment",
     "profiles": ["artist", "collective", "organization"],
@@ -1561,10 +1566,11 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
+    "availability": "closed",
     "deadline": {
-      "fr": "Prochaine échéance: 31 octobre 2026",
-      "en": "Next deadline: October 31, 2026",
-      "ja": "次回締切：2026年10月31日"
+      "fr": "Échéance du 31 octobre 2026 passée. Les sources officielles divergent sur la prochaine : 28 février (page web) ou 1er mai (guide)",
+      "en": "The October 31, 2026 deadline has passed. Official sources differ on the next one: February 28 (web page) or May 1 (guide)",
+      "ja": "2026年10月31日締切分は終了。次回は公式の案内が食い違っています（ウェブページは2月28日、要項は5月1日）"
     },
     "amount": {
       "fr": "De 5 001 $ à 15 000 $ par projet",
@@ -1588,11 +1594,11 @@
         "en": "Applicants must have lived in the NWT for at least six months and have completed and reported on at least one Small Arts Project Grant. Organizations must be NWT-registered, in good standing and have an arts mandate. Immigration status is not specified.",
         "ja": "ノースウエスト準州で6か月以上の居住に加え、Small Arts Project Grantの採択事業を少なくとも1件完了・報告済みであることが必要です。団体は準州登録・良好な登録状態・芸術目的が必要です。在留資格は明記されていません。"
       },
-      "sourceUrl": "https://www.iti.gov.nt.ca/en/services/medium-arts-project-grant",
-      "verifiedAt": "2026-07-23"
+      "sourceUrl": "https://gnwt.ca/arts-culture-and-languages/support-artists/arts-project-grant-medium",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.iti.gov.nt.ca/en/services/medium-arts-project-grant",
-    "verifiedAt": "2026-07-23"
+    "sourceUrl": "https://gnwt.ca/arts-culture-and-languages/support-artists/arts-project-grant-medium",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nwt-artist-travel-touring-fund-2026",
@@ -1806,8 +1812,8 @@
   },
   {
     "id": "nefa-nest-fy27",
-    "deadlineDate": "2026-12-01",
-    "nextCheckDate": "2026-11-24",
+    "deadlineDate": "2027-04-01",
+    "nextCheckDate": "2027-03-01",
     "name": "NEFA — New England States Touring (NEST)",
     "funder": "New England Foundation for the Arts",
     "profiles": ["organization"],
@@ -1815,18 +1821,18 @@
     "disciplines": ["all"],
     "purpose": "mobility_export",
     "kind": "grant",
-    "deadline": { "fr": "Prochaine échéance : 1er décembre 2026, premier jour ouvrable de décembre", "en": "Next deadline: December 1, 2026, the first business day of December", "ja": "次回締切：2026年12月1日（12月の最初の営業日）" },
-    "amount": { "fr": "500 $ à 5 000 $; jusqu’à 60 % des honoraires artistiques", "en": "$500–$5,000; up to 60% of the artist fee", "ja": "500〜5,000米ドル。アーティスト料の最大60％" },
+    "deadline": { "fr": "Prochaine échéance : 1er avril 2027; puis premier jour ouvrable d’août et de décembre", "en": "Next deadline: April 1, 2027; then the first business day of August and December", "ja": "次回締切：2027年4月1日（その後は8月と12月の最初の営業日）" },
+    "amount": { "fr": "500 $ à 5 000 $; jusqu’à 60 % des honoraires artistiques, ou la totalité s’ils sont inférieurs à 2 000 $", "en": "$500–$5,000; up to 60% of the artist fee, or the full fee if it is under $2,000", "ja": "500〜5,000米ドル。アーティスト料の最大60％（2,000米ドル未満なら全額も申請可）" },
     "coverage": ["fees", "travel", "stay", "touring"],
     "cashflow": { "fr": "L’artiste doit être marqué NEST-Eligible dans CreativeGround; les projets publics doivent avoir lieu en Nouvelle-Angleterre", "en": "The artist must be marked NEST-Eligible in CreativeGround and the public project must occur in New England", "ja": "アーティストはCreativeGroundでNEST対象登録が必要。一般公開企画をニューイングランド内で実施" },
     "eligibility": {
       "organizationRegisteredInUs": true,
       "note": { "fr": "Le diffuseur doit être un organisme 501(c)(3), une école, un gouvernement tribal reconnu ou une administration, basé en Nouvelle-Angleterre. Les fiscal agents ne sont pas admissibles.", "en": "The presenter must be a New England-based 501(c)(3), school, federally recognized tribal government, or government unit. Fiscal agents are not eligible.", "ja": "ニューイングランド拠点の501(c)(3)、学校、連邦承認部族政府、州・地方政府が対象。Fiscal Agent経由は不可です。" },
-      "sourceUrl": "https://www.nefa.org/NEST",
-      "verifiedAt": "2026-08-05"
+      "sourceUrl": "https://www.nefa.org/grants/find-grant/new-england-states-touring-nest-grant",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://www.nefa.org/NEST",
-    "verifiedAt": "2026-08-05"
+    "sourceUrl": "https://www.nefa.org/grants/find-grant/new-england-states-touring-nest-grant",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "nefa-new-england-presenter-travel",
@@ -1955,7 +1961,7 @@
   {
     "id": "maaa-artistic-innovations-next-cycle",
     "deadlineDate": "2026-09-24",
-    "nextCheckDate": "2026-09-18",
+    "nextCheckDate": "2027-08-02",
     "name": "Mid-America Arts Alliance — Artistic Innovations",
     "funder": "Mid-America Arts Alliance",
     "profiles": ["artist", "organization"],
@@ -1963,8 +1969,9 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "24 septembre 2026, 17 h (heure du Centre); période du projet du 1er janvier au 30 juin 2027", "en": "September 24, 2026, 5:00 p.m. Central Time; eligible project period January 1 – June 30, 2027", "ja": "2026年9月24日17:00（中部時間）締切。対象事業期間は2027年1月1日〜6月30日" },
-    "amount": { "fr": "Jusqu’à 15 000 $; contrepartie de 1:1", "en": "Up to $15,000; 1:1 match required", "ja": "最大15,000米ドル。1対1のマッチング資金が必要" },
+    "availability": "closed",
+    "deadline": { "fr": "Cycle FY27 clos le 24 septembre 2026 (projets du 1er janvier au 30 juin 2027); prochaine période non publiée", "en": "FY27 cycle closed September 24, 2026 (projects January 1–June 30, 2027); next window not published", "ja": "FY27は2026年9月24日に終了（対象事業は2027年1月1日〜6月30日）。次回日程は未公表" },
+    "amount": { "fr": "Jusqu’à 15 000 $; contrepartie de 1:1 pour les organismes, aucune pour les artistes individuels", "en": "Up to $15,000; organizations need a 1:1 match, but individual artists do not", "ja": "最大15,000米ドル。団体は1対1のマッチング資金が必要、個人アーティストは不要" },
     "coverage": ["creation", "production", "fees", "promotion"],
     "cashflow": { "fr": "Pour créer et présenter une œuvre nouvelle, originale ou expérimentale dans la région de six États", "en": "For creating and presenting new, original or experimental work in the six-state region", "ja": "6州地域で新規・独創的・実験的な作品を制作し公開する企画向け" },
     "eligibility": {
@@ -1972,12 +1979,12 @@
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "organizationRegisteredInUs": true,
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "Pour les artistes individuels et organismes artistiques 501(c)(3) de l’Arkansas, du Kansas, du Missouri, du Nebraska, de l’Oklahoma ou du Texas. Les règles d’immigration du prochain cycle doivent être vérifiées.", "en": "For individual artists and 501(c)(3) arts organizations in Arkansas, Kansas, Missouri, Nebraska, Oklahoma or Texas. Immigration rules for the next cycle require verification.", "ja": "アーカンソー、カンザス、ミズーリ、ネブラスカ、オクラホマ、テキサスの個人アーティストおよび501(c)(3)芸術団体向け。次回の在留資格条件は要確認です。" },
+      "note": { "fr": "Pour les artistes individuels et organismes artistiques 501(c)(3) de l’Arkansas, du Kansas, du Missouri, du Nebraska, de l’Oklahoma ou du Texas. En FY27, les artistes individuels devaient avoir 21 ans ou plus, résider à temps plein dans la région et avoir la citoyenneté américaine, la résidence permanente ou un statut de non-résident.", "en": "For individual artists and 501(c)(3) arts organizations in Arkansas, Kansas, Missouri, Nebraska, Oklahoma or Texas. In FY27, individual artists had to be 21 or older, live full-time in the region, and hold U.S. citizenship, permanent residence or non-resident status.", "ja": "アーカンソー、カンザス、ミズーリ、ネブラスカ、オクラホマ、テキサスの個人アーティストおよび501(c)(3)芸術団体向け。FY27の個人枠は、21歳以上、地域内に常住、米国市民・永住者・非居住者資格のいずれかが条件でした。" },
       "sourceUrl": "https://www.maaa.org/programs-grants/artistic-innovations/",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.maaa.org/programs-grants/artistic-innovations/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "maaa-regional-touring-2026-27",
@@ -2087,8 +2094,8 @@
   },
   {
     "id": "vermont-artist-development-fy27",
-    "deadlineDate": "2026-09-07",
-    "nextCheckDate": "2026-09-05",
+    "deadlineDate": "2027-01-24",
+    "nextCheckDate": "2027-01-20",
     "name": "Vermont Arts Council — Artist Development Grant",
     "funder": "Vermont Arts Council",
     "profiles": ["artist", "collective"],
@@ -2096,7 +2103,7 @@
     "disciplines": ["all"],
     "purpose": "career_support",
     "kind": "grant",
-    "deadline": { "fr": "7 septembre 2026", "en": "September 7, 2026", "ja": "2026年9月7日" },
+    "deadline": { "fr": "Prochaine échéance : 24 janvier 2027, la dernière de FY27", "en": "Next deadline: January 24, 2027, the last one for FY27", "ja": "次回締切：2027年1月24日（FY27の最終回）" },
     "amount": { "fr": "Jusqu’à 2 000 $", "en": "Up to $2,000", "ja": "最大2,000米ドル" },
     "coverage": ["training", "travel", "creation", "production", "promotion"],
     "cashflow": { "fr": "Peut soutenir mentorat, conférence, résidence, services professionnels, espace de travail ou certaines fournitures", "en": "May support mentorship, conferences, residencies, professional services, workspace or certain supplies", "ja": "メンタリング、会議、レジデンス、専門サービス、制作場所、一部の材料・機材等が対象" },
@@ -2106,17 +2113,17 @@
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "minimumProvinceMonths": 12,
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "Le cycle précédent exigeait une résidence légale au Vermont depuis au moins un an; vérifiez les documents FY27 au dépôt. Les catégories d’immigration ne sont pas détaillées.", "en": "The prior-cycle application required legal Vermont residence for at least one year; verify the FY27 materials before submitting. Immigration categories are not detailed.", "ja": "前回申請書ではバーモント州に法的に1年以上居住していることが必要でした。FY27書類で再確認してください。在留資格区分は未詳です。" },
-      "sourceUrl": "https://www.vermontartscouncil.org/grants/find-a-grant/artists/artist-development/",
-      "verifiedAt": "2026-09-04"
+      "note": { "fr": "Il faut avoir 18 ans ou plus, résider au Vermont depuis au moins un an avant la date limite et y résider encore au moment de l’octroi. Les catégories d’immigration ne sont pas détaillées.", "en": "Applicants must be 18 or older, have lived in Vermont for at least one year before the deadline, and still live there when the grant is awarded. Immigration categories are not detailed.", "ja": "18歳以上で、締切までに1年以上バーモント州に居住し、助成決定時にも居住していることが必要です。在留資格区分は未詳です。" },
+      "sourceUrl": "https://www.vermontartscouncil.org/wp-content/uploads/2026/11/FY27-ADG-Guidelines_Final.pdf",
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://www.vermontartscouncil.org/grants/find-a-grant/artists/artist-development/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "maine-artist-fellowship-2027",
     "deadlineDate": "2026-10-14",
-    "nextCheckDate": "2026-10-01",
+    "nextCheckDate": "2027-08-16",
     "name": "Maine Arts Commission — Artist Fellowship",
     "funder": "Maine Arts Commission",
     "profiles": ["artist"],
@@ -2124,20 +2131,21 @@
     "disciplines": ["all"],
     "purpose": "career_support",
     "kind": "grant",
-    "deadline": { "fr": "Ouverture le 1er septembre; échéance le 14 octobre 2026", "en": "Opens September 1; deadline October 14, 2026", "ja": "2026年9月1日開始、10月14日締切" },
-    "amount": { "fr": "Montant 2027 non encore publié; le cycle précédent accordait 5 000 $", "en": "2027 amount not yet published; the prior cycle awarded $5,000", "ja": "2027年分の金額は未公表。前回は5,000米ドル" },
+    "availability": "closed",
+    "deadline": { "fr": "Cycle 2027 clos le 14 octobre 2026; prochain cycle non publié", "en": "2027 cycle closed October 14, 2026; next cycle not published", "ja": "2027年度分は2026年10月14日に終了。次回日程は未公表" },
+    "amount": { "fr": "5 000 $ pour le cycle 2027", "en": "$5,000 for the 2027 cycle", "ja": "2027年度は5,000米ドル" },
     "coverage": ["creation", "promotion"],
     "cashflow": { "fr": "Prix au mérite pour l’excellence artistique sur l’ensemble de la carrière", "en": "Merit-based recognition of artistic excellence across a Maine artist’s career", "ja": "メイン州アーティストのキャリア全体における芸術的卓越性を評価する賞" },
     "eligibility": {
       "individualStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "verificationStatuses": ["citizen", "permanent", "protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "professionalPracticeVerificationRequired": true,
-      "note": { "fr": "L’appel 2027 est annoncé, mais ses lignes directrices détaillées ne sont pas encore publiées. La résidence au Maine, le montant et les règles d’immigration doivent être confirmés à l’ouverture.", "en": "The 2027 call is announced, but detailed guidelines are not yet published. Confirm Maine residency, amount and immigration rules when it opens.", "ja": "2027年募集は予告されていますが、詳細要項は未公開です。開始時にメイン州居住条件、金額、在留資格条件を確認してください。" },
-      "sourceUrl": "https://mainearts.maine.gov/Pages/Funding/Grants-Help",
-      "verifiedAt": "2026-09-04"
+      "note": { "fr": "Le cycle 2027 exigeait d’avoir 25 ans ou plus, de résider à temps plein au Maine depuis au moins deux ans et de ne pas être aux études. Les règles d’immigration ne sont pas précisées.", "en": "The 2027 cycle required applicants to be 25 or older, to have lived full-time in Maine for at least two years, and not to be enrolled students. Immigration rules are not stated.", "ja": "2027年度は、25歳以上、メイン州に2年以上常住、在学中でないことが条件でした。在留資格の条件は明記されていません。" },
+      "sourceUrl": "https://mainearts.maine.gov/Pages/Funding/Individual-Artist-Fellowships",
+      "verifiedAt": "2026-12-24"
     },
-    "sourceUrl": "https://mainearts.maine.gov/Pages/Funding/Grants-Help",
-    "verifiedAt": "2026-09-04"
+    "sourceUrl": "https://mainearts.maine.gov/Pages/Funding/Individual-Artist-Fellowships",
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "massachusetts-creative-individuals-fy26",
@@ -2169,8 +2177,8 @@
   },
   {
     "id": "cci-quick-grant-september-2026",
-    "deadlineDate": "2026-09-15",
-    "nextCheckDate": "2026-09-14",
+    "deadlineDate": null,
+    "nextCheckDate": "2027-03-16",
     "name": "Center for Cultural Innovation — Quick Grant",
     "funder": "Center for Cultural Innovation",
     "profiles": ["artist"],
@@ -2178,7 +2186,7 @@
     "disciplines": ["all"],
     "purpose": "career_support",
     "kind": "grant",
-    "deadline": { "fr": "15 septembre 2026 à 11 h 59 HP; cycles mensuels", "en": "September 15, 2026 at 11:59 a.m. PT; monthly cycles", "ja": "2026年9月15日11:59（太平洋時間）。毎月募集" },
+    "deadline": { "fr": "Chaque mois, le 15 à 11 h 59 HP; le dépôt ouvre le 16 du mois précédent", "en": "Every month on the 15th at 11:59 a.m. PT; applications open on the 16th of the month before", "ja": "毎月15日11:59（太平洋時間・午前）締切。受付開始は前月16日" },
     "amount": { "fr": "Jusqu’à 600 $", "en": "Up to $600", "ja": "最大600米ドル" },
     "coverage": ["training", "travel", "fees"],
     "cashflow": { "fr": "Petite aide pour développement professionnel, déplacement, frais d’inscription ou garde de personnes à charge", "en": "Small grant for professional development, travel, registration fees or dependent care", "ja": "専門能力開発、移動、参加費、扶養者のケア費用などを支援" },
@@ -2188,10 +2196,10 @@
       "professionalPracticeVerificationRequired": true,
       "note": { "fr": "Il faut résider à temps plein en Californie et exercer comme artiste, créatif·ve, praticien·ne ou producteur·rice. La page publique ne détaille pas les catégories d’immigration.", "en": "Applicants must currently live full-time in California and work as an artist, creative, practitioner or producer. The public page does not specify immigration categories.", "ja": "現在カリフォルニア州に常住し、アーティスト、クリエイター、実践者、プロデューサーとして活動していることが必要です。在留資格区分は公式ページに明記されていません。" },
       "sourceUrl": "https://cciarts.org/quick-grant/",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://cciarts.org/quick-grant/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "cac-individual-artists-fellowship-next-watch",
@@ -2251,7 +2259,7 @@
   {
     "id": "iac-creative-accelerator-fy27",
     "deadlineDate": "2026-10-14",
-    "nextCheckDate": "2026-10-01",
+    "nextCheckDate": "2027-08-16",
     "name": "Illinois Arts Council — Creative Accelerator Fund",
     "funder": "Illinois Arts Council",
     "profiles": ["artist"],
@@ -2259,7 +2267,8 @@
     "disciplines": ["all"],
     "purpose": "career_support",
     "kind": "grant",
-    "deadline": { "fr": "23 h 59, le 14 octobre 2026", "en": "October 14, 2026, at 11:59 p.m.", "ja": "2026年10月14日23:59締切" },
+    "availability": "closed",
+    "deadline": { "fr": "Cycle FY27 clos le 14 octobre 2026; prochain cycle non publié", "en": "FY27 cycle closed October 14, 2026; next cycle not published", "ja": "FY27は2026年10月14日に終了。次回日程は未公表" },
     "amount": { "fr": "10 000 $ imposables et sans affectation", "en": "$10,000 taxable unrestricted award", "ja": "課税対象・使途自由の10,000米ドル" },
     "coverage": ["creation", "training", "promotion"],
     "cashflow": { "fr": "Soutien sans affectation pour une pratique artistique active et soutenue", "en": "Unrestricted support for an active and sustained artistic practice", "ja": "継続的に活動するアーティストへの使途自由な支援" },
@@ -2269,10 +2278,10 @@
       "professionalPracticeVerificationRequired": true,
       "note": { "fr": "La page du programme exige 21 ans ou plus, une résidence en Illinois établie avant le 14 octobre 2025 et une pratique soutenue. La présélection d’âge reste prudente; vérifiez l’âge exact dans le formulaire.", "en": "The program page requires age 21 or older, Illinois residency established before October 14, 2025, and a sustained practice. The age pre-screen is conservative; verify the exact age rule in the application.", "ja": "21歳以上、2025年10月14日以前からのイリノイ州居住、継続的な活動実績が必要です。画面の年齢判定は18歳以上までの粗い区分のため、21歳条件は申請時に確認してください。" },
       "sourceUrl": "https://arts.illinois.gov/granting-opportunities/grants-programs/creative-accelerator-fund.html",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://arts.illinois.gov/granting-opportunities/grants-programs/creative-accelerator-fund.html",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "austin-elevate-fy27",
@@ -2286,7 +2295,7 @@
     "purpose": "home_base_creation",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "Échéance FY27 : 18 août 2026 (terminée)", "en": "FY27 deadline: August 18, 2026 (closed)", "ja": "FY27締切：2026年8月18日（受付終了）" },
+    "deadline": { "fr": "Cycle FY27 clos en août 2026; FY28 prévu en juillet 2027, dates non publiées", "en": "FY27 cycle closed in August 2026; FY28 planned for July 2027, dates not published", "ja": "FY27は2026年8月に終了。FY28は2027年7月の予定（日付は未公表）" },
     "amount": { "fr": "15 000 $ ou 30 000 $ pour artistes individuels; jusqu’à 80 000 $ selon le type et le budget", "en": "$15,000 or $30,000 for individual artists; up to $80,000 by applicant type and budget", "ja": "個人は15,000または30,000米ドル。申請主体・予算規模により最大80,000米ドル" },
     "coverage": ["creation", "production", "fees", "promotion"],
     "cashflow": { "fr": "Production d’activités artistiques publiques à Austin; dépôt direct ou avec fiscal sponsor", "en": "Production of public arts activity in Austin; direct application or fiscal sponsorship", "ja": "オースティンで一般公開する芸術活動の制作。直接申請またはFiscal Sponsor経由" },
@@ -2301,7 +2310,7 @@
       "verifiedAt": "2026-08-19"
     },
     "sourceUrl": "https://www.austintexas.gov/arts-culture/elevate",
-    "verifiedAt": "2026-08-24"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "austin-nexus-fall-2026",
@@ -2342,7 +2351,7 @@
     "purpose": "career_support",
     "kind": "grant",
     "availability": "closed",
-    "deadline": { "fr": "Échéance FY27 : 18 août 2026 (terminée)", "en": "FY27 deadline: August 18, 2026 (closed)", "ja": "FY27締切：2026年8月18日（受付終了）" },
+    "deadline": { "fr": "Cycle FY27 clos en août 2026; FY28 prévu en juillet 2027, dates non publiées", "en": "FY27 cycle closed in August 2026; FY28 planned for July 2027, dates not published", "ja": "FY27は2026年8月に終了。FY28は2027年7月の予定（日付は未公表）" },
     "amount": { "fr": "Montants FY27 selon la catégorie; enveloppe totale annoncée de 6 M$", "en": "FY27 award amounts vary by category; $6 million total funding announced", "ja": "FY27の金額は区分別。総額600万米ドルの予算を公表" },
     "coverage": ["production", "recording", "promotion", "touring", "fees"],
     "cashflow": { "fr": "Pour musiciens professionnels et promoteurs indépendants, incluant événements, production, tournée promotionnelle et marketing", "en": "For professional musicians and independent promoters, including events, production, promotional touring and marketing", "ja": "プロの音楽家・独立プロモーターによるイベント、制作、宣伝ツアー、マーケティング等を支援" },
@@ -2355,7 +2364,7 @@
       "verifiedAt": "2026-08-19"
     },
     "sourceUrl": "https://www.austintexas.gov/arts-culture/austin-live-music-fund",
-    "verifiedAt": "2026-08-24"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "haa-saci-2027",
@@ -2420,7 +2429,7 @@
   {
     "id": "haa-let-creativity-happen-round3-2026",
     "deadlineDate": "2026-09-26",
-    "nextCheckDate": "2026-09-24",
+    "nextCheckDate": "2027-03-01",
     "name": "Houston Arts Alliance — Let Creativity Happen! Round 3",
     "funder": "Houston Arts Alliance / City of Houston",
     "profiles": ["artist", "collective", "organization"],
@@ -2428,7 +2437,8 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "Ouverture le 28 août; échéance le 26 septembre 2026", "en": "Opens August 28; deadline September 26, 2026", "ja": "2026年8月28日開始、9月26日締切" },
+    "availability": "closed",
+    "deadline": { "fr": "Troisième tour clos le 26 septembre 2026; prochain cycle non publié", "en": "Round 3 closed September 26, 2026; next cycle not published", "ja": "第3ラウンドは2026年9月26日に終了。次回日程は未公表" },
     "amount": { "fr": "Jusqu’à 2 500 $", "en": "Up to $2,500", "ja": "最大2,500米ドル" },
     "coverage": ["creation", "production", "fees"],
     "cashflow": { "fr": "Petite subvention pour activités créatives publiques à Houston", "en": "Small grant for public creative activity in Houston", "ja": "ヒューストンでの一般公開の創作活動向け小規模助成" },
@@ -2438,17 +2448,17 @@
       "conditionalStatuses": ["protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "usPaymentEligibilityRequired": true,
       "organizationVerificationRequired": true,
-      "note": { "fr": "La page 2026 annonce les individus, créatifs, organismes et projets parrainés fiscalement. Confirmez les documents de résidence et les conditions de paiement dans le guide du troisième tour à son ouverture.", "en": "The 2026 page lists individuals, creatives, organizations and fiscally sponsored projects. Confirm residence documents and payment conditions in the Round 3 guide when it opens.", "ja": "2026年ページでは個人、クリエイター、団体、Fiscal Sponsor経由のプロジェクトが対象です。第3ラウンド開始時に居住証明と受領条件を確認してください。" },
+      "note": { "fr": "Ouvert aux individus, organismes et projets parrainés fiscalement. Le troisième tour exigeait une adresse dans les limites de la ville de Houston et, pour les individus, 18 ans ou plus. Les non-résidents des États-Unis devaient avoir un compte chèques américain, un numéro de sécurité sociale actif et pouvoir recevoir des fonds d’un organisme 501(c)(3).", "en": "Open to individuals, organizations and fiscally sponsored projects. Round 3 required an address inside Houston city limits and, for individuals, age 18 or older. Non-U.S. residents needed a U.S. checking account, an active Social Security number and the ability to receive funds from a 501(c)(3).", "ja": "個人、団体、Fiscal Sponsor経由のプロジェクトが対象です。第3ラウンドは、ヒューストン市内の住所と、個人は18歳以上であることが条件でした。米国外の居住者は、米国の当座預金口座、有効な社会保障番号、501(c)(3)団体から資金を受け取れることが必要でした。" },
       "sourceUrl": "https://houstonartsalliance.com/grant-opportunities-and-workshops/",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://houstonartsalliance.com/grant-opportunities-and-workshops/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "haa-citys-initiative-round3-2026",
     "deadlineDate": "2026-09-26",
-    "nextCheckDate": "2026-09-24",
+    "nextCheckDate": "2027-03-01",
     "name": "Houston Arts Alliance — City’s Initiative Round 3",
     "funder": "Houston Arts Alliance / City of Houston",
     "profiles": ["artist", "collective", "organization"],
@@ -2456,7 +2466,8 @@
     "disciplines": ["all"],
     "purpose": "home_base_creation",
     "kind": "grant",
-    "deadline": { "fr": "Ouverture le 28 août; échéance le 26 septembre 2026", "en": "Opens August 28; deadline September 26, 2026", "ja": "2026年8月28日開始、9月26日締切" },
+    "availability": "closed",
+    "deadline": { "fr": "Troisième tour clos le 26 septembre 2026; prochain cycle non publié", "en": "Round 3 closed September 26, 2026; next cycle not published", "ja": "第3ラウンドは2026年9月26日に終了。次回日程は未公表" },
     "amount": { "fr": "Jusqu’à 10 000 $", "en": "Up to $10,000", "ja": "最大10,000米ドル" },
     "coverage": ["creation", "production", "fees", "promotion"],
     "cashflow": { "fr": "Projets artistiques et culturels répondant à des priorités civiques de Houston", "en": "Arts and cultural projects aligned with City of Houston civic priorities", "ja": "ヒューストン市の政策課題に沿う芸術・文化プロジェクト向け" },
@@ -2466,12 +2477,12 @@
       "conditionalStatuses": ["protected", "permanent_pending", "temporary_work", "temporary_no_work"],
       "usPaymentEligibilityRequired": true,
       "organizationVerificationRequired": true,
-      "note": { "fr": "Ouvert aux individus, organismes et projets parrainés fiscalement. Les priorités et preuves propres au troisième tour doivent être confirmées lors de l’ouverture.", "en": "Open to individuals, organizations and fiscally sponsored projects. Confirm Round 3 priorities and evidence requirements when applications open.", "ja": "個人、団体、Fiscal Sponsor経由のプロジェクトが対象です。第3ラウンド固有の重点分野と証明書類は募集開始時に確認してください。" },
+      "note": { "fr": "Ouvert aux individus, organismes et projets parrainés fiscalement. Le troisième tour exigeait une adresse dans les limites de la ville de Houston et, pour les individus, 18 ans ou plus. Les non-résidents des États-Unis devaient avoir un compte chèques américain, un numéro de sécurité sociale actif et pouvoir recevoir des fonds d’un organisme 501(c)(3).", "en": "Open to individuals, organizations and fiscally sponsored projects. Round 3 required an address inside Houston city limits and, for individuals, age 18 or older. Non-U.S. residents needed a U.S. checking account, an active Social Security number and the ability to receive funds from a 501(c)(3).", "ja": "個人、団体、Fiscal Sponsor経由のプロジェクトが対象です。第3ラウンドは、ヒューストン市内の住所と、個人は18歳以上であることが条件でした。米国外の居住者は、米国の当座預金口座、有効な社会保障番号、501(c)(3)団体から資金を受け取れることが必要でした。" },
       "sourceUrl": "https://houstonartsalliance.com/grant-opportunities-and-workshops/",
-      "verifiedAt": "2026-09-04"
+      "verifiedAt": "2026-12-24"
     },
     "sourceUrl": "https://houstonartsalliance.com/grant-opportunities-and-workshops/",
-    "verifiedAt": "2026-09-04"
+    "verifiedAt": "2026-12-24"
   },
   {
     "id": "tca-texas-touring-roster-next-watch",

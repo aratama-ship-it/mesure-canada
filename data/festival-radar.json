@@ -7,7 +7,7 @@
     "region": "Europe",
     "family": "circus",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-15",
     "deadlineLabel": {
       "fr": "15 septembre 2026",
@@ -510,13 +510,13 @@
     "region": "North America",
     "family": "film",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-01",
     "deadlineTimeZone": "Official conflict: CT/PT",
     "deadlineLabel": {
-      "fr": "Ouverture le 28 juillet. Échéances: 25 août, 15 septembre et 1er octobre 2026. Les pages officielles se contredisent sur l’heure limite: la page Film indique 23 h 59 CT, tandis que la page des échéances et les formulaires indiquent 23 h 59 PT. Déposer avant 23 h 59 CT par prudence.",
-      "en": "Opens July 28. Deadlines: August 25, September 15, and October 1, 2026. Official pages conflict on cutoff time: the Film page says 11:59 p.m. CT, while the deadlines page and application pages say 11:59 p.m. PT. Submit by 11:59 p.m. CT to be safe.",
-      "ja": "7月28日受付開始。締切日は2026年8月25日、9月15日、10月1日。公式ページ間で締切時刻が食い違い、公募ページは米中部時間23:59、締切一覧と応募ページは米太平洋時間23:59と記載しています。安全のため米中部時間23:59までに提出してください。"
+      "fr": "Ouverture le 28 juillet. Les échéances étaient les 25 août, 15 septembre et 1er octobre 2026. Les pages officielles se contredisaient sur l’heure limite: la page Film indiquait 23 h 59 CT, tandis que la page des échéances et les formulaires indiquaient 23 h 59 PT.",
+      "en": "Opened July 28. The deadlines were August 25, September 15, and October 1, 2026. Official pages conflicted on cutoff time: the Film page said 11:59 p.m. CT, while the deadlines page and application pages said 11:59 p.m. PT.",
+      "ja": "7月28日に受付を開始し、締切日は2026年8月25日、9月15日、10月1日でした。公式ページ間で締切時刻が食い違い、公募ページは米中部時間23:59、締切一覧と応募ページは米太平洋時間23:59と記載していました。"
     },
     "nextCheckDate": "2026-08-20",
     "sourceUrl": "https://sxsw.com/apply/film-submissions/",
@@ -566,7 +566,7 @@
     "region": "North America",
     "family": "film",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-21",
     "deadlineLabel": {
       "fr": "À 23 h 59 PST: courts internationaux, échéance standard le 3 août et tardive le 31 août; contenus épisodiques, tardive le 11 septembre; longs métrages internationaux, standard le 28 août et tardive le 21 septembre 2026.",
@@ -621,12 +621,12 @@
     "region": "Europe",
     "family": "film",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-15",
     "deadlineLabel": {
-      "fr": "Les films longs, courts et moyens métrages restent ouverts jusqu’au 15 septembre 2026 à 17 h CEST. Jusqu’au 31 août à 17 h CEST: 85 EUR pour un long et 55 EUR pour un court ou moyen métrage, hors TVA; ensuite 110/70 EUR. Les deux voies Art Directions sont closes.",
-      "en": "Feature, short and mid-length films remain open until September 15, 2026 at 5 p.m. CEST. Through August 31 at 5 p.m. CEST, fees excluding VAT are EUR 85 for features and EUR 55 for short or mid-length films; then EUR 110/70. Both Art Directions routes are closed.",
-      "ja": "長編・短編・中編映画は2026年9月15日17時CESTまで受付中です。8月31日17時CESTまでは税別で長編85ユーロ、短・中編55ユーロ、その後は110／70ユーロ。Art Directionsの2枠は終了しました。"
+      "fr": "La date limite pour les films longs, courts et moyens métrages était le 15 septembre 2026 à 17 h CEST. Jusqu’au 31 août à 17 h CEST: 85 EUR pour un long et 55 EUR pour un court ou moyen métrage, hors TVA; ensuite 110/70 EUR. Les deux voies Art Directions sont closes.",
+      "en": "The deadline for feature, short and mid-length films was September 15, 2026 at 5 p.m. CEST. Through August 31 at 5 p.m. CEST, fees excluding VAT were EUR 85 for features and EUR 55 for short or mid-length films; then EUR 110/70. Both Art Directions routes are closed.",
+      "ja": "長編・短編・中編映画の締切は、2026年9月15日17時CESTでした。8月31日17時CESTまでは税別で長編85ユーロ、短・中編55ユーロ、その後は110／70ユーロ。Art Directionsの2枠は終了しました。"
     },
     "deadlineTimeZone": "CEST",
     "nextCheckDate": "2026-08-31",
@@ -1279,7 +1279,7 @@
     "region": "Europe",
     "family": "film",
     "participation": "selection",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-07",
     "deadlineLabel": {
       "fr": "7 septembre 2026",
@@ -2236,12 +2236,12 @@
     "region": "Europe",
     "family": "fringe",
     "participation": "selection",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-31",
     "deadlineLabel": {
-      "fr": "La page d’accueil indique maintenant que les candidatures sont ouvertes. La page de détail répète le 31 octobre 2026 à minuit HST, mais l’appelle à tort « vendredi » alors que cette date tombe un samedi; déposer au plus tard le 30 octobre par prudence. Théâtre, comédie et performance en anglais ou sans paroles; voyage et hébergement à la charge des artistes.",
-      "en": "The homepage now says applications are open. The detail page repeatedly gives October 31, 2026 at midnight HST, but incorrectly calls it Friday even though that date is Saturday; submit by October 30 to be safe. English-language or non-verbal theatre, comedy and performance; artists cover travel and lodging.",
-      "ja": "トップページでは現在応募受付中です。詳細ページは2026年10月31日深夜HSTを繰り返し記載していますが、実際は土曜日なのに「Friday」と表記しています。安全のため10月30日までに提出してください。英語またはノンバーバルの演劇・コメディ・パフォーマンスが対象で、渡航・宿泊は自己負担です。"
+      "fr": "La date limite publiée était le 31 octobre 2026 à minuit HST (un samedi, alors que la page indiquait « vendredi »). Théâtre, comédie et performance en anglais ou sans paroles; voyage et hébergement à la charge des artistes.",
+      "en": "The published deadline was October 31, 2026 at midnight HST (a Saturday, though the page said Friday). English-language or non-verbal theatre, comedy and performance; artists cover travel and lodging.",
+      "ja": "締切は2026年10月31日深夜HSTと掲載されていました（土曜日なのに「Friday」と表記）。英語またはノンバーバルの演劇・コメディ・パフォーマンスが対象で、渡航・宿泊は自己負担です。"
     },
     "deadlineTimeZone": "HST (as published)",
     "nextCheckDate": "2026-10-25",
@@ -2856,18 +2856,18 @@
     "region": "North America",
     "family": "fringe",
     "participation": "selection",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-11-20",
     "deadlineLabel": {
-      "fr": "La voie lève-tôt du 13 août est terminée; la loterie reste ouverte jusqu’au 20 novembre 2026 à 18 h HNE, avec tirage le 22 novembre.",
-      "en": "The August 13 Early Bird route has ended; lottery applications remain open until November 20, 2026 at 6 p.m. EST, with the draw on November 22.",
-      "ja": "8月13日の先着枠は終了しましたが、抽選応募は2026年11月20日18時ESTまで受付中で、抽選は11月22日です。"
+      "fr": "La période lève-tôt du 13 août est terminée. La date limite d’inscription au tirage au sort était le 20 novembre 2026 à 18 h HNE; tirage le 21 novembre, heure de Montréal.",
+      "en": "The August 13 Early Bird route has ended. The lottery deadline was November 20, 2026 at 6 p.m. EST, with the draw on November 21, Montréal time.",
+      "ja": "先着枠は8月13日に終了しました。抽選応募の締切は現地2026年11月20日18時（EST）、抽選日は現地11月21日でした。"
     },
     "deadlineTimeZone": "EST (as published)",
-    "nextCheckDate": "2026-11-13",
+    "nextCheckDate": "2026-11-20",
     "sourceUrl": "https://www.montrealfringe.ca/2027-inscriptions-applications",
     "networkSourceUrl": "https://eventotron.com/seasons/fringemtl-2027/profile",
-    "verifiedAt": "2026-08-19",
+    "verifiedAt": "2026-11-19",
     "decisionGuide": {
       "access": {
         "fr": "Les catégories locales, Canada et International sont ouvertes par lève-tôt puis loterie. Les cinq premières compagnies Canada et les cinq premières International sont acceptées sous réserve du paiement rapide des frais.",
@@ -2887,9 +2887,9 @@
       "quebecAssessment": {
         "state": "conditional",
         "note": {
-          "fr": "Voie locale active. Vérifier la durée, les frais, le lieu, le nombre de représentations, la technique et les conditions de remboursement avant paiement.",
-          "en": "An active local route. Verify running time, fees, venue, performance count, technical conditions and refund terms before paying.",
-          "ja": "現在受付中の地元ルートです。支払前に上演時間、料金、会場、公演数、技術条件、返金条件を確認してください。"
+          "fr": "Voie locale. Vérifier la durée, les frais, le lieu, le nombre de représentations, la technique et les conditions de remboursement avant paiement.",
+          "en": "A local route. Verify running time, fees, venue, performance count, technical conditions and refund terms before paying.",
+          "ja": "地元のルートです。支払前に上演時間、料金、会場、公演数、技術条件、返金条件を確認してください。"
         }
       }
     }
@@ -3786,12 +3786,12 @@
     "region": "Oceania",
     "family": "fringe",
     "participation": "open_access",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-09",
     "deadlineLabel": {
-      "fr": "Candidatures 2027 ouvertes via Eventotron jusqu’au 9 octobre 2026. Festival du 12 février au 6 mars 2027; modèle open access avec production et lieu à la charge de l’artiste.",
-      "en": "2027 applications are open through Eventotron until October 9, 2026. The festival runs February 12–March 6, 2027; it is open access with artist-produced work and an artist-secured venue.",
-      "ja": "2027年応募はEventotronで2026年10月9日まで受付中です。開催は2027年2月12日〜3月6日。オープンアクセス型で、制作と会場確保は出演者が行います。"
+      "fr": "Les candidatures 2027 passaient par Eventotron; la date limite était le 9 octobre 2026. Festival du 12 février au 6 mars 2027; modèle open access avec production et lieu à la charge de l’artiste.",
+      "en": "2027 applications went through Eventotron; the deadline was October 9, 2026. The festival runs February 12–March 6, 2027; it is open access with artist-produced work and an artist-secured venue.",
+      "ja": "2027年の応募はEventotron経由で、締切は2026年10月9日でした。開催は2027年2月12日〜3月6日。オープンアクセス型で、制作と会場確保は出演者が行います。"
     },
     "nextCheckDate": "2026-09-09",
     "sourceUrl": "https://www.fringe.co.nz/artists/",
@@ -3799,9 +3799,9 @@
     "verifiedAt": "2026-08-19",
     "decisionGuide": {
       "access": {
-        "fr": "Festival open access: un projet peut s’inscrire après avoir confirmé un lieu. Le formulaire Eventotron 2027 est actif jusqu’au 9 octobre.",
-        "en": "Open-access festival: a project may register after confirming a venue. The 2027 Eventotron application is active through October 9.",
-        "ja": "会場確保後に登録するオープンアクセス型で、2027年Eventotron応募は10月9日まで有効です。"
+        "fr": "Festival open access: un projet peut s’inscrire après avoir confirmé un lieu. Le formulaire Eventotron 2027 était actif jusqu’au 9 octobre 2026.",
+        "en": "Open-access festival: a project may register after confirming a venue. The 2027 Eventotron application was active through October 9, 2026.",
+        "ja": "会場確保後に登録するオープンアクセス型です。2027年Eventotron応募は2026年10月9日まででした。"
       },
       "applicantCost": {
         "fr": "Inscriptions 2027: 30, 80, 150, 250 ou 350 NZD selon le format. Billetterie: 2,50 NZD par billet au-dessus de 10,01 NZD, sinon 1,50 NZD; frais de traitement international en plus. Lieu, production, technique, accueil, voyage et logement restent à la charge de l’artiste.",
@@ -3816,9 +3816,9 @@
       "quebecAssessment": {
         "state": "self_funded",
         "note": {
-          "fr": "Voie internationale active mais autoproduite. Confirmer lieu, visa, coûts et calendrier avant de déposer; ne pas compter sur un fonds interne encore non publié pour 2027.",
-          "en": "An active but self-produced international route. Confirm venue, visa, costs and schedule before applying; do not rely on internal funding not yet published for 2027.",
-          "ja": "現在応募できる国外向け自主制作ルートです。会場、査証、費用、日程を確認してから登録し、2027年条件未公表の内部助成を前提にしません。"
+          "fr": "Voie internationale autoproduite. Confirmer lieu, visa, coûts et calendrier avant de déposer; ne pas compter sur un fonds interne encore non publié pour 2027.",
+          "en": "A self-produced international route. Confirm venue, visa, costs and schedule before applying; do not rely on internal funding not yet published for 2027.",
+          "ja": "国外からも応募できる自主制作のルートです。会場、査証、費用、日程を確認してから登録し、2027年条件未公表の内部助成を前提にしません。"
         }
       }
     },
@@ -3936,7 +3936,7 @@
     "region": "Africa",
     "family": "showcase",
     "participation": "regional_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-30",
     "deadlineLabel": {
       "fr": "30 octobre 2026. Cirque, arts de rue et marionnettes admissibles; 5 000–15 000 €, jusqu’à 50 % du budget. Un artiste au Québec ne peut pas déposer directement: le porteur doit être une structure africaine ou le réseau culturel français; partenariat possible pour une coproduction Afrique–France.",
@@ -4965,12 +4965,12 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-31",
     "deadlineLabel": {
-      "fr": "Ouvert jusqu’au 31 octobre 2026. Théâtres et troupes professionnels du monde entier peuvent proposer une œuvre pour enfants ou jeunes publics; festival en mai 2027 et sélection finale avant le 15 janvier. La brève annonce 2027 ne précise pas encore cachet, logement, repas ou voyage: demander les conditions avant de budgéter.",
-      "en": "Open through October 31, 2026. Professional theatres and troupes worldwide may submit work for children or young audiences; the festival is in May 2027, with final selection by January 15. The short 2027 notice does not yet state fee, lodging, meals, or travel: request terms before budgeting.",
-      "ja": "2026年10月31日締切で受付中。世界のプロ劇団・団体が子ども／若者向け作品を応募でき、開催は2027年5月、最終選考は1月15日まで。2027年の短い募集告知には出演料・宿泊・食事・渡航条件が未記載のため、予算化前に確認が必要です。"
+      "fr": "La date limite était le 31 octobre 2026. Théâtres et troupes professionnels du monde entier peuvent proposer une œuvre pour enfants ou jeunes publics; festival en mai 2027 et sélection finale avant le 15 janvier. La brève annonce 2027 ne précise pas encore cachet, logement, repas ou voyage: demander les conditions avant de budgéter.",
+      "en": "The deadline was October 31, 2026. Professional theatres and troupes worldwide may submit work for children or young audiences; the festival is in May 2027, with final selection by January 15. The short 2027 notice does not yet state fee, lodging, meals, or travel: request terms before budgeting.",
+      "ja": "締切は2026年10月31日でした。世界のプロ劇団・団体が子ども／若者向け作品を応募でき、開催は2027年5月、最終選考は1月15日まで。2027年の短い募集告知には出演料・宿泊・食事・渡航条件が未記載のため、予算化前に確認が必要です。"
     },
     "nextCheckDate": "2026-10-31",
     "sourceUrl": "https://festivalnpi.co.rs/sr/vesti/otvoren-poziv-za-prijavu-na-6-novosadske-pozorisne-igre",
@@ -5512,12 +5512,12 @@
     "region": "Asia",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-14",
     "deadlineLabel": {
-      "fr": "Candidatures internationales ouvertes jusqu’au 14 octobre 2026 à 23 h 59 GMT+8 pour la résidence 2027. La page actuelle confirme les espaces et l’accueil, mais le PDF lié contient encore des conditions financières 2026: ne pas les reporter.",
-      "en": "International applications are open until October 14, 2026 at 11:59 p.m. GMT+8 for the 2027 residency. The current page confirms spaces and hosting, but its linked PDF still contains 2026 financial terms, which must not be carried forward.",
-      "ja": "2027年国際レジデンスを2026年10月14日23:59 GMT+8まで受付中です。現行ページは制作空間と宿泊を確認できますが、リンクPDFには2026年の金銭条件が残るため流用しません。"
+      "fr": "La date limite internationale pour la résidence 2027 était le 14 octobre 2026 à 23 h 59 GMT+8. La page actuelle confirme les espaces et l’accueil, mais le PDF lié contient encore des conditions financières 2026: ne pas les reporter.",
+      "en": "The international deadline for the 2027 residency was October 14, 2026 at 11:59 p.m. GMT+8. The current page confirms spaces and hosting, but its linked PDF still contains 2026 financial terms, which must not be carried forward.",
+      "ja": "2027年国際レジデンスの締切は、2026年10月14日23:59 GMT+8でした。現行ページでは制作空間と宿泊を確認できますが、リンク先のPDFには2026年の金銭条件が残るため流用しません。"
     },
     "nextCheckDate": "2026-09-14",
     "sourceUrl": "https://lizepuppet.com.tw/news/2027-%E8%97%9D%E8%A1%93%E5%AE%B6%E9%A7%90%E6%9D%91%E8%A8%88%E7%95%AB-open-call-of-artist-in-residence-program/",
@@ -5541,9 +5541,9 @@
       "quebecAssessment": {
         "state": "conditional",
         "note": {
-          "fr": "Voie internationale active, mais décider seulement après confirmation écrite des coûts, du voyage, des repas, du matériel, de l’assurance et de tout soutien financier 2027.",
-          "en": "An active international route, but decide only after written confirmation of costs, travel, meals, materials, insurance and any 2027 financial support.",
-          "ja": "現在応募できる国際枠ですが、費用、渡航、食事、材料、保険、2027年の金銭支援を書面確認してから判断します。"
+          "fr": "Voie internationale, mais décider seulement après confirmation écrite des coûts, du voyage, des repas, du matériel, de l’assurance et de tout soutien financier 2027.",
+          "en": "An international route, but decide only after written confirmation of costs, travel, meals, materials, insurance and any 2027 financial support.",
+          "ja": "国際枠ですが、費用、渡航、食事、材料、保険、2027年の金銭支援を書面確認してから判断します。"
         }
       }
     },
@@ -5551,9 +5551,9 @@
       "status": "pending_terms",
       "verifiedAt": "2026-08-19",
       "note": {
-        "fr": "L’appel 2027 est actif, mais ses prestations financières ne sont pas confirmées et le PDF lié reprend des conditions 2026. Attendre des conditions écrites actuelles avant de relier une aide.",
-        "en": "The 2027 call is active, but current financial provisions are unconfirmed and the linked PDF repeats 2026 terms. Wait for current written terms before linking funding.",
-        "ja": "2027年公募は受付中ですが、現行の金銭支援は未確認で、リンクPDFは2026年条件を再掲しています。現行条件が書面化されるまで助成を結びません。"
+        "fr": "Pour l’appel 2027, les prestations financières n’étaient pas confirmées et le PDF lié reprenait des conditions 2026. Attendre des conditions écrites actuelles avant de relier une aide.",
+        "en": "For the 2027 call, financial provisions were unconfirmed and the linked PDF repeated 2026 terms. Wait for current written terms before linking funding.",
+        "ja": "2027年公募では金銭支援を確認できず、リンクPDFは2026年条件の再掲でした。現行条件が書面化されるまで助成を結びません。"
       },
       "fundingMatches": []
     },
@@ -5606,16 +5606,16 @@
     "region": "Middle East",
     "family": "showcase",
     "participation": "language_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-11-20",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes jusqu'au 20 novembre 2026; festival du 10 au 16 janvier 2027. Le dialogue parlé doit être en arabe; monodrames et spectacles jeune public exclus. Deux parcours: compétition et accueil. Pour le parcours du prix seulement, l'équipe doit être arabe, d'un pays arabe ou de la diaspora. L'organisateur couvre vols économiques, séjour complet, repas et décor pour au plus 15 personnes, mais ne verse aucun cachet. Le prix de 100 000 AED est payé après une représentation supplémentaire à Sharjah en 2028.",
-      "en": "Open through November 20, 2026; festival January 10–16, 2027. Spoken dialogue must be Arabic; monodrama and children's work are excluded. Two routes: prize competition and hosted program. For the prize route only, team members must be Arabs from Arab countries or the diaspora. The organizer covers economy airfare, full stay, meals, and set provision for up to 15 people, but pays no performance fee. The AED 100,000 prize is paid after an additional Sharjah performance in 2028.",
-      "ja": "2026年11月20日締切、2027年1月10〜16日開催。台詞はアラビア語が必須で、一人芝居と子ども向け作品は対象外。賞競争と招待上演の2経路があり、賞競争ルートだけはアラブ諸国出身者または海外在住のアラブ人で構成する条件があります。主催者は最大15名のエコノミー航空券、全期間の宿泊・食事・舞台装置を負担しますが、出演料はありません。10万AEDの賞金は2028年シャルジャでの追加上演後に支払われます。"
+      "fr": "La date limite était le 20 novembre 2026 en soirée; festival du 10 au 16 janvier 2027. Le dialogue parlé doit être en arabe; monodrames et spectacles jeune public exclus. Deux parcours: compétition et accueil. Pour le parcours du prix seulement, l'équipe doit être arabe, d'un pays arabe ou de la diaspora. L'organisateur couvre vols économiques, séjour complet, repas et décor pour au plus 15 personnes, mais ne verse aucun cachet. Le prix de 100 000 AED est payé après une représentation supplémentaire à Sharjah en 2028.",
+      "en": "The deadline was the evening of November 20, 2026; festival January 10–16, 2027. Spoken dialogue must be Arabic; monodrama and children's work are excluded. Two routes: prize competition and hosted program. For the prize route only, team members must be Arabs from Arab countries or the diaspora. The organizer covers economy airfare, full stay, meals, and set provision for up to 15 people, but pays no performance fee. The AED 100,000 prize is paid after an additional Sharjah performance in 2028.",
+      "ja": "現地2026年11月20日夕方締切、2027年1月10〜16日開催。台詞はアラビア語が必須で、一人芝居と子ども向け作品は対象外。賞競争と招待上演の2経路があり、賞競争ルートだけはアラブ諸国出身者または海外在住のアラブ人で構成する条件があります。主催者は最大15名のエコノミー航空券、全期間の宿泊・食事・舞台装置を負担しますが、出演料はありません。10万AEDの賞金は2028年シャルジャでの追加上演後に支払われます。"
     },
     "nextCheckDate": "2026-11-20",
     "sourceUrl": "https://atitheatre.ae/2026/05/%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%88%D8%A7%D8%B3%D8%AA%D9%85%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-17-%D9%85%D9%86/",
-    "verifiedAt": "2026-07-22",
+    "verifiedAt": "2026-11-19",
     "decisionGuide": {
       "access": {
         "fr": "Spectacles dont le dialogue parlé est en arabe; monodrames et jeune public exclus. Deux parcours existent. Le concours exige une équipe arabe issue d'un pays arabe ou de la diaspora; la page distingue un parcours accueilli, dont l'admissibilité exacte d'une équipe québécoise doit être confirmée.",
@@ -6320,7 +6320,7 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-14",
     "deadlineLabel": {
       "fr": "Candidatures jusqu’au 14 septembre 2026 pour le théâtre dans l’espace public (performances et walk acts). Les vitrines ont lieu les 26 et 27 janvier 2027.",
@@ -6455,7 +6455,7 @@
     "region": "Oceania",
     "family": "showcase",
     "participation": "regional_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-28",
     "deadlineLabel": {
       "fr": "Ouverture le 17 août 2026 à midi et clôture le 28 septembre 2026 à 11 h. Le marché se tient à Auckland du 1er au 4 mars 2027.",
@@ -6767,12 +6767,12 @@
     "region": "Oceania",
     "family": "fringe",
     "participation": "open_access",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-07",
     "deadlineLabel": {
-      "fr": "Inscriptions ouvertes jusqu’au 7 octobre 2026 pour le festival du 20 janvier au 14 février 2027. Festival en libre accès: artistes et événements du monde entier sont les bienvenus.",
-      "en": "Registrations are open until October 7, 2026 for the January 20–February 14, 2027 festival. It is open access, welcoming artists and events from anywhere in the world.",
-      "ja": "2027年1月20日〜2月14日の開催に向け、2026年10月7日まで登録受付中です。世界中のアーティストが参加できるオープンアクセス型です。"
+      "fr": "La date limite d’inscription pour le festival du 20 janvier au 14 février 2027 était le 7 octobre 2026. Festival en libre accès: artistes et événements du monde entier sont les bienvenus.",
+      "en": "The registration deadline for the January 20–February 14, 2027 festival was October 7, 2026. It is open access, welcoming artists and events from anywhere in the world.",
+      "ja": "2027年1月20日〜2月14日に開催するフェスティバルの登録締切は、2026年10月7日でした。世界中のアーティストが参加できるオープンアクセス型です。"
     },
     "nextCheckDate": "2026-09-01",
     "sourceUrl": "https://fringeworld.com.au/as-an-artist",
@@ -6994,12 +6994,12 @@
     "region": "North America",
     "family": "fringe",
     "participation": "selection",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-30",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes jusqu’au 30 septembre 2026 pour le festival du 14 au 21 mars 2027. Le fuseau horaire de clôture n’est pas publié.",
-      "en": "Applications are open through September 30, 2026 for the March 14–21, 2027 festival. The closing time zone is not published.",
-      "ja": "2027年3月14〜21日のフェスティバルに向け、2026年9月30日まで応募受付中です。締切時刻とタイムゾーンは掲載されていません。"
+      "fr": "La date limite pour le festival du 14 au 21 mars 2027 était le 30 septembre 2026. Le fuseau horaire de clôture n’est pas publié.",
+      "en": "The deadline for the March 14–21, 2027 festival was September 30, 2026. The closing time zone is not published.",
+      "ja": "2027年3月14〜21日のフェスティバルの応募締切は、2026年9月30日でした。締切時刻とタイムゾーンは掲載されていません。"
     },
     "nextCheckDate": "2026-09-30",
     "sourceUrl": "https://www.ashevillefringe.org/apply-2027",
@@ -7042,9 +7042,9 @@
     "status": "watch",
     "deadlineDate": "2026-09-01",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes du 1er juillet au 1er septembre 2026 pour le festival du 28 au 31 janvier 2027. L’heure et le fuseau de clôture ne sont pas publiés.",
-      "en": "Applications are open July 1–September 1, 2026 for the January 28–31, 2027 festival. The closing time and time zone are not published.",
-      "ja": "2027年1月28〜31日のフェスティバルに向け、2026年7月1日〜9月1日まで応募受付中です。締切時刻とタイムゾーンは掲載されていません。"
+      "fr": "La période de candidature pour le festival du 28 au 31 janvier 2027 allait du 1er juillet au 1er septembre 2026. L’heure et le fuseau de clôture ne sont pas publiés.",
+      "en": "The application period for the January 28–31, 2027 festival was July 1–September 1, 2026. The closing time and time zone are not published.",
+      "ja": "2027年1月28〜31日のフェスティバルの応募期間は、2026年7月1日〜9月1日でした。締切時刻とタイムゾーンは掲載されていません。"
     },
     "nextCheckDate": "2026-09-01",
     "sourceUrl": "https://www.tucsonfringe.org/performance-application/",
@@ -7087,9 +7087,9 @@
     "status": "watch",
     "deadlineDate": "2026-08-31",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes du 1er juin au 31 août 2026 pour le festival du 22 au 24 janvier 2027. L’heure et le fuseau de clôture ne sont pas publiés.",
-      "en": "Applications are open June 1–August 31, 2026 for the January 22–24, 2027 festival. The closing time and time zone are not published.",
-      "ja": "2027年1月22〜24日のフェスティバルに向け、2026年6月1日〜8月31日まで応募受付中です。締切時刻とタイムゾーンは掲載されていません。"
+      "fr": "La période de candidature pour le festival du 22 au 24 janvier 2027 allait du 1er juin au 31 août 2026. L’heure et le fuseau de clôture ne sont pas publiés.",
+      "en": "The application period for the January 22–24, 2027 festival was June 1–August 31, 2026. The closing time and time zone are not published.",
+      "ja": "2027年1月22〜24日のフェスティバルの応募期間は、2026年6月1日〜8月31日でした。締切時刻とタイムゾーンは掲載されていません。"
     },
     "nextCheckDate": "2026-08-31",
     "sourceUrl": "https://joltperformingartsfestival.org/",
@@ -7309,12 +7309,12 @@
     "region": "Europe",
     "family": "circus",
     "participation": "selection",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-08",
     "deadlineTimeZone": "CET (as published)",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes jusqu’au 8 octobre 2026 à 23 h 59 CET, tel que publié. Résidences de trois, six ou neuf mois entre avril 2027 et avril 2028; résultats en janvier 2027.",
-      "en": "Applications are open through October 8, 2026 at 11:59 p.m. CET, as published. Three-, six- or nine-month residencies run between April 2027 and April 2028; results are due in January 2027.",
+      "fr": "La date limite publiée était le 8 octobre 2026 à 23 h 59 CET. Résidences de trois, six ou neuf mois entre avril 2027 et avril 2028; résultats en janvier 2027.",
+      "en": "The published deadline was October 8, 2026 at 11:59 p.m. CET. Three-, six- or nine-month residencies run between April 2027 and April 2028; results are due in January 2027.",
       "ja": "2026年10月8日23:59 CET締切と公式掲載されています。2027年4月〜2028年4月の間に3・6・9か月の滞在を行い、結果は2027年1月発表予定です。"
     },
     "nextCheckDate": "2026-10-08",
@@ -7355,12 +7355,12 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "regional_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-18",
     "deadlineTimeZone": "CET (as published)",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes jusqu’au vendredi 18 septembre 2026 à minuit CET, tel que publié. Plateforme professionnelle du 2 au 5 septembre 2027; programme public possible jusqu’au 12 septembre.",
-      "en": "Applications are open through Friday, September 18, 2026 at midnight CET, as published. The professional platform runs September 2–5, 2027, with possible public programming through September 12.",
+      "fr": "La date limite publiée était le vendredi 18 septembre 2026 à minuit CET. Plateforme professionnelle du 2 au 5 septembre 2027; programme public possible jusqu’au 12 septembre.",
+      "en": "The published deadline was Friday, September 18, 2026 at midnight CET. The professional platform runs September 2–5, 2027, with possible public programming through September 12.",
       "ja": "2026年9月18日（金）深夜0時CET締切と公式掲載されています。専門家向けプラットフォームは2027年9月2〜5日、公開プログラムは採択内容により9月12日までです。"
     },
     "nextCheckDate": "2026-09-18",
@@ -7671,12 +7671,12 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "regional_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-13",
     "deadlineLabel": {
-      "fr": "Candidatures pitch et preview ouvertes jusqu’au 13 septembre 2026 pour les compagnies et artistes établis en Suède, au Danemark ou en Finlande. Pitch de 6 minutes ou preview de 10 à 30 minutes, en anglais.",
-      "en": "Pitch and preview applications are open until September 13, 2026 for companies and artists based in Sweden, Denmark or Finland. The English-language formats are a six-minute pitch or a 10–30-minute preview.",
-      "ja": "スウェーデン、デンマーク、フィンランドを拠点とする団体・アーティスト向けに、2026年9月13日まで受付中です。英語で6分ピッチまたは10〜30分プレビューを行います。"
+      "fr": "La date limite des candidatures pitch et preview était le 13 septembre 2026, pour les compagnies et artistes établis en Suède, au Danemark ou en Finlande. Pitch de 6 minutes ou preview de 10 à 30 minutes, en anglais.",
+      "en": "The pitch and preview deadline was September 13, 2026, for companies and artists based in Sweden, Denmark or Finland. The English-language formats are a six-minute pitch or a 10–30-minute preview.",
+      "ja": "スウェーデン、デンマーク、フィンランドを拠点とする団体・アーティスト向けの募集で、締切は2026年9月13日でした。英語で6分ピッチまたは10〜30分プレビューを行います。"
     },
     "nextCheckDate": "2026-09-13",
     "sourceUrl": "https://www.riksteatern.se/en/samtida-cirkus/cirkusexpo-2027/",
@@ -7689,7 +7689,7 @@
         "ja": "スウェーデン、デンマーク、フィンランドを拠点とする団体・アーティスト限定です。18企画を選び、英語で6分ピッチまたは10〜30分プレビューを行います。"
       },
       "applicantCost": {
-        "fr": "Frais de candidature et d’inscription non publiés. Les mécanismes de voyage et logement varient selon le pays nordique; aucun montant n’est publié.",
+        "fr": "Frais de candidature et d’inscription non publiés. Les mécanismes de voyage et de logement varient selon le pays nordique; aucun montant n’est publié.",
         "en": "Application and registration fees are not published. Travel and lodging mechanisms vary by Nordic country and no amounts are published.",
         "ja": "応募・登録料は未公表です。渡航・宿泊支援は北欧の拠点国により異なり、金額は掲載されていません。"
       },
@@ -7805,7 +7805,7 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "regional_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-22",
     "deadlineTimeZone": "CEST",
     "deadlineLabel": {
@@ -7941,7 +7941,7 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-15",
     "deadlineTimeZone": "UTC+2 (as published)",
     "deadlineLabel": {
@@ -7986,7 +7986,7 @@
     "region": "Europe",
     "family": "circus",
     "participation": "regional_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-11-01",
     "deadlineLabel": {
       "fr": "Date limite le 1er novembre 2026; l’heure et le fuseau horaire ne sont pas publiés. Résidences réparties sur 2027–28.",
@@ -8207,7 +8207,7 @@
     "region": "North America",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-10",
     "deadlineLabel": {
       "fr": "Candidatures du 17 août au 10 septembre 2026; l’heure et le fuseau horaire de clôture ne sont pas publiés. Résidences du 1er mars au 31 août 2027.",
@@ -8252,13 +8252,13 @@
     "region": "North America",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-01",
     "deadlineTimeZone": "EST (as published)",
     "deadlineLabel": {
-      "fr": "Date limite régulière le 1er octobre 2026; date tardive le 8 octobre avec frais majorés. Les pages officielles décrivent minuit de façon contradictoire («12am» / «12pm midnight EST»): déposer au plus tard la veille.",
-      "en": "Regular deadline October 1, 2026; late deadline October 8 with a higher fee. Official pages describe midnight inconsistently (“12am” / “12pm midnight EST”); submit no later than the preceding day.",
-      "ja": "通常締切は2026年10月1日、追加料金での遅延締切は10月8日です。公式ページ間で深夜の表記が「12am」と「12pm midnight EST」に分かれているため、前日までの提出を推奨します。"
+      "fr": "La date limite régulière était le 1er octobre 2026 et la date tardive le 8 octobre avec frais majorés. Les pages officielles décrivaient minuit de façon contradictoire («12am» / «12pm midnight EST»).",
+      "en": "The regular deadline was October 1, 2026, and the late deadline October 8 with a higher fee. Official pages described midnight inconsistently (“12am” / “12pm midnight EST”).",
+      "ja": "通常締切は2026年10月1日、追加料金での遅延締切は10月8日でした。公式ページ間で深夜の表記が「12am」と「12pm midnight EST」に分かれていました。"
     },
     "nextCheckDate": "2026-09-15",
     "sourceUrl": "https://www.millayarts.org/residencies/core-residency/",
@@ -8266,9 +8266,9 @@
     "verifiedAt": "2026-08-01",
     "decisionGuide": {
       "access": {
-        "fr": "Le portail officiel accepte actuellement les candidatures Core pour la session avril-juillet. La résidence collaborative est ouverte à toutes les disciplines pour un duo déposant une seule candidature, avec description du projet et échantillons de travail; la sélection est faite par jury à l’aveugle. Les formulaires individuels sont répartis par disciplines traditionnelles et ne prouvent pas qu’un projet de cirque solo est admissible.",
-        "en": "The official portal is currently accepting Core applications for the April–July session. The collaborative residency is open to all disciplines for a two-person team filing one application with a project description and work samples; selection uses a blind jury. Individual forms are separated into traditional disciplines and do not establish that a solo circus project is eligible.",
-        "ja": "公式ポータルでは現在、4〜7月期のCore応募を受け付けています。2人組のCollaborative Residencyは全分野が対象で、1件の応募に企画説明と双方の作品資料を含め、ブラインド審査を受けます。個人フォームは従来分野別で、サーカスのソロ企画が対象になるとは公式情報から確認できません。"
+        "fr": "Le portail officiel acceptait les candidatures Core pour la session avril-juillet. La résidence collaborative est ouverte à toutes les disciplines pour un duo déposant une seule candidature, avec description du projet et échantillons de travail; la sélection est faite par jury à l’aveugle. Les formulaires individuels sont répartis par disciplines traditionnelles et ne prouvent pas qu’un projet de cirque solo est admissible.",
+        "en": "The official portal accepted Core applications for the April–July session. The collaborative residency is open to all disciplines for a two-person team filing one application with a project description and work samples; selection uses a blind jury. Individual forms are separated into traditional disciplines and do not establish that a solo circus project is eligible.",
+        "ja": "公式ポータルで4〜7月期のCore応募を受け付けていました。2人組のCollaborative Residencyは全分野が対象で、1件の応募に企画説明と双方の作品資料を含め、ブラインド審査を受けます。個人フォームは従来分野別で、サーカスのソロ企画が対象になるとは公式情報から確認できません。"
       },
       "applicantCost": {
         "fr": "Les frais de candidature sont de 45 USD, ou 60 USD après la date régulière, puis un dépôt non remboursable de 100 USD en cas d’invitation. Voyage, visa ou autorisation d’entrée, assurance, fiscalité, matériel, transport d’agrès et besoins techniques ne sont pas annoncés comme couverts. Les aides liées à certaines fellowships dépendent du profil et du financement et ne doivent pas être présumées.",
@@ -8344,12 +8344,12 @@
     "region": "Europe",
     "family": "film",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-30",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes jusqu’au 30 septembre 2026; l’heure et le fuseau de clôture ne sont pas publiés. Session du 15 mars au 31 juillet 2027 à Paris.",
-      "en": "Applications are open through September 30, 2026; the closing time and time zone are not published. The Paris session runs March 15–July 31, 2027.",
-      "ja": "応募締切は2026年9月30日です。締切時刻とタイムゾーンは掲載されていません。パリでの滞在期間は2027年3月15日〜7月31日です。"
+      "fr": "La date limite était le 30 septembre 2026; l’heure et le fuseau de clôture ne sont pas publiés. Session du 15 mars au 31 juillet 2027 à Paris.",
+      "en": "The deadline was September 30, 2026; the closing time and time zone are not published. The Paris session runs March 15–July 31, 2027.",
+      "ja": "応募締切は2026年9月30日でした。締切時刻とタイムゾーンは掲載されていません。パリでの滞在期間は2027年3月15日〜7月31日です。"
     },
     "nextCheckDate": "2026-09-01",
     "sourceUrl": "https://cinemadedemain.festival-cannes.com/en/take-part/register-to-the-residence/",
@@ -8565,7 +8565,7 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-15",
     "deadlineTimeZone": "CET (as published)",
     "deadlineLabel": {
@@ -8610,7 +8610,7 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-30",
     "deadlineTimeZone": "Italy time (as published)",
     "deadlineLabel": {
@@ -8700,12 +8700,12 @@
     "region": "North America",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-01",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes jusqu’au 1er octobre 2026 à 23 h 59 EST. Résidence du 12 au 30 août 2027; dépôt individuel, 15 USD. Les demandes d’aménagement de paiement ou d’accès doivent être adressées avant le 17 septembre.",
-      "en": "Applications are open through October 1, 2026 at 11:59 p.m. EST. The residency runs August 12–30, 2027; individual application, USD 15. Payment or access accommodation requests are due by September 17.",
-      "ja": "2026年10月1日23:59 ESTまで受付中です。滞在は2027年8月12〜30日、個人応募で応募料15米ドル。支払・アクセシビリティ相談は9月17日までです。"
+      "fr": "La date limite était le 1er octobre 2026 à 23 h 59 EST. Résidence du 12 au 30 août 2027; dépôt individuel, 15 USD. Les demandes d’aménagement de paiement ou d’accès devaient être adressées avant le 17 septembre.",
+      "en": "The deadline was October 1, 2026 at 11:59 p.m. EST. The residency runs August 12–30, 2027; individual application, USD 15. Payment or access accommodation requests were due by September 17.",
+      "ja": "締切は2026年10月1日23:59 ESTでした。滞在は2027年8月12〜30日、個人応募で応募料15米ドル。支払・アクセシビリティ相談の期限は9月17日でした。"
     },
     "nextCheckDate": "2026-09-17",
     "sourceUrl": "https://artomi.org/residencies/music/",
@@ -8967,7 +8967,7 @@
     "region": "Asia",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-30",
     "deadlineTimeZone": "ET",
     "deadlineLabel": {
@@ -9056,12 +9056,12 @@
     "region": "Latin America",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-30",
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes jusqu’au 30 septembre 2026 pour cinq sessions du semestre de printemps 2027. Résidences de quatre ou six semaines; aucun frais de dépôt publié.",
-      "en": "Applications are open until September 30, 2026 for five Spring 2027 sessions. Residencies last four or six weeks; no application fee is published.",
-      "ja": "2027年春期5セッションを2026年9月30日まで受付中です。滞在は4週間または6週間で、応募料の記載はありません。"
+      "fr": "La date limite pour cinq sessions du semestre de printemps 2027 était le 30 septembre 2026. Résidences de quatre ou six semaines; aucuns frais de dépôt publiés.",
+      "en": "The deadline for five Spring 2027 sessions was September 30, 2026. Residencies last four or six weeks; no application fee is published.",
+      "ja": "2027年春期5セッションの締切は、2026年9月30日でした。滞在は4週間または6週間で、応募料の記載はありません。"
     },
     "nextCheckDate": "2026-09-30",
     "sourceUrl": "https://rondoresidency.com/open-call/",
@@ -9073,8 +9073,8 @@
         "ja": "英語またはスペイン語で行う4週間／6週間の国際レジデンスで、視覚芸術、彫刻、舞台芸術、テキスタイル、ニューメディア、キュレーション、写真が対象です。住居＋制作またはスタジオのみを選べます。"
       },
       "applicantCost": {
-        "fr": "Aucun frais de dépôt publié. Quatre semaines: 2 000 USD avec studio et logement, ou 1 400 USD pour le studio seul; six semaines à tarif proportionnel. Voyage, visa, assurance, repas, matériaux et dépenses personnelles sont en plus.",
-        "en": "No application fee is published. Four weeks cost USD 2,000 with studio and lodging or USD 1,400 studio-only; six weeks increase proportionally. Travel, visa, insurance, meals, materials and personal costs are extra.",
+        "fr": "Aucuns frais de dépôt publiés. Quatre semaines: 2 000 USD avec studio et logement, ou 1 400 USD pour le studio seul; six semaines à tarif proportionnel. Voyage, visa, assurance, repas, matériaux et dépenses personnelles sont en plus.",
+        "en": "No application fee is published. Four weeks cost USD 2,000 with studio and lodging or USD 1,400 studio-only; the six-week price rises proportionally. Travel, visa, insurance, meals, materials and personal costs are extra.",
         "ja": "応募料の記載はありません。4週間はスタジオ＋宿泊2,000米ドル、スタジオのみ1,400米ドルで、6週間は比例増。渡航、査証、保険、食事、材料、個人費用は別途です。"
       },
       "organizerSupport": {
@@ -9085,9 +9085,9 @@
       "quebecAssessment": {
         "state": "self_funded",
         "note": {
-          "fr": "Candidature internationale directe et active, mais résidence autofinancée. Confirmer espace, équipements, sécurité et accessibilité avant de payer.",
-          "en": "An active direct international application, but a self-funded residency. Confirm space, equipment, safety and accessibility before paying.",
-          "ja": "現在直接応募できる国際枠ですが、自己負担型です。支払前に空間、設備、安全、アクセシビリティを確認してください。"
+          "fr": "Candidature internationale directe, mais résidence autofinancée. Confirmer espace, équipements, sécurité et accessibilité avant de payer.",
+          "en": "A direct international application, but a self-funded residency. Confirm space, equipment, safety and accessibility before paying.",
+          "ja": "直接応募できる国際枠ですが、自己負担型です。支払前に空間、設備、安全、アクセシビリティを確認してください。"
         }
       }
     },
@@ -9413,7 +9413,7 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-07",
     "deadlineTimeZone": "CET (as published)",
     "deadlineLabel": {
@@ -9461,8 +9461,8 @@
     "status": "watch",
     "deadlineDate": "2026-08-31",
     "deadlineLabel": {
-      "fr": "31 août 2026; les candidatures sont ouvertes du 1er juillet au 31 août",
-      "en": "August 31, 2026; applications are open July 1–August 31",
+      "fr": "31 août 2026; la période de candidature allait du 1er juillet au 31 août",
+      "en": "August 31, 2026; the application period was July 1–August 31",
       "ja": "2026年8月31日（応募期間：7月1日〜8月31日）"
     },
     "nextCheckDate": "2026-08-31",
@@ -10435,13 +10435,13 @@
     "region": "Asia",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-30",
     "deadlineTimeZone": "GMT+8",
     "deadlineLabel": {
-      "fr": "Candidatures internationales ouvertes jusqu’au 30 septembre 2026, 23 h 59 GMT+8.",
-      "en": "International applications are open until September 30, 2026, 23:59 GMT+8.",
-      "ja": "国際応募は2026年9月30日23:59 GMT+8まで受付中です。"
+      "fr": "La date limite des candidatures internationales était le 30 septembre 2026, 23 h 59 GMT+8.",
+      "en": "The deadline for international applications was September 30, 2026, 23:59 GMT+8.",
+      "ja": "国際応募の締切は、2026年9月30日23:59 GMT+8でした。"
     },
     "nextCheckDate": "2026-09-01",
     "sourceUrl": "https://samresidencies.smapply.org/prog/cycle4/",
@@ -10837,9 +10837,9 @@
     "deadlineDate": "2026-08-31",
     "deadlineTimeZone": "EDT",
     "deadlineLabel": {
-      "fr": "Prochaine date limite publiée: 31 août 2026 à minuit. Les candidatures sont examinées chaque mois et les sessions disponibles vont de septembre 2026 à juillet 2027.",
-      "en": "The next published deadline is August 31, 2026 at midnight. Applications are reviewed monthly, with sessions available September 2026–July 2027.",
-      "ja": "次回の公表締切は2026年8月31日深夜です。応募は毎月審査され、2026年9月〜2027年7月のセッションが案内されています。"
+      "fr": "Dernière date limite confirmée: 31 août 2026 à minuit. Les candidatures sont examinées chaque mois et les sessions disponibles vont de septembre 2026 à juillet 2027.",
+      "en": "The latest deadline we confirmed was August 31, 2026 at midnight. Applications are reviewed monthly, with sessions available September 2026–July 2027.",
+      "ja": "確認済みの直近の締切は2026年8月31日深夜でした。応募は毎月審査され、2026年9月〜2027年7月のセッションが案内されています。"
     },
     "nextCheckDate": "2026-08-29",
     "sourceUrl": "https://www.plexusprojects.org/open-call-remote-artist-residency",
@@ -10878,13 +10878,13 @@
     "region": "Asia",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-30",
     "deadlineTimeZone": "JST",
     "deadlineLabel": {
-      "fr": "Propositions internationales ouvertes jusqu’au 30 septembre 2026 à 23 h 59 JST pour Tokyo Biennale 2027.",
-      "en": "International proposals are open until September 30, 2026 at 23:59 JST for Tokyo Biennale 2027.",
-      "ja": "東京ビエンナーレ2027の国際提案は2026年9月30日23:59 JSTまで受付中です。"
+      "fr": "La date limite des propositions internationales pour Tokyo Biennale 2027 était le 30 septembre 2026 à 23 h 59 JST.",
+      "en": "The deadline for international proposals to Tokyo Biennale 2027 was September 30, 2026 at 23:59 JST.",
+      "ja": "東京ビエンナーレ2027の国際提案の締切は、2026年9月30日23:59 JSTでした。"
     },
     "nextCheckDate": "2026-09-15",
     "sourceUrl": "https://socialdive.jp/en/",
@@ -12160,12 +12160,12 @@
     "region": "Africa",
     "family": "showcase",
     "participation": "international",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-31",
     "deadlineLabel": {
-      "fr": "Les candidatures pour le premier semestre 2028 sont ouvertes depuis le 1er juillet 2026 et ferment le 31 octobre 2026.",
-      "en": "Applications for first semester 2028 opened July 1, 2026 and close October 31, 2026.",
-      "ja": "2028年前期の応募は2026年7月1日に始まり、2026年10月31日に締め切られます。"
+      "fr": "Les candidatures pour le premier semestre 2028 étaient ouvertes du 1er juillet au 31 octobre 2026.",
+      "en": "Applications for first semester 2028 opened July 1, 2026 and closed October 31, 2026.",
+      "ja": "2028年前期の応募は2026年7月1日に始まり、2026年10月31日に締め切られました。"
     },
     "nextCheckDate": "2026-10-01",
     "sourceUrl": "https://www.stias.ac.za/fellowships/apply/",
@@ -12820,7 +12820,7 @@
     "region": "Europe",
     "family": "showcase",
     "participation": "regional_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-15",
     "deadlineLabel": {
       "fr": "La date limite est le 15 octobre 2026 à 23 h 59, heure de Paris (CEST).",
@@ -13128,7 +13128,7 @@
     "region": "Latin America",
     "family": "showcase",
     "participation": "regional_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-10-01",
     "deadlineLabel": {
       "fr": "Les candidatures Ibermúsicas ferment le 1er octobre 2026.",
@@ -13260,12 +13260,12 @@
     "region": "Africa",
     "family": "showcase",
     "participation": "regional_conditions",
-    "status": "open",
+    "status": "watch",
     "deadlineDate": "2026-09-15",
     "deadlineLabel": {
-      "fr": "La prochaine date limite trimestrielle est le 15 septembre 2026.",
-      "en": "The next quarterly cut-off is September 15, 2026.",
-      "ja": "次回の四半期締切は2026年9月15日です。"
+      "fr": "La dernière date limite trimestrielle confirmée était le 15 septembre 2026.",
+      "en": "The latest quarterly cut-off we confirmed was September 15, 2026.",
+      "ja": "四半期ごとの締切のうち、確認済みの直近は2026年9月15日でした。"
     },
     "nextCheckDate": "2026-09-01",
     "sourceUrl": "https://www.goethe.de/ins/rw/en/m/kul/rsd/mobilitaetszuschuesse.html",
