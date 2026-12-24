@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
+import { supportsResidence } from "../app/eligibility.mjs";
 
 const root = new URL("../", import.meta.url);
 
@@ -131,6 +132,35 @@ test("server-renders the MESURE product surface", async () => {
   assert.match(workbenchSource, /window\.localStorage\.setItem/);
   assert.match(html, />JA<\/button>/);
   assert.doesNotMatch(html, /codex-preview|Building your site|react-loading-skeleton/i);
+});
+
+test("offers regional grants for both call types and every default-profile residence", async () => {
+  const [workbenchSource, fundingText] = await Promise.all([
+    readFile(new URL("app/OpportunityWorkbench.tsx", root), "utf8"),
+    readFile(new URL("data/funding.json", root), "utf8"),
+  ]);
+
+  const regionalPrograms = workbenchSource.match(/const regionalPrograms = useMemo\(\(\) => \{([\s\S]*?)\n  \},/)?.[1] ?? "";
+  assert.match(regionalPrograms, /if \(!selectedCandidate\) return \[\];/, "Regional grants must use the selected candidate, including radar calls");
+  assert.doesNotMatch(regionalPrograms, /selectedOpportunity/);
+  assert.match(workbenchSource, /const regionalProgramsDisclosure = regionalPrograms\.length \? \(\s*<details className="regional-programs">/);
+  assert.equal([...workbenchSource.matchAll(/<details className="regional-programs">/g)].length, 1);
+  const fundingPanel = workbenchSource.match(/\{selectedCandidate \? selectedCandidate\.source === "radar" \? <>([\s\S]*?)\n          <\/> : selectedOpportunity \? <>([\s\S]*?)\n          <\/> : <p className="no-results">/);
+  assert.ok(fundingPanel, "Expected radar and matched-opportunity branches in the funding panel");
+  assert.match(fundingPanel[1], /fundingCheckNote[\s\S]*\{regionalProgramsDisclosure\}\s*$/);
+  assert.match(fundingPanel[2], /t\.noFunding[\s\S]*\{regionalProgramsDisclosure\}\s*<p className="honesty-note">/);
+
+  const defaultProfile = workbenchSource.match(/const \[profile, setProfile\] = useState<Profile>\("([^"]+)"\)/)?.[1];
+  assert.ok(defaultProfile, "Expected a default profile");
+  const grants = JSON.parse(fundingText).filter((record) => record.kind === "grant" && record.profiles.includes(defaultProfile));
+  for (const list of ["canadaResidenceGroups", "usPriorityResidenceRegions", "usOtherResidenceRegions"]) {
+    const declaration = workbenchSource.match(new RegExp(`const ${list}: [^=]+ = ([^;]+);`))?.[1] ?? "";
+    const residences = [...declaration.matchAll(/"([a-z_]+)"/g)].map((match) => match[1]);
+    assert.ok(residences.length, `Expected residences in ${list}`);
+    for (const residence of residences) {
+      assert.ok(grants.some((grant) => supportsResidence(grant, residence)), `No grant for ${residence} and profile ${defaultProfile}`);
+    }
+  }
 });
 
 test("server-renders the monitoring ledger on its own route", async () => {

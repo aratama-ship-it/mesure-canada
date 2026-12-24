@@ -1593,8 +1593,8 @@ export function OpportunityWorkbench() {
   }, [answers, profile, residence, selectedCandidate]);
 
   const regionalPrograms = useMemo(() => {
-    if (!selectedOpportunity) return [];
-    const directIds = new Set(selectedOpportunity?.fundingMatches.map((match) => match.fundingId) ?? []);
+    if (!selectedCandidate) return [];
+    const directIds = new Set(candidateFundingIds(selectedCandidate));
     return fundingPrograms
       .filter((funding) => !directIds.has(funding.id))
       .filter((funding) => funding.profiles.includes(profile))
@@ -1602,7 +1602,7 @@ export function OpportunityWorkbench() {
       .filter((funding) => discipline === "all" || funding.disciplines.includes("all") || funding.disciplines.includes(discipline))
       .map((funding) => ({ funding, assessment: evaluateFundingEligibility({ funding, baseState: "possible", ...answers }) as Assessment }))
       .sort((a, b) => stateOrder[a.assessment.state] - stateOrder[b.assessment.state] || a.funding.name.localeCompare(b.funding.name));
-  }, [answers, discipline, profile, residence, selectedOpportunity]);
+  }, [answers, discipline, profile, residence, selectedCandidate]);
 
   const fundingContextKey = [
     selectedCandidate?.candidateId ?? "none",
@@ -1680,6 +1680,28 @@ export function OpportunityWorkbench() {
       <span className="verified-date">{t.verified}: {funding.verifiedAt}</span>
     </article>
   );
+
+  const regionalProgramsDisclosure = regionalPrograms.length ? (
+    <details className="regional-programs">
+      <summary>
+        <span>{t.regionalHeading} — {t.residences[residence]}</span>
+        <span className="matches-count">{regionalPrograms.length}</span>
+      </summary>
+      <div
+        className="regional-list"
+        id="regional-funding-list"
+        data-visible-count={visibleRegionalPrograms.length}
+        data-total-count={regionalPrograms.length}
+      >
+        {visibleRegionalPrograms.map(({ funding, assessment }) => renderFundingCard(funding, assessment, t.regionalNote, true))}
+      </div>
+      {remainingRegionalProgramCount ? (
+        <button className="show-more-funding" type="button" aria-controls="regional-funding-list" onClick={() => revealMoreFunding("regional", regionalPrograms.length)}>
+          {t.showMoreFunding(nextRegionalProgramBatchSize, remainingRegionalProgramCount)}
+        </button>
+      ) : null}
+    </details>
+  ) : null;
 
   const renderDecisionGuide = (guide: OpportunityDecisionGuide) => (
     <div className="decision-guide">
@@ -1901,13 +1923,14 @@ export function OpportunityWorkbench() {
               <aside className={`radar-funding-notice ${selectedCandidate.radar.fundingReview.status}`}><span className="section-kicker">{t.radar.fundingReviewHeading}</span><strong>{t.radar.fundingReviewStatus[selectedCandidate.radar.fundingReview.status]}</strong><p>{selectedCandidate.radar.fundingReview.note[language]}</p><span className="verified-date">{t.radar.fundingReviewed}: {selectedCandidate.radar.fundingReview.verifiedAt}</span></aside>
               {selectedCandidate.radar.fundingReview.status === "suggested" ? <><div className="matches-title radar-matches-title"><strong>{t.radar.fundingSuggested}</strong><span className="matches-count">{radarMatches.length}</span></div>{radarMatches.length ? <><div className="funding-list" id="radar-funding-list" data-visible-count={visibleRadarMatches.length} data-total-count={radarMatches.length}>{visibleRadarMatches.map(({ funding, match, assessment }) => renderFundingCard(funding, assessment, match.note[language]))}</div>{remainingRadarMatchCount ? <button className="show-more-funding" type="button" aria-controls="radar-funding-list" onClick={() => revealMoreFunding("radar", radarMatches.length)}>{t.showMoreFunding(nextRadarMatchBatchSize, remainingRadarMatchCount)}</button> : null}</> : <p className="no-results">{t.radar.fundingSuggestedForProfile}</p>}</> : null}
             </> : <aside className="radar-funding-notice"><strong>{t.radar.fundingCheck}</strong><p>{t.radar.fundingCheckNote}</p></aside>}
+            {regionalProgramsDisclosure}
           </> : selectedOpportunity ? <>
             <article className="selected-opportunity"><span className="section-kicker">{t.chosen}</span><h4>{selectedOpportunity.title}</h4><div className="selected-deadline"><p>{selectedOpportunity.deadlineLabel[language]}</p>{selectedOpportunity.deadlineDate ? <DeadlineTimeZoneNote timeZone={selectedOpportunity.deadlineTimeZone} language={language} /> : null}</div><p>{selectedOpportunity.summary[language]}</p>{renderDecisionGuide(selectedOpportunity.decisionGuide)}<ul className="requirement-list">{selectedOpportunity.requirements[language].map((requirement) => <li key={requirement}>{requirement}</li>)}</ul><a className="source-link" href={selectedOpportunity.sourceUrl} target="_blank" rel="noreferrer">{t.officialCall}</a><span className="verified-date">{t.verified}: {selectedOpportunity.verifiedAt}</span></article>
             {renderActionChecklist(selectedCandidate)}
             <div className="matches-title"><strong>{t.fundingFor}</strong><span className="matches-count">{matches.length}</span></div>
             {matches.length ? <><div className="funding-list" id="direct-funding-list" data-visible-count={visibleMatches.length} data-total-count={matches.length}>{visibleMatches.map(({ funding, match, assessment }) => renderFundingCard(funding, assessment, match.note[language]))}</div>{remainingMatchCount ? <button className="show-more-funding" type="button" aria-controls="direct-funding-list" onClick={() => revealMoreFunding("direct", matches.length)}>{t.showMoreFunding(nextMatchBatchSize, remainingMatchCount)}</button> : null}</> : <p className="no-results">{t.noFunding}</p>}
 
-            {regionalPrograms.length ? <details className="regional-programs"><summary><span>{t.regionalHeading} — {t.residences[residence]}</span><span className="matches-count">{regionalPrograms.length}</span></summary><div className="regional-list" id="regional-funding-list" data-visible-count={visibleRegionalPrograms.length} data-total-count={regionalPrograms.length}>{visibleRegionalPrograms.map(({ funding, assessment }) => renderFundingCard(funding, assessment, t.regionalNote, true))}</div>{remainingRegionalProgramCount ? <button className="show-more-funding" type="button" aria-controls="regional-funding-list" onClick={() => revealMoreFunding("regional", regionalPrograms.length)}>{t.showMoreFunding(nextRegionalProgramBatchSize, remainingRegionalProgramCount)}</button> : null}</details> : null}
+            {regionalProgramsDisclosure}
             <p className="honesty-note">{t.sourceNote}</p>
           </> : <p className="no-results">{t.noResults}</p> : candidateRoutes.length ? <article className="selection-prompt"><strong>{t.selectPrompt.heading}</strong><p>{t.selectPrompt.body}</p></article> : <p className="no-results">{t.noResults}</p>}
         </section>
