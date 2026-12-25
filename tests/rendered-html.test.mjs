@@ -547,8 +547,8 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.ok(festivalRadar.some((record) => record.id === "out-there-supported-residency-open"));
   assert.ok(festivalRadar.some((record) => record.id === "guelph-fringe-2027-watch"));
   assert.equal(festivalRadar.find((record) => record.id === "porec-street-art-2026").status, "watch");
-  assert.equal(festivalRadar.find((record) => record.id === "guelph-fringe-2027-watch").deadlineDate, "2026-02-22");
-  assert.equal(festivalRadar.find((record) => record.id === "yukon-fringe-watch").deadlineDate, "2026-04-10");
+  assert.equal(festivalRadar.find((record) => record.id === "guelph-fringe-2027-watch").deadlineDate, "2027-02-21");
+  assert.equal(festivalRadar.find((record) => record.id === "yukon-fringe-watch").deadlineDate, "2027-03-11");
   assert.match(festivalRadar.find((record) => record.id === "caff-touring-lottery-watch").deadlineLabel.ja, /居住|住所/);
   assert.ok(festivalRadar.some((record) => record.id === "fundy-fringe-next-watch"));
   assert.ok(festivalRadar.some((record) => record.id === "nogojiwanong-indigenous-fringe-watch"));
@@ -1040,6 +1040,15 @@ test("opportunity and funding records preserve evidence fields", async () => {
     "zirkushalle-dornbirn-residency-next-watch",
     "chalon-dans-la-rue-off-next-watch",
     "aviama-puppets-mobility-next-watch",
+    "villa-albertine-performing-street-next-watch",
+    "salieri-circus-award-next-watch",
+    "flum-mostar-puppetry-next-watch",
+    "subotica-childrens-theatre-next-watch",
+    "singapore-fringe-watch",
+    "nanaimo-fringe-next-watch",
+    "cairo-experimental-theatre-next-watch",
+    "le-plongeoir-circus-residency-next-watch",
+    "aurillac-compagnies-watch",
   ];
   assert.equal(festivalRadar.filter((record) => record.decisionGuide).length, radarDecisionGuideIds.length);
   assert.equal(festivalRadar.filter((record) => record.status === "open" && !record.decisionGuide).length, 0, "Every open radar record must expose a practical decision guide");
@@ -1081,7 +1090,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.equal(festivalRadarById.get("festival-animated-objects-incubator-2026-28-open")?.status, "watch");
   assert.equal(festivalRadarById.get("festival-animated-objects-incubator-2026-28-open")?.decisionGuide.quebecAssessment.state, "not_direct");
   assert.match(festivalRadarById.get("festival-animated-objects-incubator-2026-28-open")?.decisionGuide.organizerSupport.ja, /開発フィー1,000カナダドル/);
-  assert.equal(festivalRadarById.get("yaddo-performance-residency-nov-2026-jun-2027-open")?.deadlineDate, "2026-07-01");
+  assert.equal(festivalRadarById.get("yaddo-performance-residency-nov-2026-jun-2027-open")?.deadlineDate, "2026-12-20");
   assert.equal(festivalRadarById.get("yaddo-performance-residency-nov-2026-jun-2027-open")?.status, "watch");
   assert.equal(festivalRadarById.get("yaddo-performance-residency-nov-2026-jun-2027-open")?.participation, "international");
   assert.equal(festivalRadarById.get("yaddo-performance-residency-nov-2026-jun-2027-open")?.decisionGuide.quebecAssessment.state, "supported");
@@ -1203,8 +1212,68 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.match(festivalRadar.find((record) => record.id === "nelson-fringe-2027-upcoming").decisionGuide.applicantCost.ja, /50ニュージーランドドル/);
   assert.match(festivalRadar.find((record) => record.id === "nelson-fringe-2027-upcoming").decisionGuide.applicantCost.ja, /60％/);
   assert.match(festivalRadar.find((record) => record.id === "new-zealand-fringe-2027-watch").decisionGuide.applicantCost.ja, /30／80／150／250／350ニュージーランドドル/);
-  assert.match(festivalRadar.find((record) => record.id === "fiams-saguenay-2027-open").decisionGuide.organizerSupport.ja, /出演料交渉/);
-  assert.equal(festivalRadar.find((record) => record.id === "iffr-2027").nextCheckDate, "2027-07-17");
+  assert.match(festivalRadar.find((record) => record.id === "fiams-saguenay-2027-open").decisionGuide.organizerSupport.ja, /出演料は希望額/);
+  for (const record of festivalRadar) {
+    if (!record.deadlineDate || record.deadlineTimeZone) continue;
+    assert.doesNotMatch(record.deadlineLabel.en, /(?:\d\s*[APap]\.?[Mm]\.?|\d{1,2}:\d{2})[\s,(]*(?:GMT|UTC|CES?T|[ECMP][SD]?T|JST|(?:[A-Z][a-z]+ )+[Tt]ime)\b/, `${record.id} states a time zone in its label but not in deadlineTimeZone`);
+  }
+  assert.equal(festivalRadar.find((record) => record.id === "iffr-2027").nextCheckDate, "2027-05-01");
+  // 2026-12-25: 2つの公開版で食い違っていた3件。FIAMS は申込フォーム、サンティアゴ OFF は2027年回の公募ページで確かめた
+  assert.match(festivalRadar.find((record) => record.id === "fiams-saguenay-2027-open").decisionGuide.applicantCost.ja, /応募者全員/);
+  assert.equal(festivalRadar.find((record) => record.id === "fiams-saguenay-2027-open").verifiedAt, "2026-12-25");
+  assert.match(festivalRadar.find((record) => record.id === "iffr-2027").decisionGuide.access.en, /Both Art Directions routes are also closed/);
+  const santiagoOff = festivalRadar.find((record) => record.id === "santiago-off-international-next-watch");
+  assert.equal(santiagoOff.deadlineDate, "2026-09-27");
+  // 2026-12-25: 次の回が始まっていた（または終わっていた）のに、前の回のまま「次回を監視」だった3件
+  const villaAlbertine = festivalRadar.find((record) => record.id === "villa-albertine-performing-street-next-watch");
+  assert.equal(villaAlbertine.status, "open");
+  assert.equal(villaAlbertine.deadlineDate, "2027-01-21");
+  assert.match(villaAlbertine.deadlineLabel.en, /circus arts are eligible\. A partner based in France/);
+  const arts421 = festivalRadar.find((record) => record.id === "421-arts-campus-residency-2026-next-watch");
+  assert.equal(arts421.status, "open");
+  assert.equal(arts421.deadlineDate, "2027-01-03");
+  assert.equal(arts421.decisionGuide.quebecAssessment.state, "conditional");
+  assert.equal(festivalRadar.find((record) => record.id === "pivo-salvador-2026-next-watch").deadlineDate, "2026-10-20");
+  // 2026-12-26: 「次回を監視」267件を公式で見直し、次の回が動いていた32件を直した（id・状態・受付開始・締切）
+  for (const [id, status, openDate, deadlineDate] of [
+    ["salieri-circus-award-next-watch", "open", undefined, "2027-03-02"],
+    ["flum-mostar-puppetry-next-watch", "open", undefined, "2027-01-17"],
+    ["mawred-wijhat-2026-next-watch", "open", undefined, "2027-01-16"],
+    ["subotica-childrens-theatre-next-watch", "open", undefined, "2027-02-28"],
+    ["singapore-fringe-watch", "open", undefined, "2027-03-05"],
+    ["bayimba-festival-next-watch", "open", undefined, "2027-07-15"],
+    ["halifax-fringe-2027-watch", "open", undefined, "2027-02-15"],
+    ["nanaimo-fringe-next-watch", "open", undefined, "2027-03-01"],
+    ["guelph-fringe-2027-watch", "open", undefined, "2027-02-21"],
+    ["light-work-air-2028-next-watch", "open", undefined, "2027-07-01"],
+    ["raro-bogota-2027-next-watch", "open", undefined, "2027-05-31"],
+    ["cairo-experimental-theatre-next-watch", "open", undefined, "2027-02-01"],
+    ["arts-house-warehouse-residency-2026-27-next-watch", "open", undefined, "2027-01-18"],
+    ["yukon-fringe-watch", "upcoming", "2027-01-11", "2027-03-11"],
+    ["le-plongeoir-circus-residency-next-watch", "upcoming", "2027-01-18", "2027-02-22"],
+    ["aurillac-compagnies-watch", "upcoming", "2027-02-01", "2027-02-26"],
+    ["pacific-contact-next-watch", "upcoming", "2027-01-04", "2027-02-12"],
+    ["arcus-ibaraki-2026-next-watch", "upcoming", undefined, null],
+    ["pole-marionnette-creation-residency-next-watch", "upcoming", undefined, null],
+    ["headlands-air-next-cycle-watch", "upcoming", undefined, null],
+    ["cpr-north-africa-curatorial-research-2026-next-watch", "upcoming", undefined, null],
+    ["awaji-art-circus-next-watch", "upcoming", undefined, null],
+    ["mora-monterrey-2026-next-watch", "watch", undefined, "2026-08-31"],
+    ["bestiario-oaxaca-2026-next-watch", "watch", undefined, "2026-10-31"],
+    ["playful-obscura-accra-next-watch", "watch", undefined, "2026-11-01"],
+    ["firatarrega-watch", "watch", undefined, "2026-09-30"],
+    ["toronto-buskerfest-performer-open", "watch", undefined, null],
+    ["sixfest-plovdiv-next-watch", "watch", undefined, "2026-08-01"],
+    ["yaddo-performance-residency-nov-2026-jun-2027-open", "watch", undefined, "2026-12-20"],
+    ["south-africa-national-arts-fringe-next-watch", "watch", undefined, "2026-11-08"],
+    ["padimai-oops-onchain-residency-2026-open", "watch", undefined, "2026-08-25"],
+    ["guyan-painting-village-2026-next-watch", "watch", undefined, "2026-04-19"],
+  ]) {
+    const record = festivalRadar.find((item) => item.id === id);
+    assert.deepEqual([record?.status, record?.openDate, record?.deadlineDate], [status, openDate, deadlineDate], id);
+  }
+  assert.match(festivalRadar.find((record) => record.id === "cairo-experimental-theatre-next-watch").deadlineLabel.en, /press reports/);
+  assert.equal(santiagoOff.sourceUrl, "https://www.santiagooff.com/bases-de-convocatoria-para-el-xvi-festival-internacional-santiago-off-2027/");
   assert.equal(festivalRadar.find((record) => record.id === "ikf-freiburg-public-space-2027-open").deadlineDate, "2026-09-14");
   assert.equal(festivalRadar.find((record) => record.id === "ikf-freiburg-public-space-2027-open").decisionGuide.quebecAssessment.state, "self_funded");
   assert.match(festivalRadar.find((record) => record.id === "ikf-freiburg-public-space-2027-open").decisionGuide.applicantCost.ja, /400ユーロ/);
@@ -1332,7 +1401,6 @@ test("opportunity and funding records preserve evidence fields", async () => {
     const refreshedOnAugust19 = new Set([
       "bergen-fringe-2027",
       "world-buskers-festival-2027-open",
-      "fiams-saguenay-2027-open",
       "lize-puppet-residency-next-watch",
       "iffr-2027",
     ]);
@@ -1552,8 +1620,12 @@ test("opportunity and funding records preserve evidence fields", async () => {
   const repairedWatchSources = new Map([
     ["cinars-biennale-2026-official-watch", ["https://cinars.org/en/call-for-applications", "https://cinars.org/en/about-the-biennale"]],
     ["en-piste-mentorat-pancanadien-2026-watch", ["https://enpiste.qc.ca/appel-de-candidature-projet-de-mentorat-pancanadien/", undefined]],
-    ["subotica-childrens-theatre-next-watch", ["https://lutfestsubotica.net/uploads/documents/20251110/document_571264669.doc", "https://www.lutfestsubotica.net/"]],
   ]);
+  // 2027年回の募集が始まったので、監視の一覧から外してリンクだけ確かめる
+  const subotica = festivalRadar.find((record) => record.id === "subotica-childrens-theatre-next-watch");
+  assert.equal(subotica.sourceUrl, "https://www.lutfestsubotica.net/en/main-programme");
+  assert.equal(subotica.networkSourceUrl, "https://www.lutfestsubotica.net/");
+  assert.equal(subotica.verifiedAt, "2026-12-25");
   for (const [id, [sourceUrl, networkSourceUrl]] of repairedWatchSources) {
     const record = festivalRadar.find((item) => item.id === id);
     assert.equal(record.status, "watch", `${id} remains a monitoring record`);
