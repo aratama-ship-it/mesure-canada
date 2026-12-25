@@ -235,7 +235,7 @@ test("server-renders the monitoring ledger on its own route", async () => {
   assert.match(html, /EEST \(UTC\+3\)/);
   assert.match(html, />JST</);
   assert.match(html, /Heure locale à confirmer/);
-  assert.equal([...html.matchAll(/class="radar-row"/g)].length, 352);
+  assert.equal([...html.matchAll(/class="radar-row"/g)].length, 353);
   assert.match(html, /Retour à la recherche d’occasions/);
   assert.doesNotMatch(html, /class="workbench"/);
 });
@@ -891,6 +891,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
     "swiss-circus-arts-network-residency-2027-28-open",
     "zirkusquartier-zurich-residency-2027-28-open",
     "cite-arts-2-12-residency-2027-28-open",
+    "charleville-off-de-rue-2027-open",
     "klang-music-movement-2027-open",
     "festival-animated-objects-incubator-2026-28-open",
     "yaddo-performance-residency-nov-2026-jun-2027-open",
@@ -1078,6 +1079,9 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.equal(festivalRadarById.get("swiss-circus-arts-network-residency-2027-28-open")?.decisionGuide.quebecAssessment.state, "not_direct");
   assert.match(festivalRadarById.get("swiss-circus-arts-network-residency-2027-28-open")?.decisionGuide.organizerSupport.ja, /ソロ500、デュオ900、トリオ1,200、4人以上のグループ1,500/);
   assert.equal(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.deadlineDate, "2027-01-18");
+  assert.equal(festivalRadarById.get("charleville-off-de-rue-2027-open")?.deadlineDate, "2027-01-29");
+  assert.equal(festivalRadarById.get("charleville-off-de-rue-2027-open")?.decisionGuide.quebecAssessment.state, "self_funded");
+  assert.match(festivalRadarById.get("charleville-off-de-rue-2027-open")?.deadlineLabel.ja, /1つの会場を運営する団体の募集は別にあり、締切は2027年1月15日/);
   assert.equal(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.decisionGuide.quebecAssessment.state, "self_funded");
   assert.match(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.decisionGuide.applicantCost.ja, /月635〜990ユーロ/);
   assert.equal(festivalRadarById.get("zirkusquartier-zurich-residency-2027-28-open")?.deadlineDate, "2027-05-01");

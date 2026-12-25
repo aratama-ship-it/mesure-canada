@@ -6031,6 +6031,51 @@
     }
   },
   {
+    "id": "charleville-off-de-rue-2027-open",
+    "title": "Charleville World Puppetry Festival 2027 — OFF de Rue Street Performances",
+    "country": "France",
+    "city": "Charleville-Mézières",
+    "region": "Europe",
+    "family": "street",
+    "participation": "international",
+    "status": "open",
+    "deadlineDate": "2027-01-29",
+    "deadlineLabel": {
+      "fr": "Candidatures jusqu’au 29 janvier 2027 (heure de clôture non publiée) pour jouer dans le OFF de rue du Festival Mondial des Théâtres de Marionnettes de Charleville-Mézières. Festival du 17 au 26 septembre 2027. Aucun cachet; voyage, hébergement et repas à vos frais, mais passage du chapeau permis. Réponses prévues en avril 2027. Un appel distinct, pour gérer un site pendant tout le festival, a pour date limite le 15 janvier 2027.",
+      "en": "Applications to perform in OFF de Rue, the street program of the World Puppetry Festival in Charleville-Mézières, are due January 29, 2027 (no closing time published). Festival: September 17–26, 2027. There is no performance fee, and travel, lodging, and meals are at your own expense, but you can pass the hat. Results are expected in April 2027. A separate call, for groups running one site throughout the festival, has a deadline of January 15, 2027.",
+      "ja": "シャルルヴィル＝メジエールの世界人形劇フェスティバルの路上プログラム「OFF de Rue」への応募は、2027年1月29日までです（締切時刻の記載なし）。開催は2027年9月17〜26日です。出演料は出ず、渡航・宿泊・食事も自己負担ですが、投げ銭は受け取れます。結果の連絡は2027年4月の予定です。会期中ずっと1つの会場を運営する団体の募集は別にあり、締切は2027年1月15日です。"
+    },
+    "nextCheckDate": "2027-01-16",
+    "sourceUrl": "https://www.charleville-mezieres.fr/directory/entry/off-de-rue-2027-appel-a-candidatures",
+    "networkSourceUrl": "https://marionnette.com/en/festivals-et-rdv/fmtm/festival-off/",
+    "verifiedAt": "2026-12-26",
+    "decisionGuide": {
+      "access": {
+        "fr": "Ouvert aux compagnies et artistes de la marionnette, toutes techniques confondues (fil, gaine, ombres, théâtre d’objets, etc.). Aucune limite de pays ou de résidence n’a été trouvée; selon le site du festival, ce OFF programme plus de 70 compagnies du monde entier. On joue uniquement dehors, sans obscurité ni abri en cas de pluie; la pyrotechnie est interdite. Envoyer par la poste ou par courriel le formulaire rempli en entier (français ou anglais), avec un dossier de présentation et des photos ou vidéos; pièces jointes de 8 Mo au plus par courriel; pour les fichiers plus lourds, passer par un service de transfert, avec un lien actif pendant au moins 72 heures. Un dossier incomplet n’est pas étudié, et la candidature n’est considérée comme reçue qu’à l’arrivée d’un courriel de confirmation.",
+        "en": "Open to puppetry companies and artists working in any technique (string, glove, shadow, object theater, etc.). No country or residency limit was found; the festival’s website says the street program features more than 70 companies from all over the world. Shows are outdoors only, with no blackout and no shelter from rain; pyrotechnics are not allowed. Send the fully completed form (French or English) by mail or email, with a presentation file and photos or videos; email attachments are limited to 8 MB, so send larger files through a file transfer service with a link that stays active for at least 72 hours. Incomplete applications are not reviewed, and an application counts as received only once a confirmation email arrives.",
+        "ja": "人形劇の団体とアーティストが対象で、糸操り、手遣い、影絵、オブジェクトシアターなど、技法は問いません。国や居住地の制限の記載は見つかりません。フェスティバルの公式サイトによると、この路上のOFFには世界各地から70を超える団体が出ます。上演は屋外だけで、暗くすることはできず、雨よけもありません。火薬類は使えません。申込書（仏語か英語）の全項目を埋め、作品の資料と写真や動画を添えて、郵送かメールで送ります。メールの添付は8MBまでです。それより大きいファイルは転送サービスで送り、リンクが72時間以上有効になるようにします。不備のある応募は審査されず、確認のメールが届いて初めて受付になります。"
+      },
+      "applicantCost": {
+        "fr": "Aucune information n’a été trouvée sur des frais de candidature. La Ville ne paie ni cachet, ni transport, ni repas, ni hébergement, ni droits d’auteur. Les spectacles doivent être gratuits pour le public; le chapeau est la seule recette mentionnée dans l’appel. À part un branchement électrique, elle ne fournit ni équipement technique, ni gardiennage, ni personnel technique: apporter son décor et sa sonorisation. Aucune information n’a été trouvée sur les visas ou les permis de travail ni, pour les spectacles de rue, sur les assurances. Pour gérer un site, il faut souscrire ses propres assurances, détenir les licences requises et payer les droits d’auteur.",
+        "en": "No information was found on an application fee. The City does not pay performance fees, transportation, meals, lodging, or copyright fees. Shows must be free to the public; passing the hat is the only income the call mentions. Apart from a power outlet, it provides no technical equipment, no security guards, and no technicians, so bring your own set and sound system. No information was found on visas or work permits, or, for street performances, on insurance. Groups running a site must take out their own insurance, hold the required licenses, and pay copyright fees.",
+        "ja": "応募料の記載は見つかりません。出演料、交通費、食費、宿泊費、著作権料は、市からは出ません。公演は観客に無料で見せる決まりで、要項にある収入は投げ銭だけです。電源のほかに機材の用意はなく、警備や技術のスタッフもつかないので、舞台装置と音響は自分で持ち込みます。ビザと就労許可についての記載は見つかりません。保険についても、路上での上演の要項には記載がありません。会場を運営する場合は、必要な保険への加入と免許が求められ、著作権料も運営する団体の負担です。"
+      },
+      "organizerSupport": {
+        "fr": "La Ville attribue les dates, les horaires et les lieux (en moyenne 3 à 4 jours de programmation; programme prévu pour juin 2027) et fait la promotion de tous les spectacles. Un accueil ouvert pendant tout le festival, place Ducale, permet de se changer, de déposer du petit matériel, de prendre un café et d’utiliser les toilettes. Dans l’appel distinct pour gérer un site (date limite: 15 janvier 2027), l’emplacement est prêté gratuitement et une subvention de la Ville peut être demandée: de 5 000 à 8 000 EUR, ou de 2 500 à 4 000 EUR pour le nouveau site de la place Ducale.",
+        "en": "The City assigns the dates, times, and locations (3 to 4 days of shows on average), with the program expected to be set in June 2027, and promotes every show. A welcome area on Place Ducale, open throughout the festival, has a place to change, storage for small equipment, coffee, and restrooms. Under the separate call to run a site (deadline January 15, 2027), the space is free to use and groups can apply for a City grant: 5,000–8,000 EUR, or 2,500–4,000 EUR for the new Place Ducale site.",
+        "ja": "上演の日・時間・場所は市が決めます（平均3〜4日。プログラムが固まるのは2027年6月の予定）。すべての作品を市が広報します。会期中はデュカル広場の受付で、着替え、小さな機材の預かり、コーヒー、トイレを使えます。会場を運営する別の募集（締切2027年1月15日）では、場所を無料で使え、市の補助金を申請できます（5,000〜8,000ユーロ。デュカル広場の新しい会場は2,500〜4,000ユーロ）。"
+      },
+      "quebecAssessment": {
+        "state": "self_funded",
+        "note": {
+          "fr": "Belle vitrine pour la marionnette de rue, mais entièrement autofinancée: à combiner avec une tournée en Europe ou une aide au voyage. L’appel dit à la fois « jusqu’au » et « avant » le 29 janvier: envoyer le dossier par courriel au plus tard le 28 (ou plusieurs semaines plus tôt par la poste) et attendre le courriel de confirmation. Pour gérer un site, les documents sont en français seulement, et il faut programmer tous les jours des spectacles, surtout de marionnettes, sur de longues plages fixes (de 11 h à 14 h et de 17 h à 22 h 30, ou de 10 h 30 à 21 h sans interruption pour le nouveau site de la place Ducale).",
+          "en": "A strong showcase for street puppetry, but entirely self-funded, so pair it with a European tour or a travel grant. The call gives January 29 as the deadline but also says to apply “before” that date, so email your application by January 28 (or mail it several weeks earlier) and wait for the confirmation email. To run a site, the documents are in French only, and you must program mostly puppetry shows every day during long fixed hours (11 a.m.–2 p.m. and 5–10:30 p.m., or 10:30 a.m.–9 p.m. nonstop at the new Place Ducale site).",
+          "ja": "路上の人形劇を見てもらう大きな機会ですが、費用はすべて自己負担です。欧州での巡演と組み合わせるか、渡航の助成を探すのが現実的です。要項には「29日まで」と「29日より前」の両方の書き方があるので、メールなら28日までに（郵送なら数週間の余裕をみて）送り、確認のメールを待ってください。会場を運営する募集は、要項が仏語だけで、会期中は毎日、決められた長い時間帯に、人形劇を中心とした上演を組む必要があります（11〜14時と17時〜22時30分。デュカル広場の新しい会場は10時30分〜21時の通し）。"
+        }
+      }
+    }
+  },
+  {
     "id": "pole-marionnette-documentary-residency-open",
     "title": "Pôle International de la Marionnette — Documentary Residency",
     "country": "France",
