@@ -743,6 +743,12 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.equal(buskersBern?.status, "open");
   assert.equal(buskersBern?.deadlineDate, null);
   assert.equal(buskersBern?.decisionGuide.quebecAssessment.state, "conditional");
+  // 2026-12-25: 要項の PDF 4つ（Bern・Sankofa・Circo Fest・Cité）と照らした
+  assert.match(buskersBern?.deadlineLabel.en, /cannot cover a trip from outside Europe on its own/);
+  assert.doesNotMatch(buskersBern?.decisionGuide.applicantCost.ja, /2026年の参加条件/);
+  assert.match(festivalRadarById.get("sankofa-square-busker-program-2026-27-open")?.decisionGuide.organizerSupport.ja, /発電機は使えません/);
+  assert.match(festivalRadarById.get("circo-fest-canada-2027-open")?.decisionGuide.access.ja, /ディアボロ/);
+  assert.match(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.decisionGuide.applicantCost.en, /€11,880/);
   const circaResidency = festivalRadarById.get("circa-residencies-2027-28");
   assert.match(circaResidency?.deadlineLabel.en, /first quarter of 2027/);
   assert.match(circaResidency?.fundingReview.note.en, /first quarter of 2027/);
@@ -1064,7 +1070,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.match(festivalRadarById.get("swiss-circus-arts-network-residency-2027-28-open")?.decisionGuide.organizerSupport.ja, /ソロ500、デュオ900、トリオ1,200、4人以上のグループ1,500/);
   assert.equal(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.deadlineDate, "2027-01-18");
   assert.equal(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.decisionGuide.quebecAssessment.state, "self_funded");
-  assert.match(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.decisionGuide.applicantCost.ja, /月635ユーロ以上/);
+  assert.match(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.decisionGuide.applicantCost.ja, /月635〜990ユーロ/);
   assert.equal(festivalRadarById.get("zirkusquartier-zurich-residency-2027-28-open")?.deadlineDate, "2027-05-01");
   assert.equal(festivalRadarById.get("zirkusquartier-zurich-residency-2027-28-open")?.decisionGuide.quebecAssessment.state, "verify");
   assert.match(festivalRadarById.get("zirkusquartier-zurich-residency-2027-28-open")?.decisionGuide.applicantCost.ja, /Swiss Circus Arts Network の滞在とは別の募集/);
