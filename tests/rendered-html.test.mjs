@@ -514,9 +514,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
       assert.notEqual(record.networkSourceUrl, record.sourceUrl, `${record.id} repeats its primary source`);
     }
   }
-  const allowedSharedSources = new Set([
-    "https://marionnette.com/app/uploads/2026/03/appel-a-candidatures-residences-2026-2027_engl.pdf",
-  ]);
+  const allowedSharedSources = new Set([]);
   for (const [sourceUrl, ids] of sourceOwners) {
     if (ids.length > 1) {
       assert.ok(allowedSharedSources.has(sourceUrl), `Unexpected shared festival source: ${sourceUrl} (${ids.join(", ")})`);
@@ -736,7 +734,25 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.equal(festivalRadarById.get("institut-francais-cite-arts-residency-2027-open")?.deadlineTimeZone, "CET (as published)");
   assert.equal(festivalRadarById.get("performnord-2027-open")?.deadlineTimeZone, "CET (as published)");
 
+  // 2026-12-25: 見直しの予定日を過ぎた「募集中・開始予定」24件を公式と照らした
+  const edmontonIndoor = festivalRadarById.get("edmonton-fringe-2027-upcoming");
+  assert.equal(edmontonIndoor?.status, "watch");
+  assert.equal(edmontonIndoor?.deadlineDate, "2026-11-23");
+  assert.match(edmontonIndoor?.decisionGuide.applicantCost.ja, /892\.50カナダドル/);
+  const buskersBern = festivalRadarById.get("buskers-bern-2027-upcoming");
+  assert.equal(buskersBern?.status, "open");
+  assert.equal(buskersBern?.deadlineDate, null);
+  assert.equal(buskersBern?.decisionGuide.quebecAssessment.state, "conditional");
+  const circaResidency = festivalRadarById.get("circa-residencies-2027-28");
+  assert.match(circaResidency?.deadlineLabel.en, /first quarter of 2027/);
+  assert.match(circaResidency?.fundingReview.note.en, /first quarter of 2027/);
+  assert.match(festivalRadarById.get("brooklyn-film-2027")?.deadlineLabel.en, /Extended deadline for all categories: March 13, 2027/);
+  assert.match(festivalRadarById.get("ludwigsburg-street-music-festival-2027-upcoming")?.deadlineLabel.ja, /2027年6月18〜20日/);
+  assert.match(festivalRadarById.get("peru-bienal-integral-art-residence-2026-open")?.decisionGuide.organizerSupport.ja, /14日、28日、42日/);
+  assert.match(festivalRadarById.get("artudio-nepal-2026-27-open")?.decisionGuide.applicantCost.ja, /3か月2,100米ドル/);
+
   const radarDecisionGuideIds = [
+    "buskers-bern-2027-upcoming",
     "toronto-fringe-2027",
     "contact-ontarois-2027-watch",
     "halifax-busker-festival-2027-watch",

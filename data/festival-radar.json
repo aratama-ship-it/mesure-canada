@@ -871,18 +871,18 @@
     "status": "open",
     "deadlineDate": "2027-03-13",
     "deadlineLabel": {
-      "fr": "13 mars 2027",
-      "en": "March 13, 2027",
-      "ja": "2027年3月13日"
+      "fr": "Date limite prolongée, toutes catégories: 13 mars 2027. Selon la catégorie, des dates antérieures s’échelonnent du 31 octobre 2026 au 25 février 2027. Festival du 20 mai au 3 juin 2027.",
+      "en": "Extended deadline for all categories: March 13, 2027. Earlier deadlines by category run from October 31, 2026 to February 25, 2027. The festival takes place May 20–June 3, 2027.",
+      "ja": "全部門の延長締切は2027年3月13日です。それより早い締切が、部門ごとに2026年10月31日から2027年2月25日まで段階的にあります。映画祭は2027年5月20日〜6月3日です。"
     },
-    "nextCheckDate": "2026-10-01",
+    "nextCheckDate": "2027-03-06",
     "sourceUrl": "https://www.brooklynfilmfestival.org/submit",
-    "verifiedAt": "2026-07-22",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
-        "fr": "Compétition internationale pour fiction, documentaire, court, animation et expérimental; contraintes de durée et de diffusion américaine préalable selon la catégorie.",
-        "en": "International competition for narrative, documentary, shorts, animation and experimental work, with category length and prior U.S. release restrictions.",
-        "ja": "劇映画、ドキュメンタリー、短編、アニメーション、実験映画の国際コンペで、部門別の尺と米国内での先行公開制限があります。"
+        "fr": "Compétition internationale pour fiction, documentaire, court, animation et expérimental. Le film doit dater de deux ans au plus, et la compétition exige une première new-yorkaise. S’ajoutent des contraintes de durée selon la catégorie et des restrictions de diffusion préalable aux États-Unis.",
+        "en": "International competition for narrative, documentary, shorts, animation and experimental work. Films must be no older than two years, and the competition requires a New York premiere. Category length limits and restrictions on prior U.S. release also apply.",
+        "ja": "劇映画、ドキュメンタリー、短編、アニメーション、実験映画の国際コンペです。2年以内の作品が対象で、コンペはニューヨーク初上映が条件です。部門別の尺と、米国内での先行公開の制限もあります。"
       },
       "applicantCost": {
         "fr": "Le tarif d’inscription dépend de FilmFreeway et n’est pas publié sur la page officielle consultée. Le Festival ne retient pas les films exigeant un droit de projection ou de location.",
@@ -915,20 +915,20 @@
     "status": "upcoming",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Demandes pour septembre 2027–juillet 2028 à partir de novembre 2026",
-      "en": "Applications for September 2027–July 2028 open from November 2026",
-      "ja": "2027年9月〜2028年7月のレジデンス申請は2026年11月から"
+      "fr": "Demandes pour septembre 2027–juillet 2028: dans le courant du 1er trimestre 2027, selon CIRCA. Vérifier la date précise et les modalités sur la page officielle.",
+      "en": "Applications for September 2027–July 2028: during the first quarter of 2027, according to CIRCA. Check the official page for the exact date and terms.",
+      "ja": "2027年9月〜2028年7月のレジデンス申請は、2027年の第1四半期（1〜3月）の間に行うと公式にあります。正確な日付と申請方法は公式ページで確認してください。"
     },
-    "nextCheckDate": "2026-11-01",
+    "nextCheckDate": "2027-01-11",
     "sourceUrl": "https://circa.auch.fr/avec-les-artistes/",
-    "verifiedAt": "2026-07-20",
+    "verifiedAt": "2026-12-25",
     "fundingReview": {
       "status": "pending_terms",
-      "verifiedAt": "2026-07-22",
+      "verifiedAt": "2026-12-25",
       "note": {
-        "fr": "CIRCA indique que les demandes 2027–2028 commenceront en novembre 2026 et que les modalités sont encore en préparation. Les prises en charge varient selon le projet; une aide canadienne ne sera reliée qu’après publication des conditions et du document de sélection.",
-        "en": "CIRCA says 2027–28 requests will begin in November 2026 and the terms are still being prepared. Host support varies by project, so Canadian funding will only be linked after the terms and selection documentation are published.",
-        "ja": "CIRCAは2027〜28年分を2026年11月から受け付ける一方、募集方法は現在策定中としています。受入支援も案件ごとに異なるため、要項と選考書類が公開されるまで助成制度を直結しません。"
+        "fr": "CIRCA indique que les demandes 2027–2028 se feront dans le courant du 1er trimestre 2027 et que les modalités sont encore en préparation. Les prises en charge varient selon le projet; une aide canadienne ne sera reliée qu’après publication des conditions et du document de sélection.",
+        "en": "CIRCA says 2027–28 requests will be made during the first quarter of 2027 and the terms are still being prepared. Host support varies by project, so Canadian funding will only be linked after the terms and selection documentation are published.",
+        "ja": "CIRCAは2027〜28年分の申請を2027年の第1四半期（1〜3月）の間に行うとする一方、募集方法は策定中としています。受入支援も案件ごとに異なるため、要項と選考書類が公開されるまで助成制度を直結しません。"
       },
       "fundingMatches": []
     }
@@ -2184,26 +2184,26 @@
     "region": "North America",
     "family": "fringe",
     "participation": "international",
-    "status": "upcoming",
-    "deadlineDate": null,
+    "status": "watch",
+    "deadlineDate": "2026-11-23",
     "deadlineLabel": {
-      "fr": "Ouverture habituelle au début d’octobre, tirage en novembre. Les artistes résidant au Canada déposent dans la catégorie nationale; la catégorie internationale vise les personnes résidant hors Canada. Vérifier les dates et le droit de travailler pour 2027.",
-      "en": "Applications normally open in early October with a November draw. Artists residing in Canada apply as National; International means residing outside Canada. Verify 2027 dates and work authorization.",
-      "ja": "例年10月初旬に受付開始、11月に抽選。カナダ居住者はNational枠、International枠はカナダ国外居住者向け。2027年日程と就労資格を確認。"
+      "fr": "Loterie 2027 des spectacles en salle (Indoor Lottery): candidatures du 13 octobre au 23 novembre 2026, tirage le 1er décembre 2026. Selon le site officiel, les candidatures ouvrent chaque année en octobre. Un programme distinct, où l’artiste trouve sa propre salle (BYoV), est annoncé pour le début de février 2027. Le festival se tient du 12 au 22 août 2027.",
+      "en": "2027 Indoor Lottery: applications ran October 13–November 23, 2026, with the draw on December 1, 2026. The official site says applications open every October. A separate program for artists who bring their own venue (BYoV) is announced to open in early February 2027. The festival runs August 12–22, 2027.",
+      "ja": "2027年のIndoor抽選は、応募期間が2026年10月13日〜11月23日、抽選日が12月1日でした。公式サイトは、毎年10月に応募が始まるとしています。会場を自分で用意する別枠（BYoV）は、2027年2月上旬の受付開始と案内されています。会期は2027年8月12〜22日です。"
     },
-    "nextCheckDate": "2026-10-01",
+    "nextCheckDate": "2027-01-25",
     "sourceUrl": "https://www.fringetheatre.ca/festival/artists/indoor/",
-    "verifiedAt": "2026-08-05",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
-        "fr": "La loterie intérieure accepte les catégories Local, National et International. Une compagnie résidant au Québec dépose en National; les candidatures ouvrent habituellement en octobre et le tirage a lieu en novembre.",
+        "fr": "La loterie des spectacles en salle (Indoor Lottery) accepte les catégories Local, National et International. Une compagnie résidant au Québec dépose en National; les candidatures ouvrent habituellement en octobre et le tirage a lieu en novembre.",
         "en": "The Indoor Lottery accepts Local, National, and International categories. A Quebec-resident company applies as National; applications normally open in October with a November draw.",
         "ja": "Indoor抽選はLocal、National、International区分を受け付けます。ケベック居住団体はNational枠で、例年10月受付、11月抽選です。"
       },
       "applicantCost": {
-        "fr": "Frais de candidature non remboursables et frais de festival après tirage; les montants 2027 ne sont pas publiés. Le transport reste à la charge de l’artiste. L’hébergement bénévole peut être demandé mais n’est pas garanti.",
-        "en": "A non-refundable application fee and post-draw festival fee apply; 2027 amounts are not published. Artists cover travel. Volunteer billet lodging may be requested but is not guaranteed.",
-        "ja": "返金不可の応募料と当選後の参加料が必要ですが、2027年額は未発表です。渡航は出演者負担で、ボランティア宅宿泊は申請できるものの保証されません。"
+        "fr": "Montants 2027: frais de candidature non remboursables de 45 CAD plus TPS (47,25 CAD), puis 850 CAD plus TPS (892,50 CAD) pour un spectacle tiré au sort, ou 700 CAD plus TPS (735 CAD) dans la catégorie Theatre for Young Audiences. Les frais de festival devaient être payés au plus tard le 7 décembre 2026. Aucune prise en charge du voyage ou de l’hébergement n’a été trouvée dans les pages officielles consultées.",
+        "en": "2027 amounts: a non-refundable CAD 45 application fee plus GST (CAD 47.25), then CAD 850 plus GST (CAD 892.50) for a show drawn in the lottery, or CAD 700 plus GST (CAD 735) in the Theatre for Young Audiences category. Festival fees were due by December 7, 2026. No coverage of travel or lodging was found on the official pages consulted.",
+        "ja": "2027年の金額は、返金不可の応募料が45カナダドル＋税（計47.25カナダドル）、当選後の参加料が850カナダドル＋税（計892.50カナダドル）、子ども・若者向けのTheatre for Young Audiences枠は700カナダドル＋税（計735カナダドル）です。参加料の支払期限は2026年12月7日でした。確認した公式ページに、渡航費や宿泊の負担についての記載は見つかりません。"
       },
       "organizerSupport": {
         "fr": "Chaque spectacle de la loterie intérieure reçoit environ 15 000 CAD de soutien en nature: salle, scène, éclairage, son, billetterie et deux techniciens. Le festival planifie le lieu et les horaires.",
@@ -2213,9 +2213,9 @@
       "quebecAssessment": {
         "state": "self_funded",
         "note": {
-          "fr": "Grande vitrine nationale avec soutien de production substantiel, mais déplacement, frais et logement non garanti exigent une trésorerie solide. Attendre les montants 2027 et ne pas compter sur le billet bénévole.",
-          "en": "A major national platform with substantial production support, but travel, fees, and unguaranteed lodging require strong cash flow. Wait for 2027 amounts and do not rely on billet housing.",
-          "ja": "制作支援の厚い大規模な国内発表機会ですが、渡航、参加料、保証されない宿泊には十分な資金が必要です。2027年額を待ち、ボランティア宅宿泊を前提にしません。"
+          "fr": "Grande vitrine nationale avec soutien de production substantiel, mais le voyage, les frais et le logement exigent une trésorerie solide. Prendre les montants 2027 comme repère pour préparer la loterie suivante et vérifier les nouveaux montants à l’ouverture des candidatures.",
+          "en": "A major national platform with substantial production support, but travel, fees, and lodging require strong cash flow. Use the 2027 amounts as a guide when preparing for the following lottery, and check the new amounts when applications open.",
+          "ja": "制作支援の厚い大規模な国内発表機会ですが、渡航、参加料、宿泊には十分な資金が必要です。2027年の金額を次の抽選に備える目安とし、受付開始時に新しい金額を確認してください。"
         }
       }
     }
@@ -2558,28 +2558,28 @@
     "status": "open",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Candidatures en continu pour 2027–2028, examinées chaque mois. Résidence de 3 jours à 1 mois pour artistes de cirque professionnel·les; espace, hébergement, soutien technique, repas de semaine et aide au voyage selon conditions.",
+      "fr": "Candidatures en continu pour 2027–2028, examinées chaque mois. Résidence de 3 jours à 1 mois pour artistes de cirque professionnel·les; espace, hébergement, soutien technique, repas du midi en semaine et aide au voyage selon conditions.",
       "en": "Rolling applications for 2027–28, reviewed monthly. Three-day to one-month residencies for professional circus artists; workspace, accommodation, technical support, weekday lunch and a travel grant subject to terms.",
       "ja": "2027〜28年分を随時受付し、毎月審査。プロのサーカスアーティスト向けに3日〜1か月。制作空間、宿泊、技術支援、平日昼食、条件付き渡航支援あり。"
     },
-    "nextCheckDate": "2026-10-01",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://dynamoworkspace.dk/en/residency/",
-    "verifiedAt": "2026-07-22",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
-        "fr": "Artistes de cirque professionnel·les de toute région et projets à tout stade, y compris recherche sans spectacle; candidatures en continu pour 2027–2028, examinées mensuellement.",
-        "en": "Professional circus artists from any region and projects at any stage, including research without a performance; rolling 2027–28 applications reviewed monthly.",
-        "ja": "地域制限なくプロのサーカスアーティストが対象で、作品化前の研究も含む全段階を受け付けます。2027〜28年分を随時受付し、毎月審査します。"
+        "fr": "Artistes de cirque professionnel·les de toute région et projets à tout stade, y compris recherche sans spectacle; candidatures en continu pour 2027–2028, examinées mensuellement. DYNAMO dit encourager les candidatures des pays nordiques et d’Europe.",
+        "en": "Professional circus artists from any region and projects at any stage, including research without a performance; rolling 2027–28 applications reviewed monthly. DYNAMO says it encourages applications from the Nordic region and Europe.",
+        "ja": "地域制限なくプロのサーカスアーティストが対象で、作品化前の研究も含む全段階を受け付けます。2027〜28年分を随時受付し、毎月審査します。北欧とヨーロッパからの応募を勧めるとも書かれています。"
       },
       "applicantCost": {
-        "fr": "Dépenses personnelles et part éventuelle du voyage intercontinental non couverte. DYNAMO avertit que son budget limité peut ne pas payer intégralement un trajet outre-mer.",
-        "en": "Personal expenses and any uncovered portion of intercontinental travel. DYNAMO warns its limited budget may not fully cover overseas travel.",
-        "ja": "個人的費用と、主催者支援を超える長距離渡航差額が自己負担です。予算上、海外渡航を全額負担できない場合があると明記されています。"
+        "fr": "Dépenses personnelles et part éventuelle du voyage intercontinental non couverte. DYNAMO avertit que, son financement étant limité, il pourrait ne pas pouvoir couvrir les frais de voyage depuis l’outre-mer.",
+        "en": "Personal expenses and any uncovered portion of intercontinental travel. DYNAMO warns that, with limited funding, it may not be able to cover travel costs from overseas.",
+        "ja": "個人的費用と、主催者支援を超える長距離渡航差額が自己負担です。資金が限られるため、海外からの渡航費を負担できない場合があると明記されています。"
       },
       "organizerSupport": {
-        "fr": "Espace, hébergement à Odense, aide au voyage, technique, repas du lundi au vendredi et accompagnement artistique sur demande; conditions exactes fixées après sélection.",
-        "en": "Workspace, Odense accommodation, travel grant, technical support, weekday lunch and optional artistic sparring; exact terms are set after selection.",
-        "ja": "制作空間、オーデンセでの宿泊、渡航助成、技術支援、平日昼食、希望時の芸術的助言があります。詳細条件は採択後に確定します。"
+        "fr": "Espace, hébergement à Odense, aide au voyage, technique, repas du midi du lundi au vendredi et accompagnement artistique sur demande; la page précise que des conditions s’appliquent, sans les détailler.",
+        "en": "Workspace, Odense accommodation, travel grant, technical support, weekday lunch and optional artistic sparring; the page says terms apply, without detailing them.",
+        "ja": "制作空間、オーデンセでの宿泊、渡航助成、技術支援、平日昼食、希望時の芸術的助言があります。条件が適用されるとありますが、ページに詳細の記載は見つかりません。"
       },
       "quebecAssessment": {
         "state": "conditional",
@@ -2592,11 +2592,11 @@
     },
     "fundingReview": {
       "status": "suggested",
-      "verifiedAt": "2026-07-22",
+      "verifiedAt": "2026-12-25",
       "note": {
-        "fr": "DYNAMO accepte les candidatures sans limite géographique et offre espace, hébergement et une aide au voyage, mais avertit que les trajets outre-mer peuvent ne pas être entièrement couverts. La piste canadienne ci-dessous n’est à examiner qu’après sélection et invitation, pour les coûts non déjà payés par l’hôte.",
-        "en": "DYNAMO has no geographic application limit and offers workspace, lodging and a travel grant, but warns that overseas travel may not be fully covered. The Canadian lead below should only be screened after selection and invitation, for costs not already paid by the host.",
-        "ja": "DYNAMOは地域制限なしで応募を受け付け、制作空間・宿泊・渡航支援を提供しますが、海外からの移動費を全額負担できない場合があります。下記のカナダ側制度は、採択・招待後に、受入先が負担しない費目だけを対象として検討します。"
+        "fr": "DYNAMO accepte les candidatures sans limite géographique et offre espace, hébergement et une aide au voyage, mais avertit qu’il pourrait ne pas pouvoir couvrir les frais de voyage depuis l’outre-mer. La piste canadienne ci-dessous n’est à examiner qu’après sélection et invitation, pour les coûts non déjà payés par l’hôte.",
+        "en": "DYNAMO has no geographic application limit and offers workspace, lodging and a travel grant, but warns that it may not be able to cover travel costs from overseas. The Canadian lead below should only be screened after selection and invitation, for costs not already paid by the host.",
+        "ja": "DYNAMOは地域制限なしで応募を受け付け、制作空間・宿泊・渡航支援を提供しますが、海外からの渡航費を負担できない場合があるとしています。下記のカナダ側制度は、採択・招待後に、受入先が負担しない費目だけを対象として検討します。"
       },
       "fundingMatches": [
         {
@@ -3238,9 +3238,9 @@
       "en": "Direct enquiry with no fixed published deadline. A limited number of supported residencies offer free or part-hire space, often in exchange for a performance or local activity; international eligibility must be confirmed.",
       "ja": "固定締切のない直接相談型。件数限定で、無料または一部負担の滞在制作を、上演・地域活動等との交換で提供します。海外応募の可否は要確認です。"
     },
-    "nextCheckDate": "2026-10-01",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://outtherearts.org.uk/residencies/",
-    "verifiedAt": "2026-07-22",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "Prise de contact directe pour entraînement, répétition ou résidence. La page ne confirme pas l’admissibilité internationale ni une sélection standardisée.",
@@ -3268,7 +3268,7 @@
     },
     "fundingReview": {
       "status": "pending_terms",
-      "verifiedAt": "2026-07-22",
+      "verifiedAt": "2026-12-25",
       "note": {
         "fr": "Les résidences sont négociées individuellement et l’aide peut se limiter à un espace gratuit ou à coût partagé, parfois contre une représentation ou une activité locale. L’admissibilité internationale, l’invitation écrite et les frais réellement pris en charge doivent être confirmés avant de proposer une aide canadienne.",
         "en": "Residencies are negotiated individually and support may be limited to free or part-hire space, sometimes in exchange for a performance or local activity. International eligibility, a written invitation and the actual covered costs must be confirmed before suggesting Canadian funding.",
@@ -3863,16 +3863,41 @@
     "region": "Europe",
     "family": "street",
     "participation": "international",
-    "status": "upcoming",
+    "status": "open",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Candidatures dès novembre 2026. Pas de cachet: rémunération au chapeau. Les conditions 2026 prévoient hébergement et repas; le voyage est convenu au cas par cas, sans garantie de couvrir seul un trajet outre-mer, et le festival ne gère pas les visas.",
-      "en": "Applications start in November 2026. No fee: artists earn by hat. The 2026 terms provide accommodation and meals; travel is agreed case by case, overseas travel may require shared support, and the festival does not arrange visas.",
-      "ja": "応募は2026年11月開始。出演料はなく投げ銭制。2026年要項では宿泊・食事あり、渡航費は個別協議で、海外長距離は他祭との共同負担が必要な場合があり、ビザ手配は自己責任です。"
+      "fr": "Les candidatures d’artistes sont traitées au fil de l’eau, sans date limite; selon le site officiel, la programmation est généralement arrêtée en mars. Le festival se tient du 12 au 14 août 2027. Pas de cachet: rémunération au chapeau. Le site indique que le voyage, les repas et l’hébergement des artistes sont couverts.",
+      "en": "Artist applications are processed on an ongoing basis, with no deadline; the official site says the line-up is generally finalised in March. The festival runs August 12–14, 2027. No fee: artists earn by hat. The site says artists’ travel expenses, meals and rooms are covered.",
+      "ja": "出演者の応募は締切なしで、随時審査されます。公式サイトは、出演者は例年3月に固まるとしています。会期は2027年8月12〜14日です。出演料はなく投げ銭制で、旅費・食事・宿泊は主催者が負担すると案内されています。"
     },
-    "nextCheckDate": "2026-11-01",
+    "nextCheckDate": "2027-02-22",
     "sourceUrl": "https://buskersbern.ch/en/participate",
-    "verifiedAt": "2026-07-21"
+    "verifiedAt": "2026-12-25",
+    "decisionGuide": {
+      "access": {
+        "fr": "Les artistes postulent par courriel. Une candidature valide comprend des liens directs vers des morceaux, des vidéos de scène et les réseaux sociaux, la composition actuelle de la formation, le genre ou le style, le lieu d’attache, le calendrier de tournée s’il est connu et l’acceptation des conditions de participation; le courriel ne doit pas dépasser 5 Mo. Chaque numéro se produit trois fois par jour pendant les trois jours. Il n’y a pas de festival OFF. La page n’indique pas de restriction de nationalité ou de résidence.",
+        "en": "Artists apply by email. A valid application includes direct links to tracks, live videos and social media, the current line-up, genre or style, home base, tour schedule if known, and agreement to the terms and conditions; the email must not exceed 5 MB. Every act performs three times a day on each of the three days. There is no OFF or fringe festival. The page does not state any nationality or residence restriction.",
+        "ja": "応募はメールで行います。楽曲・ライブ映像・SNSへの直接リンク、現在の編成、ジャンル、活動拠点、ツアー日程（分かる場合）、参加条件への同意がそろって有効な応募になり、メールは5MBまでです。全組が3日間、毎日3回出演します。OFF（フリンジ）枠はありません。国籍・居住地の制限は、ページに記載が見つかりません。"
+      },
+      "applicantCost": {
+        "fr": "La page n’indique pas de frais de candidature. Le festival ne verse pas de cachet: le chapeau constitue la rémunération. Le site indique que le voyage est couvert, mais les conditions 2026 prévoyaient un voyage convenu au cas par cas, un partage possible des coûts pour un trajet outre-mer et aucune gestion des visas. Vérifier ces points dans les conditions 2027 (PDF) avant de s’engager.",
+        "en": "The page does not state any application fee. The festival pays no performance fee: the hat is the artist’s pay. The site says travel is covered, but the 2026 terms agreed travel case by case, said overseas travel might require shared support, and left visas to the artist. Check these points in the 2027 terms (PDF) before committing.",
+        "ja": "応募料の記載は、ページに見つかりません。主催者からの出演料はなく、投げ銭が報酬です。旅費は主催者負担と案内されていますが、2026年の参加条件では、旅費は個別協議、海外長距離は他祭との共同負担が必要な場合があり、ビザ手配は自己責任でした。確約の前に、2027年の参加条件（PDF）でこれらの点を確認してください。"
+      },
+      "organizerSupport": {
+        "fr": "Selon le site officiel, le festival couvre le voyage, les repas et l’hébergement des artistes. Environ 60 000 personnes le visitent chaque année dans la vieille ville de Berne. Les pages consultées n’indiquent pas l’équipement technique fourni.",
+        "en": "The official site says the festival covers artists’ travel expenses, meals and rooms. Around 60,000 people visit it each year in Bern’s Old City. The pages consulted do not state what technical equipment is provided.",
+        "ja": "公式サイトは、出演者の旅費・食事・宿泊を主催者が負担するとしています。会場はベルン旧市街で、毎年約6万人が訪れます。技術機材の提供については、確認したページに記載が見つかりません。"
+      },
+      "quebecAssessment": {
+        "state": "conditional",
+        "note": {
+          "fr": "Une compagnie établie au Québec peut postuler directement par courriel. Le revenu dépend du chapeau et le trajet transatlantique est le point décisif: obtenir par écrit le montant de voyage couvert, puis vérifier visa ou permis de travail, transport du matériel et assurance. Regrouper d’autres dates européennes peut aider à partager les frais. Comme la programmation est généralement arrêtée en mars, mieux vaut postuler tôt.",
+          "en": "A Quebec-based company can apply directly by email. Income depends on the hat, and the transatlantic trip is the deciding factor: get the amount of travel covered in writing, then check visa or work-permit needs, equipment freight and insurance. Combining other European dates can help share costs. Because the line-up is generally finalised in March, it is better to apply early.",
+          "ja": "ケベック拠点の団体もメールで直接応募できます。収入は投げ銭しだいで、大西洋を越える渡航費が判断の分かれ目です。負担してもらえる旅費の額を書面で確かめたうえで、ビザ・就労許可、機材の輸送、保険を確認してください。欧州のほかの公演と組み合わせると、費用を分担しやすくなります。出演者は例年3月に固まるため、早めの応募が有利です。"
+        }
+      }
+    }
   },
   {
     "id": "neuchatel-buskers-next-upcoming",
@@ -5583,11 +5608,11 @@
     "status": "open",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Appel ouvert sans date limite publique pour la biennale du 27 juillet au 1er août 2027. Vidéo intégrale obligatoire pour une œuvre créée. Le formulaire demande un cachet en CAD pour une à quatre représentations; réponses à l’automne 2026 pour les propositions hors Québec et en février 2027 pour celles du Québec.",
-      "en": "Open with no public deadline for the July 27–August 1, 2027 biennial. Completed work requires a full video. The form asks for a CAD fee for one to four performances; responses are due in autumn 2026 for proposals outside Quebec and February 2027 for Quebec proposals.",
-      "ja": "公開締切なしで受付中。開催は2027年7月27日〜8月1日、完成作品は全編映像必須です。フォームでは1〜4公演分の希望出演料をカナダドルで提示します。州外提案は2026年秋、ケベック州内提案は2027年2月に結果通知予定です。"
+      "fr": "Aucune date limite publique n’était indiquée à la lecture de l’appel, à l’été 2026, pour la biennale du 27 juillet au 1er août 2027. Vidéo intégrale obligatoire pour une œuvre créée. Le formulaire demandait un cachet en CAD pour une à quatre représentations et annonçait les réponses à l’automne 2026 pour les propositions hors Québec et en février 2027 pour celles du Québec. Avant de préparer un dossier, confirmer auprès du FIAMS que le dépôt est possible.",
+      "en": "No public deadline was shown when the call was read in summer 2026, for the July 27–August 1, 2027 biennial. Completed work requires a full video. The form asked for a CAD fee for one to four performances and announced responses in autumn 2026 for proposals outside Quebec and in February 2027 for Quebec proposals. Before preparing a proposal, confirm with FIAMS that submissions are accepted.",
+      "ja": "2026年夏に募集ページを読んだ時点で、公開された締切はありませんでした。開催は2027年7月27日〜8月1日、完成作品は全編映像必須です。フォームでは1〜4公演分の希望出演料をカナダドルで提示し、結果通知は州外提案が2026年秋、ケベック州内提案が2027年2月と案内されていました。準備の前に、提出できるかをFIAMSに確認してください。"
     },
-    "nextCheckDate": "2026-09-02",
+    "nextCheckDate": "2027-01-25",
     "sourceUrl": "https://www.fiams.com/appel-a-projet-27/",
     "networkSourceUrl": "https://forms.monday.com/forms/9d29b3f32b955ed5f5fd650f1dfe0416?r=use1",
     "verifiedAt": "2026-08-19",
@@ -5804,9 +5829,9 @@
       "en": "Applications are accepted year-round for a puppetry documentary or research project that does not require formal publication. Send a CV, topic, preferred dates, and requested resources. Collection access and accommodation are provided, with no grant and no required duration. No geographic restriction is stated, but confirm international hosting before committing to travel.",
       "ja": "正式出版を前提としない人形劇の資料調査／研究滞在を通年受付。CV、研究テーマ、希望日程、閲覧したい資料を送ります。コレクション利用と宿泊を提供し、助成金と必須滞在期間はありません。地域制限は記載されていませんが、国外からの受入可否は渡航決定前に確認が必要です。"
     },
-    "nextCheckDate": "2026-10-01",
-    "sourceUrl": "https://marionnette.com/app/uploads/2026/03/appel-a-candidatures-residences-2026-2027_engl.pdf",
-    "verifiedAt": "2026-07-22",
+    "nextCheckDate": "2027-03-25",
+    "sourceUrl": "https://marionnette.com/en/ressources-2/residencies/documentary-residencies/",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "Résidence documentaire ou de recherche sur la marionnette, ouverte toute l'année sans durée imposée et sans obligation de publication. Envoyer CV, sujet, dates souhaitées et ressources à consulter au centre de documentation.",
@@ -6932,13 +6957,13 @@
     "status": "open",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Formulaire de candidature ouvert pour les échassier·ères, musicien·nes, jongleur·euses et autres artistes de rue au WMF, du 10 au 12 juin 2027 à BolognaFiere. Aucune échéance n’est publiée.",
-      "en": "The application form is open for stilt walkers, musicians, jugglers and other street artists at WMF, June 10–12, 2027 at BolognaFiere. No deadline is published.",
-      "ja": "2027年6月10〜12日にBolognaFiereで開催されるWMFが、竹馬、音楽、ジャグリングなどの大道芸出演者を募集中です。締切は公表されていません。"
+      "fr": "Les échassier·ères, musicien·nes, jongleur·euses et autres artistes de rue proposent leur candidature au WMF 2027 (du 10 au 12 juin 2027, BolognaFiere) au moyen du formulaire de la page. La page n’indique pas de date limite; elle précise que l’équipe communique le résultat dans les mois qui suivent.",
+      "en": "Stilt walkers, musicians, jugglers and other street artists apply for WMF 2027 (June 10–12, 2027, BolognaFiere) through the form on the page. The page does not state a deadline; it says the team gives the outcome in the months that follow.",
+      "ja": "竹馬、音楽、ジャグリングなどの大道芸の出演者は、ページのフォームからWMF 2027（2027年6月10〜12日、BolognaFiere）に応募します。締切の記載は見つかりません。結果は、応募後の数か月のうちに担当チームから連絡があるとされています。"
     },
-    "nextCheckDate": "2026-09-01",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://www.wemakefuture.it/call/buskers/",
-    "verifiedAt": "2026-07-30",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "Le formulaire demande les coordonnées et une description de la proposition. La page ne publie pas de restriction territoriale, mais ne confirme pas non plus expressément l’admissibilité internationale.",
@@ -7247,11 +7272,11 @@
     "status": "open",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Candidatures ouvertes depuis le 1er mai 2026 pour un permis valable pendant le programme de mai 2026 à avril 2027. Aucune date de clôture n’est publiée; les demandes ne sont pas toutes acceptées.",
-      "en": "Applications have been open since May 1, 2026 for the program running from May 2026 through April 2027. No closing date is published, and not all applications are accepted.",
-      "ja": "2026年5月1日から応募受付中で、プログラムは2027年4月までです。締切日は公表されておらず、全応募が承認されるわけではありません。"
+      "fr": "Ouverture des candidatures le 1er mai 2026 pour le programme de mai 2026 à avril 2027. Aucune date de clôture n’est publiée; les demandes ne sont pas toutes acceptées.",
+      "en": "Applications opened on May 1, 2026 for the program running from May 2026 through April 2027. No closing date is published, and not all applications are accepted.",
+      "ja": "応募受付の開始は2026年5月1日、プログラムは2026年5月から2027年4月までです。締切日は公表されておらず、全応募が承認されるわけではありません。"
     },
-    "nextCheckDate": "2026-11-01",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://www.sankofasquare.ca/buskers",
     "networkSourceUrl": "https://www.sankofasquare.ca/s/2026-Busker-Policy-and-Declaration.pdf",
     "verifiedAt": "2026-07-30",
@@ -7611,7 +7636,7 @@
       "en": "Registration period: May 15, 2026–January 31, 2027. Reserve with a deposit by October 31, 2026 for the 5% discount; complete registration and payment by January 31, 2027. No time zone is published.",
       "ja": "登録の受付期間は2026年5月15日〜2027年1月31日です。5％割引の予約金締切は2026年10月31日、全登録情報と支払いは2027年1月31日締切です。タイムゾーンは未掲載です。"
     },
-    "nextCheckDate": "2026-10-31",
+    "nextCheckDate": "2027-01-24",
     "sourceUrl": "https://www.circofest.ca/",
     "networkSourceUrl": "https://www.circofest.ca/_files/ugd/26db12_edfc14cbbc7b410a84f26273bc5a6c68.pdf",
     "verifiedAt": "2026-07-31",
@@ -7789,19 +7814,19 @@
     "status": "open",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Candidature en ligne accessible sans date limite publiée. Aucun événement ou audition n’est actuellement annoncé; les candidatures sont évaluées selon les besoins de distribution et seuls les profils retenus sont contactés.",
-      "en": "Online application is available with no published deadline. No audition or event is currently scheduled; submissions are assessed according to casting needs and only selected candidates are contacted.",
-      "ja": "オンライン応募が可能で、締切は掲載されていません。現在予定されたオーディション／イベントはなく、配役需要に応じて審査され、選ばれた候補者だけに連絡があります。"
+      "fr": "Candidature en ligne, sans date limite indiquée. Les candidatures sont évaluées selon les besoins de distribution et seuls les profils retenus sont contactés. Les auditions et événements à venir sont annoncés sur le site de casting; aucun n’y figurait lors de la vérification du 25 décembre 2026.",
+      "en": "Online application, with no deadline stated. Submissions are assessed according to casting needs and only selected candidates are contacted. Upcoming auditions and events are announced on the casting site; none was listed when it was checked on December 25, 2026.",
+      "ja": "オンラインで応募します。締切の記載は見つかりません。配役需要に応じて審査され、選ばれた候補者だけに連絡があります。今後のオーディション／イベントはキャスティングサイトで案内されます。2026年12月25日の確認時には、予定の掲載はありませんでした。"
     },
-    "nextCheckDate": "2026-10-31",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://casting.cirquedusoleil.com/apply/video-demo/circus-performers",
     "networkSourceUrl": "https://casting.cirquedusoleil.com/faq",
-    "verifiedAt": "2026-07-31",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
-        "fr": "Candidature directe pour les emplois sur scène, notamment acrobates, athlètes, artistes de cirque, clowns, interprètes, chanteurs et instrumentistes. L’âge minimum est généralement de 18 ans. Pour le profil cirque, fournir CV, portrait et photo en pied, ainsi qu’une vidéo récente de douze minutes maximum montrant présentation, souplesse, force, numéro complet et éventuelle seconde discipline. Aucune restriction de nationalité ou de résidence n’est publiée.",
-        "en": "Direct application for onstage work including acrobats, athletes, circus performers, clowns, actors, singers and instrumentalists. The usual minimum age is 18. Circus profiles require a résumé, headshot and full-body photo, plus a recent video of no more than twelve minutes showing introduction, flexibility, strength, full act and any second discipline. No nationality or residence restriction is published.",
-        "ja": "アクロバット、アスリート、サーカス出演者、クラウン、俳優、歌手、演奏家など舞台職への直接応募です。原則18歳以上。サーカス枠は履歴書、顔写真・全身写真、自己紹介、柔軟性、筋力、完成演目、任意の別分野を示す12分以内の最新動画が必要です。国籍・居住地制限は掲載されていません。"
+        "fr": "Candidature directe pour les emplois sur scène, notamment acrobates, athlètes, artistes de cirque, clowns, interprètes, chanteurs et instrumentistes. Il faut avoir au moins 18 ans pour postuler. Pour le profil cirque, fournir CV, portrait et photo en pied, ainsi qu’une vidéo récente de douze minutes maximum montrant présentation, souplesse, force, numéro complet et éventuelle seconde discipline. Aucune restriction de nationalité ou de résidence n’est publiée.",
+        "en": "Direct application for onstage work including acrobats, athletes, circus performers, clowns, actors, singers and instrumentalists. Applicants must be at least 18. Circus profiles require a résumé, headshot and full-body photo, plus a recent video of no more than twelve minutes showing introduction, flexibility, strength, full act and any second discipline. No nationality or residence restriction is published.",
+        "ja": "アクロバット、アスリート、サーカス出演者、クラウン、俳優、歌手、演奏家など舞台職への直接応募です。応募できるのは18歳以上です。サーカス枠は履歴書、顔写真・全身写真、自己紹介、柔軟性、筋力、完成演目、任意の別分野を示す12分以内の最新動画が必要です。国籍・居住地制限は掲載されていません。"
       },
       "applicantCost": {
         "fr": "Aucun frais de candidature n’est publié. L’artiste assume la préparation et l’envoi du CV, des photos et de la vidéo; les coûts d’audition, déplacement, immigration ou permis de travail, assurance et fiscalité ne sont pas précisés avant une éventuelle invitation ou offre.",
@@ -7838,10 +7863,10 @@
       "en": "Casting profiles can be created and updated on an ongoing basis, with no published deadline. This is not a call tied to a specific production or contract period.",
       "ja": "キャスティングプロフィールを随時作成・更新でき、締切は掲載されていません。特定作品・契約期間に結び付いた公募ではありません。"
     },
-    "nextCheckDate": "2026-10-31",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://7doigts.com/spectacles/casting",
     "networkSourceUrl": "https://blog.7doigts.com/en/2024/09/30/casting-services/",
-    "verifiedAt": "2026-07-31",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "Les 7 Doigts recherchent en continu des artistes de cirque polyvalents, danseur·euses, acteur·rices, musicien·nes, chanteur·euses, patineur·euses et artistes visuel·les ou numériques pour spectacles, comédies musicales, événements, télévision, expériences immersives et autres projets. La candidature consiste à créer un profil avec vidéos, photos, CV et informations; chaque ajout de contenu déclenche une nouvelle notification à l’équipe. Aucune condition de nationalité, de résidence ou d’âge n’est publiée.",
@@ -7854,9 +7879,9 @@
         "ja": "プロフィール登録・応募料は掲載されていません。履歴書、写真、動画などの準備費用は本人負担です。オーディション、移動、入国・就労資格、保険、税務は具体的な案件前には示されていません。"
       },
       "organizerSupport": {
-        "fr": "Le profil alimente la base casting utilisée pour les créations et services de distribution des 7 Doigts, notamment scène, cinéma, télévision, multimédia, capture de mouvement et projets commerciaux. Aucun examen garanti, délai de réponse, cachet, contrat, voyage, logement ou soutien d’immigration n’est publié pour le simple dépôt du profil.",
-        "en": "The profile enters the casting database used for The 7 Fingers’ creations and casting services, including stage, film, television, multimedia, motion capture and commercial projects. Profile submission does not publish or guarantee review, response time, fee, contract, travel, lodging or immigration support.",
-        "ja": "プロフィールは、舞台、映画、テレビ、マルチメディア、モーションキャプチャ、商業案件など、Les 7 Doigtsの制作・キャスティングサービスで使うデータベースに入ります。登録だけでは審査、返信時期、報酬、契約、移動、宿泊、入国支援は掲載・保証されません。"
+        "fr": "Le profil alimente la base casting utilisée pour les créations et services de distribution des 7 Doigts, notamment scène, cinéma, télévision, multimédia, capture de mouvement et projets commerciaux. La page indique que l’équipe regarde à nouveau le profil à chaque ajout de contenu, mais n’indique aucun délai de réponse, cachet, contrat, voyage, logement ou soutien d’immigration pour le simple dépôt du profil.",
+        "en": "The profile enters the casting database used for The 7 Fingers’ creations and casting services, including stage, film, television, multimedia, motion capture and commercial projects. The page says the team looks at the profile again each time content is added, but does not state any response time, fee, contract, travel, lodging or immigration support for simply submitting a profile.",
+        "ja": "プロフィールは、舞台、映画、テレビ、マルチメディア、モーションキャプチャ、商業案件など、Les 7 Doigtsの制作・キャスティングサービスで使うデータベースに入ります。内容を追加するたびに担当がプロフィールを見直すとページにありますが、登録だけに対する返信時期、報酬、契約、移動、宿泊、入国支援の記載は見つかりません。"
       },
       "quebecAssessment": {
         "state": "verify",
@@ -7883,10 +7908,10 @@
       "en": "Direct casting submission by email is available with no published deadline. No specific production, audition period or response date is announced.",
       "ja": "メールによる直接キャスティング応募が可能で、締切は掲載されていません。特定作品、オーディション期間、回答日は公表されていません。"
     },
-    "nextCheckDate": "2026-10-31",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://www.machinedecirque.com/carriere",
     "networkSourceUrl": "https://en.machinedecirque.com/carriere",
-    "verifiedAt": "2026-07-31",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "Candidature directe pour artistes de cirque. Le dossier doit comprendre un CV, un lien YouTube ou Vimeo montrant l’étendue des habiletés, un second lien vers la performance principale et des photos récentes. Aucune restriction de nationalité, résidence, âge, discipline ou niveau d’expérience n’est publiée sur la page casting.",
@@ -7924,19 +7949,19 @@
     "status": "open",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Création d’un profil artiste accessible sur la page Carrières, sans date limite, production ou période d’audition publiée.",
-      "en": "Artist-profile registration is available through the Careers page, with no published deadline, production or audition period.",
-      "ja": "採用ページからアーティストプロフィールを登録でき、締切、対象作品、オーディション期間は掲載されていません。"
+      "fr": "La section Casting de la page Carrières invite les artistes à envoyer leurs renseignements; son lien ouvre un courriel à l’équipe de casting. Aucune date limite, production ou période d’audition n’est indiquée.",
+      "en": "The Careers page’s Casting section invites artists to send their information; its link opens an email to the casting team. No deadline, production or audition period is stated.",
+      "ja": "採用ページのCasting欄が、アーティストに情報の送付を呼びかけています。リンクを押すと、配役担当あてのメールが開きます。締切、対象作品、オーディション期間の記載は見つかりません。"
     },
-    "nextCheckDate": "2026-10-31",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://cirque-eloize.com/en/careers/",
     "networkSourceUrl": "https://cirque-eloize.com/contact/",
-    "verifiedAt": "2026-07-31",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
-        "fr": "La section Casting de la page Carrières invite les artistes à transmettre leurs renseignements et à créer un profil. La page publie aussi une voie distincte de candidature spontanée pour les emplois généraux; utiliser le profil artiste pour une démarche de casting. Aucun âge, discipline, niveau professionnel, nationalité ou lieu de résidence admissible n’est précisé.",
-        "en": "The Careers page’s Casting section invites artists to submit their information and create an artist profile. The page also has a separate spontaneous-application route for general jobs; use the artist profile for casting. No eligible age, discipline, professional level, nationality or place of residence is stated.",
-        "ja": "採用ページのCasting欄から情報を送り、アーティストプロフィールを作成できます。一般職向けの自由応募は別経路なので、出演希望はアーティストプロフィールを使います。対象年齢、分野、プロ水準、国籍、居住地は掲載されていません。"
+        "fr": "La section Casting de la page Carrières invite les artistes à transmettre leurs renseignements et à créer un profil; le lien ouvre un courriel à l’équipe de casting, et aucun formulaire de profil n’a été trouvé sur la page. La page publie aussi une voie distincte de candidature spontanée pour les emplois généraux; utiliser le lien Casting pour une démarche de casting. Aucun âge, discipline, niveau professionnel, nationalité ou lieu de résidence admissible n’est précisé.",
+        "en": "The Careers page’s Casting section invites artists to submit their information and create an artist profile; the link opens an email to the casting team, and no profile form was found on the page. The page also has a separate spontaneous-application route for general jobs; use the Casting link for casting. No eligible age, discipline, professional level, nationality or place of residence is stated.",
+        "ja": "採用ページのCasting欄は、情報を送りアーティストプロフィールを作るよう呼びかけています。リンクは配役担当あてのメールを開くもので、プロフィールの登録フォームはページに見つかりません。一般職向けの自由応募は別経路なので、出演希望はCasting欄のリンクを使います。対象年齢、分野、プロ水準、国籍、居住地は掲載されていません。"
       },
       "applicantCost": {
         "fr": "Aucun frais de création de profil n’est publié. Les coûts de préparation des renseignements et médias, ainsi que toute audition, déplacement, immigration ou permis de travail, assurance et fiscalité, ne sont pas indiqués.",
@@ -7951,9 +7976,9 @@
       "quebecAssessment": {
         "state": "verify",
         "note": {
-          "fr": "Une personne établie au Québec peut créer le profil depuis la page publique; aucune citoyenneté canadienne ou résidence précise n’y est exigée. Comme les critères artistiques et contractuels ne sont pas publiés, vérifier toute prise de contact ultérieure comme une offre distincte: production, rôle, lieu, dates, rémunération, contrat, voyage, logement, assurance et statut de travail. Le profil seul n’est pas une embauche.",
-          "en": "A Quebec-based person can create the profile through the public page; it states no Canadian-citizenship or specific-residence requirement. Because artistic and contract criteria are not published, assess any later contact as a separate offer: production, role, location, dates, pay, contract, travel, lodging, insurance and work status. A profile alone is not employment.",
-          "ja": "ケベック在住者は公開ページから登録でき、カナダ国籍・特定居住地の要件は掲載されていません。芸術面・契約面の基準が非公開なので、後日の連絡は作品、役、場所、日程、報酬、契約、移動、宿泊、保険、就労資格を確認する別案件として扱ってください。登録だけでは採用ではありません。"
+          "fr": "Une personne établie au Québec peut envoyer ses renseignements au moyen du lien de la page publique; aucune citoyenneté canadienne ou résidence précise n’y est exigée. Comme les critères artistiques et contractuels ne sont pas publiés, vérifier toute prise de contact ultérieure comme une offre distincte: production, rôle, lieu, dates, rémunération, contrat, voyage, logement, assurance et statut de travail. Le profil seul n’est pas une embauche.",
+          "en": "A Quebec-based person can send information through the link on the public page; it states no Canadian-citizenship or specific-residence requirement. Because artistic and contract criteria are not published, assess any later contact as a separate offer: production, role, location, dates, pay, contract, travel, lodging, insurance and work status. A profile alone is not employment.",
+          "ja": "ケベック在住者は公開ページのリンクから情報を送れ、カナダ国籍・特定居住地の要件は掲載されていません。芸術面・契約面の基準が非公開なので、後日の連絡は作品、役、場所、日程、報酬、契約、移動、宿泊、保険、就労資格を確認する別案件として扱ってください。情報を送っただけでは採用ではありません。"
         }
       }
     }
@@ -7973,10 +7998,10 @@
       "en": "The inquiry route is open with no published deadline, residency period or selection calendar; project needs are discussed directly with Cirque Éloize.",
       "ja": "問い合わせ経路は公開されていますが、締切、滞在期間、選考日程は掲載されておらず、プロジェクトの必要条件をCirque Éloizeと直接相談します。"
     },
-    "nextCheckDate": "2026-10-31",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://cirque-eloize.com/residence-artistique/",
     "networkSourceUrl": "https://cirque-eloize.com/contact/",
-    "verifiedAt": "2026-07-31",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "Voie de contact directe pour artistes et compagnies professionnelles des arts du cirque qui développent un nouveau spectacle, mènent une recherche-développement ou préparent une tournée. La page invite à exposer les besoins spécifiques du projet par courriel ou téléphone. Aucun dossier type, âge, nationalité, résidence, durée, discipline ou critère de sélection n’est publié.",
@@ -8240,14 +8265,14 @@
     "status": "upcoming",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Ouverture des candidatures annoncée pour la fin de 2026. La date d’ouverture exacte, la date limite et les dates du festival 2027 ne sont pas encore publiées.",
-      "en": "Applications are announced to open at the end of 2026. The exact opening date, deadline and 2027 festival dates are not yet published.",
-      "ja": "応募開始は2026年末と予告されています。正確な開始日、締切、2027年の開催日はまだ掲載されていません。"
+      "fr": "Festival du 18 au 20 juin 2027. Pour les artistes de rue, la page officielle annonce le début des candidatures pour la fin de 2026; elle n’indique ni date d’ouverture précise ni date limite.",
+      "en": "Festival: June 18–20, 2027. For street artists, the official page announces that applications begin at the end of 2026; it gives no exact opening date or deadline.",
+      "ja": "開催は2027年6月18〜20日です。大道芸人向けの応募は2026年末に始まると公式にあり、正確な開始日と締切の記載は見つかりません。"
     },
-    "nextCheckDate": "2026-12-01",
+    "nextCheckDate": "2027-01-04",
     "sourceUrl": "https://strassenmusikfestival.de/fuer-artistinnen/",
-    "networkSourceUrl": "https://strassenmusikfestival.de/update-zur-kuenstlerinnen-bewerbung/",
-    "verifiedAt": "2026-07-31",
+    "networkSourceUrl": "https://strassenmusikfestival.de/allgemeine-infos/",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "La page officielle 2027 invite les artistes, jongleur·euses et clowns à candidater pour le festival de Ludwigsburg. L’édition 2026 a introduit une voie distincte pour ces artistes de rue en plus des musicien·nes. Les critères 2027 de nationalité, résidence, expérience, nombre de personnes, durée et technique ne sont pas encore publiés.",
@@ -8255,14 +8280,14 @@
         "ja": "公式2027年ページは、アーティスト、ジャグラー、クラウンへ応募を呼びかけています。2026年版では音楽家とは別に、これらストリートアーティスト向け応募枠が新設されました。2027年の国籍、居住地、経験、人数、演目時間、技術条件はまだ掲載されていません。"
       },
       "applicantCost": {
-        "fr": "Frais de candidature, voyage, hébergement, repas, visa ou permis de travail, assurance, fiscalité et transport de matériel 2027 non publiés. La page décrit des avantages de l’édition 2026, mais ils ne sont pas reportés à 2027 sans confirmation.",
-        "en": "The 2027 application fee, travel, lodging, meals, visa or work authorization, insurance, tax and equipment freight terms are not published. The page describes 2026 benefits, but they are not carried forward to 2027 without confirmation.",
-        "ja": "2027年の応募料、渡航、宿泊、食事、ビザ・就労資格、保険、税務、器具輸送の条件は未公表です。ページには2026年版の特典がありますが、確認なく2027年へ流用しません。"
+        "fr": "La page destinée aux artistes de rue ne dit rien, pour 2027, des frais de candidature, du voyage, de l’hébergement, des repas, du visa ou permis de travail, de l’assurance, de la fiscalité ou du transport de matériel. Elle décrit des avantages de l’édition 2026, mais ils ne sont pas reportés à 2027 sans confirmation.",
+        "en": "The street-artist page does not state 2027 terms for the application fee, travel, lodging, meals, visa or work authorization, insurance, tax or equipment freight. It describes 2026 benefits, but they are not carried forward to 2027 without confirmation.",
+        "ja": "大道芸人向けのページには、2027年の応募料、渡航、宿泊、食事、ビザ・就労資格、保険、税務、器具輸送の条件の記載は見つかりません。2026年版の特典は書かれていますが、確認なく2027年へ流用しません。"
       },
       "organizerSupport": {
-        "fr": "Cachet, remboursement de voyage, hébergement, repas, laissez-passer, collecte au chapeau, technique, sécurité et promotion 2027 non publiés. En 2026 seulement, la page mentionne jusqu’à six entrées gratuites, un bon repas de 20 € par jour et la possibilité de recueillir des dons; vérifier à nouveau à l’ouverture.",
-        "en": "The 2027 artist fee, travel reimbursement, lodging, meals, passes, hat collection, technical, safety and promotion terms are not published. For 2026 only, the page mentions up to six free admissions, a EUR 20 daily food voucher and permission to collect donations; recheck at opening.",
-        "ja": "2027年の出演料、渡航補助、宿泊、食事、入場証、投げ銭、技術、安全、広報条件は未公表です。2026年版だけは、無料入場最大6枚、1日20ユーロの食事券、投げ銭可と記載されていますが、募集開始時に再確認します。"
+        "fr": "La page destinée aux artistes de rue ne dit rien, pour 2027, du cachet, du remboursement de voyage, de l’hébergement, des repas, des laissez-passer, de la collecte au chapeau, de la technique, de la sécurité ou de la promotion. Pour l’édition 2026 seulement, elle mentionne jusqu’à six entrées gratuites, un bon repas de 20 € par jour et la possibilité de recueillir des dons. La page 2027 destinée aux musicien·nes annonce une indemnité, un camp gratuit avec petit-déjeuner et une aide au voyage pour les musicien·nes de l’étranger; faire confirmer ce qui s’applique aux artistes de rue.",
+        "en": "The street-artist page does not state the 2027 artist fee, travel reimbursement, lodging, meals, passes, hat collection, technical, safety or promotion terms. For 2026 only, it mentions up to six free admissions, a EUR 20 daily food voucher and permission to collect donations. The 2027 musicians’ page announces an allowance, a free camp with breakfast and travel support for musicians from abroad; confirm what applies to street artists.",
+        "ja": "大道芸人向けのページには、2027年の出演料、渡航補助、宿泊、食事、入場証、投げ銭、技術、安全、広報の条件の記載は見つかりません。2026年版だけは、無料入場最大6枚、1日20ユーロの食事券、投げ銭可と書かれています。音楽家向けの2027年ページには、手当、朝食付きの無料キャンプ、国外の音楽家への渡航補助が載っているため、大道芸人に当てはまる条件を確認してください。"
       },
       "quebecAssessment": {
         "state": "verify",
@@ -8597,11 +8622,11 @@
     "status": "upcoming",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Le portail est actuellement fermé. Le site officiel annonce sa réouverture à l’automne pour l’année académique suivante; la date d’ouverture et la date limite exactes ne sont pas encore publiées.",
-      "en": "The portal is currently closed. The official site says it will reopen in the fall for the following academic year; the exact opening date and deadline are not yet published.",
-      "ja": "応募ポータルは現在閉鎖中です。公式サイトは次年度分を秋に再開すると案内していますが、正確な開始日と締切はまだ公表されていません。"
+      "fr": "Lors de la vérification du 1er août 2026, le site officiel indiquait que le portail était fermé et qu’il rouvrirait à l’automne pour l’année académique suivante, sans date d’ouverture ni date limite exactes. Le site n’a pas pu être relu le 25 décembre 2026: y vérifier directement si le portail a rouvert et quelle est la date limite.",
+      "en": "When checked on August 1, 2026, the official site said the portal was closed and would reopen in the fall for the following academic year, without an exact opening date or deadline. The site could not be re-read on December 25, 2026: check there directly whether the portal has reopened and what the deadline is.",
+      "ja": "2026年8月1日の確認時、公式サイトは、応募ポータルは閉鎖中で、次年度分を秋に再開すると案内していました（正確な開始日と締切の記載なし）。2026年12月25日は公式サイトを読み直せなかったため、再開の有無と締切は公式サイトで直接確認してください。"
     },
-    "nextCheckDate": "2026-09-01",
+    "nextCheckDate": "2027-01-05",
     "sourceUrl": "https://www.bfny.org/en/apply/requirements/",
     "networkSourceUrl": "https://bfny.org/",
     "verifiedAt": "2026-08-01",
@@ -8829,7 +8854,7 @@
       "en": "Deadline February 15, 2027 at midnight French time. Recheck that the portal is open before submission.",
       "ja": "締切は2027年2月15日24:00（フランス時間）です。提出前にポータルの受付開始を再確認してください。"
     },
-    "nextCheckDate": "2026-11-15",
+    "nextCheckDate": "2027-01-11",
     "sourceUrl": "https://www.festival-cannes.com/en/take-part/submit-a-film/la-cinef-rules-and-regulations/",
     "verifiedAt": "2026-08-05",
     "decisionGuide": {
@@ -9096,9 +9121,9 @@
       "en": "Deadline: January 12, 2027 at 12:00 noon CST.",
       "ja": "締切は2027年1月12日12:00（CST）です。"
     },
-    "nextCheckDate": "2026-11-15",
+    "nextCheckDate": "2027-01-05",
     "sourceUrl": "https://www.andersoncenter.org/residency-program/",
-    "verifiedAt": "2026-08-05",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "Artistes émergents, à mi-carrière ou établis, de toutes disciplines et basés partout dans le monde. Le programme accueille notamment arts visuels, littérature, musique, performance et pratiques interdisciplinaires; les résidences durent de deux à quatre semaines.",
@@ -9111,9 +9136,9 @@
         "ja": "滞在費はありません。現地またはMinneapolis–St. Paul／Red Wingまでの渡航費は本人負担で、一般枠には追加給付がありません。応募料、ビザ、保険、材料、税務は別途確認が必要です。"
       },
       "organizerSupport": {
-        "fr": "Le programme fournit chambre, espace de travail et nourriture; un chef prépare les dîners en semaine. Des espaces de pratique sont disponibles pour danse et chorégraphie, ainsi que des pianos pour musiciens. Le transport depuis l’aéroport ou la gare est assuré aux jours d’arrivée et de départ prévus.",
-        "en": "The program provides a room, workspace and food, with chef-prepared weekday dinners. Practice space is available for dance and choreography, and pianos for musicians. Airport or station transport is provided on scheduled arrival and departure days.",
-        "ja": "居室、制作場所、食事が提供され、平日はシェフの夕食があります。ダンス・振付の練習空間や音楽家向けピアノもあり、所定の到着・出発日には空港／駅送迎があります。"
+        "fr": "Le programme fournit chambre, espace de travail et nourriture; un chef prépare les soupers en semaine. Des espaces de pratique sont disponibles pour danse et chorégraphie, ainsi que des pianos pour musiciens. Le transport entre le centre et l’aéroport de Minneapolis–St. Paul est assuré le premier et le dernier jour de la résidence seulement; la page n’indique pas clairement de transport depuis la gare de Red Wing.",
+        "en": "The program provides a room, workspace and food, with chef-prepared weekday dinners. Practice space is available for dance and choreography, and pianos for musicians. Transport between the center and Minneapolis–St. Paul Airport is provided on the first and last day of the residency only; the page does not clearly state transport from the Red Wing train station.",
+        "ja": "居室、制作場所、食事が提供され、平日はシェフの夕食があります。ダンス・振付の練習空間や音楽家向けピアノもあり、滞在の初日と最終日に限りMinneapolis–St. Paul空港との送迎があります。Red Wing駅からの送迎は、ページにはっきりした記載が見つかりません。"
       },
       "quebecAssessment": {
         "state": "supported",
@@ -9350,7 +9375,7 @@
   },
   {
     "id": "artudio-nepal-2026-27-open",
-    "title": "Artudio International Artists Residency Nepal 2026/27",
+    "title": "Artudio International Artists Residency Nepal 2027/28",
     "country": "Nepal",
     "city": "Kathmandu / Patan",
     "region": "Asia",
@@ -9359,23 +9384,23 @@
     "status": "open",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Appel 2026/27 en cours; aucune date limite n’est publiée. Les dates souhaitées doivent être proposées dans la candidature.",
-      "en": "The 2026/27 call is ongoing with no published deadline. Applicants propose their preferred dates in the application.",
-      "ja": "2026/27枠は募集中で、締切日は公表されていません。応募時に希望滞在日を提案します。"
+      "fr": "Selon l’appel 2027/28, les candidatures sont acceptées en continu toute l’année, sans date limite. Il est demandé de postuler au moins trois mois à l’avance.",
+      "en": "Under the 2027/28 call, applications are accepted on a rolling basis throughout the year, with no deadline date. Applicants are asked to apply at least three months in advance.",
+      "ja": "2027/28年度の公募では、応募は年間を通じて随時で、締切日はありません。滞在の3か月以上前に応募するよう求めています。"
     },
-    "nextCheckDate": "2026-11-01",
-    "sourceUrl": "https://artudio.net/open-call-for-2026-27-artudio-international-artists-residency-in-nepal/",
-    "verifiedAt": "2026-08-05",
+    "nextCheckDate": "2027-03-25",
+    "sourceUrl": "https://artudio.net/art-residency-2/",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
-        "fr": "Artistes, auteur·rices, chercheur·euses, commissaires, performeur·euses et autres praticien·nes créatif·ves internationaux; performance et interdisciplinarité sont explicitement admises. Durée d’un à six mois, avec échanges locaux attendus.",
-        "en": "International artists, writers, researchers, curators, performers and other creative practitioners may apply; performance and interdisciplinary practice are explicit. Residencies last one to six months and expect local exchange.",
-        "ja": "世界のアーティスト、作家、研究者、キュレーター、パフォーマー等が対象で、パフォーマンスと学際実践も明記されています。期間は1〜6か月で、地域との交流が期待されます。"
+        "fr": "Artistes, auteur·rices, chercheur·euses, commissaires, performeur·euses et autres praticien·nes créatif·ves internationaux; performance et interdisciplinarité sont explicitement admises. Durée d’un à trois mois, avec échanges locaux attendus.",
+        "en": "International artists, writers, researchers, curators, performers and other creative practitioners may apply; performance and interdisciplinary practice are explicit. Residencies last one to three months and expect local exchange.",
+        "ja": "世界のアーティスト、作家、研究者、キュレーター、パフォーマー等が対象で、パフォーマンスと学際実践も明記されています。期間は1〜3か月で、地域との交流が期待されます。"
       },
       "applicantCost": {
-        "fr": "Programme autofinancé: 750 USD pour un mois, 1 400 pour deux, 2 200 pour trois, jusqu’à 4 000 pour six mois. Voyage, visa, assurance, repas, matériaux et dépenses personnelles restent à budgéter.",
-        "en": "This is self-funded: USD 750 for one month, 1,400 for two, 2,200 for three, up to 4,000 for six months. Also budget travel, visa, insurance, meals, materials and personal costs.",
-        "ja": "自己資金型で、1か月750米ドル、2か月1,400、3か月2,200、6か月4,000米ドルです。渡航、ビザ、保険、食事、材料、個人費用も必要です。"
+        "fr": "Programme autofinancé: 750 USD pour un mois, 1 400 pour deux, 2 100 pour trois, à régler à l’arrivée; 10 USD de plus par jour pour une personne accompagnante. Voyage, visa, repas quotidiens, assurance maladie, matériaux, commissariat d’exposition et dépenses personnelles restent à budgéter. Une publication officielle de juillet 2025 affiche d’autres montants et des séjours allant jusqu’à six mois: faire confirmer le tarif par écrit.",
+        "en": "This is self-funded: USD 750 for one month, 1,400 for two, 2,100 for three, payable on arrival; a companion adds USD 10 per day. Also budget travel, visa, daily meals, health insurance, materials, exhibition curation and personal costs. An official post from July 2025 shows other amounts and stays of up to six months: have the fee confirmed in writing.",
+        "ja": "自己資金型で、1か月750米ドル、2か月1,400、3か月2,100米ドルを到着時に支払います。同伴者は1日10米ドルの追加です。渡航、ビザ、日々の食事、健康保険、材料、展示のキュレーション費、個人費用も必要です。2025年7月の公式の投稿には、別の金額と最長6か月の滞在が載っているため、料金は書面で確認してください。"
       },
       "organizerSupport": {
         "fr": "Chambre ou studio-appartement, espace de travail, internet, ménage bimensuel, transferts aéroport, visites ciblées et possibilités d’exposition, d’atelier ouvert, de présentation ou de collaboration locale.",
@@ -10433,19 +10458,19 @@
       "en": "Applications are received year-round for spring/summer 2027; choose March–May or June–July sessions.",
       "ja": "2027年春夏枠は通年応募受付。3〜5月または6〜7月のセッションを選択します。"
     },
-    "nextCheckDate": "2026-09-01",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://www.grottaair.com/open-calls",
-    "verifiedAt": "2026-08-06",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
-        "fr": "Appel international sur CV, adéquation et intentions artistiques. Candidature individuelle ou Artist+1 avec artiste, curateur·rice, chercheur·euse, famille ou ami·e; portfolio et brève description de projet requis.",
-        "en": "An international call assessed on CV, fit, and artistic intentions. Applicants may apply individually or as Artist+1 with an artist, curator, researcher, family member, or friend; portfolio and short project description are required.",
-        "ja": "CV、適合性、芸術的意図で選ぶ国際募集です。個人またはアーティスト、キュレーター、研究者、家族、友人とのArtist+1で応募でき、ポートフォリオと短い企画説明が必要です。"
+        "fr": "Appel international sur CV, adéquation et intentions artistiques. Candidature individuelle, en collectif (deux artistes au maximum) ou Artist+1 avec artiste, curateur·rice, chercheur·euse, famille ou ami·e; portfolio ou exemples de travaux requis, avec une brève description du projet s’il y en a un.",
+        "en": "An international call assessed on CV, fit, and artistic intentions. Applicants may apply individually, as a collective (no more than two artists), or as Artist+1 with an artist, curator, researcher, family member, or friend; a portfolio or examples of work are required, with a short project description if there is one.",
+        "ja": "CV、適合性、芸術的意図で選ぶ国際募集です。個人、コレクティブ（2人まで）、またはアーティスト、キュレーター、研究者、家族、友人とのArtist+1で応募でき、ポートフォリオか作品例が必要です。企画があれば短い説明も書きます。"
       },
       "applicantCost": {
-        "fr": "Programme auto-financé: 850 € pour deux semaines en individuel ou 1 050 € pour Artist+1, avec dépôt remboursable de 200 € après acceptation. Voyage, visa, assurance, repas et matériel non inclus ne sont pas annoncés comme couverts.",
-        "en": "Self-funded programme: €850 for two weeks individually or €1,050 for Artist+1, with a refundable €200 deposit after acceptance. Travel, visa, insurance, meals, and any materials not included are not announced as covered.",
-        "ja": "自己資金型で、2週間の個人参加は850ユーロ、Artist+1は1,050ユーロ、受諾後に200ユーロの返金可能なデポジットがあります。渡航、ビザ、保険、食事、含まれない材料費は対象と案内されていません。"
+        "fr": "Programme auto-financé: 850 € pour deux semaines en individuel ou 1 050 € pour Artist+1, avec dépôt remboursable de 200 € après acceptation. Un collectif qui demande deux chambres individuelles paie l’équivalent de deux tarifs individuels. Voyage, visa, assurance, repas et matériel non inclus ne sont pas annoncés comme couverts.",
+        "en": "Self-funded programme: €850 for two weeks individually or €1,050 for Artist+1, with a refundable €200 deposit after acceptance. A collective requiring two individual rooms pays the equivalent of two individual fees. Travel, visa, insurance, meals, and any materials not included are not announced as covered.",
+        "ja": "自己資金型で、2週間の個人参加は850ユーロ、Artist+1は1,050ユーロ、受諾後に200ユーロの返金可能なデポジットがあります。コレクティブで個室を2部屋使う場合は、個人2人分と同額です。渡航、ビザ、保険、食事、含まれない材料費は対象と案内されていません。"
       },
       "organizerSupport": {
         "fr": "Chambre simple ou double selon disponibilité, bureau et espace de travail, accès 24 h/24 au grand studio de 200 m² et matériel listé par GROTTA AIR; sessions de deux semaines au printemps ou en été.",
@@ -10455,9 +10480,9 @@
       "quebecAssessment": {
         "state": "self_funded",
         "note": {
-          "fr": "Voie internationale directe, mais auto-financée. Avant versement, demander les conditions détaillées, les matériaux réellement disponibles, les coûts de séjour et la politique d’annulation, puis budgéter voyage, visa, assurance et production séparément.",
-          "en": "A direct international route, but self-funded. Before paying, request detailed terms, actual material availability, stay costs, and cancellation policy, then budget travel, visa, insurance, and production separately.",
-          "ja": "国際直接応募はできますが自己資金型です。支払い前に詳細条件、実際に使える材料、滞在費、キャンセル規定を確認し、渡航、ビザ、保険、制作は別途予算化してください。"
+          "fr": "Voie internationale directe, mais auto-financée. Avant versement, lire les conditions et la politique d’annulation publiées, confirmer les matériaux réellement disponibles et les coûts de séjour, puis budgéter voyage, visa, assurance et production séparément.",
+          "en": "A direct international route, but self-funded. Before paying, read the published terms and cancellation policy, confirm actual material availability and stay costs, then budget travel, visa, insurance, and production separately.",
+          "ja": "国際直接応募はできますが自己資金型です。支払い前に、公開されている条件とキャンセル規定を読み、実際に使える材料と滞在費を確認し、渡航、ビザ、保険、制作は別途予算化してください。"
         }
       }
     }
@@ -10784,13 +10809,13 @@
     "status": "open",
     "deadlineDate": null,
     "deadlineLabel": {
-      "fr": "Troisième appel international 2026 actuellement ouvert; demander les dates, frais et places disponibles avant de déposer.",
-      "en": "The third 2026 international call is currently open; request dates, fees, and available places before applying.",
-      "ja": "第3回2026国際募集は現在受付中。応募前に日程、費用、空き枠を確認してください。"
+      "fr": "Troisième appel international 2026, sans date limite publiée. Demander les dates de séjour, les frais et les places disponibles avant de déposer.",
+      "en": "Third 2026 international call, with no published deadline. Ask for stay dates, fees and available places before applying.",
+      "ja": "2026年の第3回国際募集で、締切の記載は見つかりません。応募前に滞在の日程、費用、空き枠を確認してください。"
     },
-    "nextCheckDate": "2026-09-15",
+    "nextCheckDate": "2027-01-11",
     "sourceUrl": "https://perubienal.com/en/art-residencies/",
-    "verifiedAt": "2026-08-06",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "Appel international ouvert aux artistes et agent·es culturel·les de toute nationalité: arts visuels, graphiques et vivants, gestion culturelle, commissariat et recherche/enseignement dans divers champs. Dossier: objectif de résidence, biographie et portfolio; aucune restriction de résidence n’est publiée.",
@@ -10798,14 +10823,14 @@
         "ja": "国籍を問わず、視覚・グラフィック・舞台芸術、文化マネジメント、キュレーター、各分野の芸術研究者・教育者が対象の国際募集です。滞在目標、略歴、ポートフォリオを提出し、居住地制限は公開されていません。"
       },
       "applicantCost": {
-        "fr": "La page annonce hébergement, transferts aéroport et aller-retour pour les activités officielles, chambre privée, cuisine, petit-déjeuner, espace d’art et matériel multimédia, mais pas billet international, visa, assurance, frais de programme, matériel, fiscalité ou montant. Les demander avant tout engagement.",
-        "en": "The page announces accommodation, airport and official-activity transfers, private room, kitchen, breakfast, art space, and multimedia equipment, but not international airfare, visa, insurance, programme fee, materials, tax, or amount. Ask before committing.",
-        "ja": "宿泊、空港・公式活動の送迎、個室、キッチン、朝食、アートスペース、マルチメディア機材は案内されていますが、国際航空券、ビザ、保険、プログラム費、材料、税務、金額は未公表です。確約前に確認してください。"
+        "fr": "La page annonce hébergement, transferts aéroport et aller-retour pour les activités officielles, chambre privée, cuisine, espace d’art et matériel multimédia, mais pas billet international, repas, visa, assurance, frais de programme, matériel, fiscalité ou montant. Les demander avant tout engagement.",
+        "en": "The page announces accommodation, airport and official-activity transfers, private room, kitchen, art space, and multimedia equipment, but not international airfare, meals, visa, insurance, programme fee, materials, tax, or amount. Ask before committing.",
+        "ja": "宿泊、空港・公式活動の送迎、個室、キッチン、アートスペース、マルチメディア機材は案内されていますが、国際航空券、食事、ビザ、保険、プログラム費、材料、税務、金額の記載は見つかりません。確約前に確認してください。"
       },
       "organizerSupport": {
-        "fr": "Séjours de 7, 15, 30 ou 45 jours et activités adaptées au projet: rencontres avec artistes locaux, ateliers/studios, foires et ventes aux enchères, présentations, expositions, conférences, musées, diffusion nationale et événements avec partenaires. La résidence annonce un hôte ou guide pour chaque personne résidente.",
-        "en": "Stays of 7, 15, 30, or 45 days and project-tailored activities: local-artist exchanges, studios/workshops, fairs and auctions, presentations, exhibitions, talks, museums, national diffusion, and partner events. The residency announces a host or guide for each resident.",
-        "ja": "7日、15日、30日、45日の滞在で、現地アーティスト交流、スタジオ・ワークショップ、フェア・オークション、発表、展覧会、トーク、博物館、国内発信、提携イベントを企画に合わせて実施します。各滞在者にホストまたはガイドが付くと案内されています。"
+        "fr": "Séjours de 14, 28 ou 42 jours, ou microrésidences d’une semaine, et activités adaptées au projet: rencontres avec artistes locaux, ateliers/studios, foires et ventes aux enchères, présentations, expositions, conférences, musées, diffusion nationale et événements avec partenaires. La résidence annonce un hôte ou guide pour chaque personne résidente.",
+        "en": "Stays of 14, 28, or 42 days, or one-week micro-residencies, and project-tailored activities: local-artist exchanges, studios/workshops, fairs and auctions, presentations, exhibitions, talks, museums, national diffusion, and partner events. The residency announces a host or guide for each resident.",
+        "ja": "14日、28日、42日の滞在または1週間の短期滞在で、現地アーティスト交流、スタジオ・ワークショップ、フェア・オークション、発表、展覧会、トーク、博物館、国内発信、提携イベントを企画に合わせて実施します。各滞在者にホストまたはガイドが付くと案内されています。"
       },
       "quebecAssessment": {
         "state": "verify",
@@ -11452,9 +11477,9 @@
       "en": "Applications are accepted on an ongoing basis, until available places are filled.",
       "ja": "空き枠が埋まるまで随時応募を受け付けています。"
     },
-    "nextCheckDate": "2026-08-20",
+    "nextCheckDate": "2027-03-25",
     "sourceUrl": "https://residence.3331.jp/en/plan/",
-    "verifiedAt": "2026-08-06",
+    "verifiedAt": "2026-12-25",
     "decisionGuide": {
       "access": {
         "fr": "AIR 3331 accepte des candidatures en continu pour séjours commençant à partir du 1er avril 2023. Le programme long d’un à trois mois vise recherche, terrain, production, expositions ou ateliers à Tokyo; l’option courte et Quick Use servent de base de travail. La page ne publie pas de restriction de nationalité ou résidence, mais confirmer visa et disponibilité avant de payer.",
@@ -11462,9 +11487,9 @@
         "ja": "AIR 3331は2023年4月1日以降に始まるプログラムを随時受け付けています。1〜3か月の長期プログラムは、東京でのリサーチ、フィールドワーク、制作、展覧会、ワークショップを対象にし、短期・Quick Useも活動拠点になります。ページに国籍・居住地制限はありませんが、支払い前にビザと空き状況を確認してください。"
       },
       "applicantCost": {
-        "fr": "Le programme long coûte environ 225 000 à 280 000 JPY par mois; le court séjour environ 71 400 à 116 000 JPY par semaine. Aucune aide financière n’est annoncée. Demander aussi frais de dossier, paiement, annulation, taxe, visa, assurance, nourriture, transport, matériel et supplément de coordination avant de s’engager.",
-        "en": "The full-term program costs about JPY 225,000–280,000 per month; short-term is about JPY 71,400–116,000 per week. No financial aid is announced. Also ask about application, payment, cancellation, tax, visa, insurance, food, transport, materials, and additional coordination fees before committing.",
-        "ja": "長期プログラムは月額約22万5千〜28万円、短期は週額約7万1,400〜11万6千円です。資金支援は案内されていません。申込、支払い、取消、税、ビザ、保険、食事、交通、材料、追加コーディネート費についても、確約前に確認してください。"
+        "fr": "Le programme long coûte environ 225 000 à 280 000 JPY par mois; le court séjour environ 71 400 à 116 000 JPY par semaine. La résidence est autofinancée: le site précise qu’il ne peut offrir ni subvention ni bourse, et que voyage, vie quotidienne et production sont à la charge des participant·es. Le paiement se fait en principe en une fois, dans les 30 jours suivant l’envoi de l’entente. Pour une demande faite moins de deux mois avant la date de début souhaitée, la totalité est à payer dans les 10 jours suivant la confirmation d’acceptation. L’annulation coûte 50 % des frais jusqu’à 90 jours avant le début, puis 100 %. Demander aussi frais de dossier, taxe, visa, assurance et supplément de coordination avant de s’engager.",
+        "en": "The full-term program costs about JPY 225,000–280,000 per month; short-term is about JPY 71,400–116,000 per week. The residency is self-funded: the site says it cannot provide grants or scholarships, and that participants cover travel, living and production costs. Payment is in principle made in one installment within 30 days of the agreement being sent. For applications made less than two months before the desired start date, the full fee is due within 10 days of the confirmation of acceptance. Cancelling costs 50% of the fee up to 90 days before the start, then 100%. Also ask about application, tax, visa, insurance, and additional coordination fees before committing.",
+        "ja": "長期プログラムは月額約22万5千〜28万円、短期は週額約7万1,400〜11万6千円です。自己資金型で、助成金や奨学金は出せないこと、渡航費・生活費・制作費は参加者負担であることが明記されています。支払いは原則、契約書の送付から30日以内の一括払いです。希望開始日まで2か月を切ってから応募した場合は、採択の連絡から10日以内に全額を支払います。取消料は、開始の90日前までは料金の50%、それ以降は100%です。申込料、税、ビザ、保険、追加コーディネート費についても、確約前に確認してください。"
       },
       "organizerSupport": {
         "fr": "Le programme long comprend espace de vie commun, chambre privée et studio privé ou partagé, avec soutien de base d’un·e coordinateur·rice. Il met en avant liens avec artistes résident·es, galeries, espaces créatifs et communautés locales; le soutien additionnel peut être facturé.",
