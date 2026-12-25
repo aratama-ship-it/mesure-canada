@@ -235,7 +235,7 @@ test("server-renders the monitoring ledger on its own route", async () => {
   assert.match(html, /EEST \(UTC\+3\)/);
   assert.match(html, />JST</);
   assert.match(html, /Heure locale à confirmer/);
-  assert.equal([...html.matchAll(/class="radar-row"/g)].length, 350);
+  assert.equal([...html.matchAll(/class="radar-row"/g)].length, 352);
   assert.match(html, /Retour à la recherche d’occasions/);
   assert.doesNotMatch(html, /class="workbench"/);
 });
@@ -867,6 +867,8 @@ test("opportunity and funding records preserve evidence fields", async () => {
     "arteventura-artist-residency-2027-open",
     "eofa-art-stories-residency-2027-open",
     "swiss-circus-arts-network-residency-2027-28-open",
+    "zirkusquartier-zurich-residency-2027-28-open",
+    "cite-arts-2-12-residency-2027-28-open",
     "klang-music-movement-2027-open",
     "festival-animated-objects-incubator-2026-28-open",
     "yaddo-performance-residency-nov-2026-jun-2027-open",
@@ -1043,7 +1045,13 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.match(festivalRadarById.get("eofa-art-stories-residency-2027-open")?.decisionGuide.organizerSupport.ja, /月額1,400スイスフラン/);
   assert.equal(festivalRadarById.get("swiss-circus-arts-network-residency-2027-28-open")?.participation, "regional_conditions");
   assert.equal(festivalRadarById.get("swiss-circus-arts-network-residency-2027-28-open")?.decisionGuide.quebecAssessment.state, "not_direct");
-  assert.match(festivalRadarById.get("swiss-circus-arts-network-residency-2027-28-open")?.decisionGuide.organizerSupport.ja, /ソロ400/);
+  assert.match(festivalRadarById.get("swiss-circus-arts-network-residency-2027-28-open")?.decisionGuide.organizerSupport.ja, /ソロ500、デュオ900、トリオ1,200、4人以上のグループ1,500/);
+  assert.equal(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.deadlineDate, "2027-01-18");
+  assert.equal(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.decisionGuide.quebecAssessment.state, "self_funded");
+  assert.match(festivalRadarById.get("cite-arts-2-12-residency-2027-28-open")?.decisionGuide.applicantCost.ja, /月635ユーロ以上/);
+  assert.equal(festivalRadarById.get("zirkusquartier-zurich-residency-2027-28-open")?.deadlineDate, "2027-05-01");
+  assert.equal(festivalRadarById.get("zirkusquartier-zurich-residency-2027-28-open")?.decisionGuide.quebecAssessment.state, "verify");
+  assert.match(festivalRadarById.get("zirkusquartier-zurich-residency-2027-28-open")?.decisionGuide.applicantCost.ja, /Swiss Circus Arts Network の滞在とは別の募集/);
   assert.equal(festivalRadarById.get("klang-music-movement-2027-open")?.deadlineDate, "2026-09-01");
   assert.equal(festivalRadarById.get("klang-music-movement-2027-open")?.decisionGuide.quebecAssessment.state, "conditional");
   assert.match(festivalRadarById.get("klang-music-movement-2027-open")?.decisionGuide.organizerSupport.ja, /制作費と出演者フィー/);
