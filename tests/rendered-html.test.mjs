@@ -240,9 +240,18 @@ test("server-renders the monitoring ledger on its own route", async () => {
   assert.doesNotMatch(html, /class="workbench"/);
 });
 
+function assertRadarCardStatus(body, record, expected, now) {
+  const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#x27;" };
+  const heading = `<h3>${record.title.replace(/[&<>"']/g, (character) => entities[character])}</h3>`;
+  const cards = [...body.matchAll(/<article class="radar-row">[\s\S]*?<\/article>/g)]
+    .filter(([card]) => card.includes(heading));
+  assert.equal(cards.length, 1, `Expected one radar card for ${record.id}`);
+  const statusClass = cards[0][0].match(/<span class="status-tag radar-([^"]+)">/)?.[1];
+  assert.equal(statusClass, expected, `${record.id} at ${new Date(now).toISOString()}`);
+}
+
 test("server-renders open and upcoming radar calls as watch after their deadlines", async (t) => {
   const day = 86_400_000;
-  const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#x27;" };
   for (const initialStatus of ["open", "upcoming"]) {
     await t.test(initialStatus, async (subtest) => {
       const [record] = festivalRadar
@@ -254,17 +263,32 @@ test("server-renders open and upcoming radar calls as watch after their deadline
       }
 
       const deadlineNoon = Date.parse(`${record.deadlineDate}T12:00:00Z`);
-      const heading = `<h3>${record.title.replace(/[&<>"']/g, (character) => entities[character])}</h3>`;
       for (const [now, expected] of [[deadlineNoon - day, initialStatus], [deadlineNoon + 2 * day, "watch"]]) {
         const { status, body } = await render("/radar", now);
         assert.equal(status, 200);
-        const cards = [...body.matchAll(/<article class="radar-row">[\s\S]*?<\/article>/g)]
-          .filter(([card]) => card.includes(heading));
-        assert.equal(cards.length, 1, `Expected one radar card for ${record.id}`);
-        const statusClass = cards[0][0].match(/<span class="status-tag radar-([^"]+)">/)?.[1];
-        assert.equal(statusClass, expected, `${record.id} at ${new Date(now).toISOString()}`);
+        assertRadarCardStatus(body, record, expected, now);
       }
     });
+  }
+});
+
+test("server-renders upcoming radar calls as open from their opening dates", async (t) => {
+  const [record] = festivalRadar
+    .filter((entry) => entry.status === "upcoming" && entry.openDate && entry.openDate > snapshotDate)
+    .sort((a, b) => a.openDate.localeCompare(b.openDate) || a.id.localeCompare(b.id));
+  if (!record) {
+    t.skip(`No upcoming radar call with an opening date after ${snapshotDate}`);
+    return;
+  }
+
+  const [year, month, day] = record.openDate.split("-").map(Number);
+  for (const [now, expected] of [
+    [new Date(year, month - 1, day - 1, 23, 59).getTime(), "upcoming"],
+    [new Date(year, month - 1, day, 0, 1).getTime(), "open"],
+  ]) {
+    const { status, body } = await render("/radar", now);
+    assert.equal(status, 200);
+    assertRadarCardStatus(body, record, expected, now);
   }
 });
 
@@ -640,6 +664,15 @@ test("opportunity and funding records preserve evidence fields", async () => {
         assert.ok(record.deadlineDate >= record.verifiedAt, `${record.id} was verified as ${record.status} after its deadline`);
       }
     }
+    if (Object.hasOwn(record, "openDate")) {
+      assert.ok(record.decisionGuide, `${record.id}.openDate requires a decision guide`);
+      assert.equal(record.status, "upcoming", `${record.id}.openDate requires upcoming status`);
+      assertISODate(record.openDate, `${record.id}.openDate`);
+      assert.ok(record.openDate > record.verifiedAt, `${record.id}.openDate must follow verification`);
+      if (record.deadlineDate) {
+        assert.ok(record.openDate <= record.deadlineDate, `${record.id}.openDate must not fall after its deadline`);
+      }
+    }
     if (record.deadlineTimeZone) {
       assert.ok(record.deadlineDate, `${record.id}.deadlineTimeZone requires deadlineDate`);
       assert.ok(typeof record.deadlineTimeZone === "string", `${record.id}.deadlineTimeZone`);
@@ -968,6 +1001,9 @@ test("opportunity and funding records preserve evidence fields", async () => {
     "every-body-in-motion-vietnam-2026-next-watch",
     "truth-lab-southern-africa-2026-next-watch",
     "goethe-gallery-johannesburg-2026-next-watch",
+    "tampa-fringe-2027",
+    "pflasterspektakel-linz-2027-upcoming",
+    "neuchatel-buskers-next-upcoming",
   ];
   assert.equal(festivalRadar.filter((record) => record.decisionGuide).length, radarDecisionGuideIds.length);
   assert.equal(festivalRadar.filter((record) => record.status === "open" && !record.decisionGuide).length, 0, "Every open radar record must expose a practical decision guide");
@@ -1023,12 +1059,18 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.equal(festivalRadarById.get("millay-arts-core-residency-april-july-open")?.deadlineTimeZone, "EST (as published)");
   assert.equal(festivalRadarById.get("millay-arts-core-residency-april-july-open")?.decisionGuide.quebecAssessment.state, "conditional");
   assert.match(festivalRadarById.get("millay-arts-core-residency-april-july-open")?.decisionGuide.organizerSupport.ja, /食材、調理済みの共同夕食/);
-  assert.equal(festivalRadarById.get("ucross-fall-2027-residency-upcoming")?.status, "upcoming");
+  assert.equal(festivalRadarById.get("ucross-fall-2027-residency-upcoming")?.status, "open");
   assert.equal(festivalRadarById.get("ucross-fall-2027-residency-upcoming")?.deadlineDate, "2027-01-15");
   assert.equal(festivalRadarById.get("ucross-fall-2027-residency-upcoming")?.deadlineTimeZone, "MT (as published)");
   assert.equal(festivalRadarById.get("ucross-fall-2027-residency-upcoming")?.participation, "international");
   assert.equal(festivalRadarById.get("ucross-fall-2027-residency-upcoming")?.decisionGuide.quebecAssessment.state, "supported");
   assert.match(festivalRadarById.get("ucross-fall-2027-residency-upcoming")?.decisionGuide.organizerSupport.ja, /1,500米ドル/);
+  assert.equal(festivalRadarById.get("tampa-fringe-2027")?.decisionGuide.quebecAssessment.state, "conditional");
+  assert.match(festivalRadarById.get("tampa-fringe-2027")?.decisionGuide.applicantCost.ja, /225米ドル/);
+  assert.equal(festivalRadarById.get("pflasterspektakel-linz-2027-upcoming")?.decisionGuide.quebecAssessment.state, "supported");
+  assert.match(festivalRadarById.get("pflasterspektakel-linz-2027-upcoming")?.decisionGuide.organizerSupport.ja, /30ユーロの日当/);
+  assert.equal(festivalRadarById.get("neuchatel-buskers-next-upcoming")?.decisionGuide.quebecAssessment.state, "verify");
+  assert.match(festivalRadarById.get("neuchatel-buskers-next-upcoming")?.decisionGuide.applicantCost.ja, /出演料は無く/);
   assert.equal(festivalRadar.find((record) => record.id === "valspec-circus-residency-2026-watch").deadlineDate, "2026-01-15");
   assert.equal(festivalRadar.find((record) => record.id === "orford-music-artist-residencies-open").decisionGuide.quebecAssessment.state, "self_funded");
   assert.match(festivalRadar.find((record) => record.id === "orford-music-artist-residencies-open").decisionGuide.applicantCost.ja, /2,984\.29カナダドル/);
@@ -1037,7 +1079,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.match(festivalRadar.find((record) => record.id === "toronto-buskerfest-performer-open").networkSourceUrl, /performer_application/);
   assert.equal(festivalRadar.find((record) => record.id === "waterloo-busker-carnival-performer-open").decisionGuide.quebecAssessment.state, "verify");
   assert.equal(festivalRadar.find((record) => record.id === "ottawa-buskerfest-performer-inquiry-open").decisionGuide.quebecAssessment.state, "verify");
-  assert.match(festivalRadar.find((record) => record.id === "ottawa-buskerfest-performer-inquiry-open").deadlineLabel.ja, /2027年募集、締切、料金、受入条件は未公表/);
+  assert.match(festivalRadar.find((record) => record.id === "ottawa-buskerfest-performer-inquiry-open").deadlineLabel.ja, /締切日、出演料、受入条件の記載はありません/);
   assert.equal(festivalRadar.find((record) => record.id === "circusstad-circunstruction-15").decisionGuide.quebecAssessment.state, "not_direct");
   assert.equal(festivalRadar.find((record) => record.id === "imaginarius-2027").decisionGuide.quebecAssessment.state, "supported");
   assert.equal(festivalRadar.find((record) => record.id === "imaginarius-2027").status, "watch");
@@ -1076,7 +1118,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.match(festivalRadar.find((record) => record.id === "ypam-fringe-2027").decisionGuide.applicantCost.ja, /18,700〜38,500円/);
   assert.match(festivalRadar.find((record) => record.id === "guadalajara-film-2027").decisionGuide.applicantCost.ja, /応募は無料/);
   assert.match(festivalRadar.find((record) => record.id === "francofete-acadie-2027-28").decisionGuide.applicantCost.ja, /100カナダドル/);
-  assert.match(festivalRadar.find((record) => record.id === "edinburgh-fringe-2026").decisionGuide.applicantCost.ja, /96ポンド/);
+  assert.match(festivalRadar.find((record) => record.id === "edinburgh-fringe-2026").decisionGuide.applicantCost.ja, /106ポンド/);
   assert.match(festivalRadar.find((record) => record.id === "sundance-film-2027").decisionGuide.applicantCost.ja, /55〜95米ドル/);
   assert.match(festivalRadar.find((record) => record.id === "idfa-docs-for-sale-2026").decisionGuide.applicantCost.ja, /210ユーロ/);
   assert.match(festivalRadar.find((record) => record.id === "pole-marionnette-documentary-residency-open").decisionGuide.applicantCost.ja, /助成金はありません/);
@@ -1126,7 +1168,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.match(festivalRadar.find((record) => record.id === "ikf-freiburg-public-space-2027-open").decisionGuide.applicantCost.ja, /400ユーロ/);
   assert.equal(festivalRadar.find((record) => record.id === "city-of-wings-ypres-2027-watch").deadlineDate, null);
   assert.match(festivalRadar.find((record) => record.id === "city-of-wings-ypres-2027-watch").deadlineLabel.ja, /2027年4月9〜11日/);
-  assert.equal(festivalRadar.find((record) => record.id === "strassen-kunst-festival-partenkirchen-2027-upcoming").nextCheckDate, "2026-12-05");
+  assert.equal(festivalRadar.find((record) => record.id === "strassen-kunst-festival-partenkirchen-2027-upcoming").nextCheckDate, "2027-01-18");
   assert.match(festivalRadar.find((record) => record.id === "strassen-kunst-festival-partenkirchen-2027-upcoming").decisionGuide.applicantCost.ja, /固定出演料なし/);
   assert.equal(festivalRadar.find((record) => record.id === "pannz-arts-market-2027-upcoming").decisionGuide.quebecAssessment.state, "not_direct");
   assert.match(festivalRadar.find((record) => record.id === "pannz-arts-market-2027-upcoming").decisionGuide.access.ja, /ニュージーランド作品/);
@@ -1143,7 +1185,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.equal(festivalRadar.find((record) => record.id === "campus-pcs-artistic-residencies-next-watch").participation, "international");
   assert.match(festivalRadar.find((record) => record.id === "campus-pcs-artistic-residencies-next-watch").decisionGuide.organizerSupport.ja, /1,650ユーロ/);
   assert.equal(festivalRadar.find((record) => record.id === "ramdam-second-semester-2027-upcoming").deadlineDate, "2027-02-07");
-  assert.equal(festivalRadar.find((record) => record.id === "ramdam-second-semester-2027-upcoming").nextCheckDate, "2026-12-11");
+  assert.equal(festivalRadar.find((record) => record.id === "ramdam-second-semester-2027-upcoming").nextCheckDate, "2027-02-01");
   assert.match(festivalRadar.find((record) => record.id === "ramdam-second-semester-2027-upcoming").deadlineLabel.ja, /60件/);
   assert.match(festivalRadar.find((record) => record.id === "ramdam-second-semester-2027-upcoming").decisionGuide.organizerSupport.ja, /1,500ユーロ/);
   assert.equal(festivalRadar.find((record) => record.id === "fringe-world-perth-2027-open").participation, "open_access");
@@ -1157,7 +1199,7 @@ test("opportunity and funding records preserve evidence fields", async () => {
   assert.equal(festivalRadar.find((record) => record.id === "sankofa-square-busker-program-2026-27-open").deadlineDate, null);
   assert.equal(festivalRadar.find((record) => record.id === "sankofa-square-busker-program-2026-27-open").decisionGuide.quebecAssessment.state, "self_funded");
   assert.match(festivalRadar.find((record) => record.id === "sankofa-square-busker-program-2026-27-open").decisionGuide.applicantCost.ja, /200万カナダドル/);
-  assert.equal(festivalRadar.find((record) => record.id === "caledonia-fair-entertainment-2026-open").status, "open");
+  assert.equal(festivalRadar.find((record) => record.id === "caledonia-fair-entertainment-2026-open").status, "watch");
   assert.equal(festivalRadar.find((record) => record.id === "caledonia-fair-entertainment-2026-open").deadlineDate, null);
   assert.equal(festivalRadar.find((record) => record.id === "caledonia-fair-entertainment-2026-open").decisionGuide.quebecAssessment.state, "verify");
   assert.match(festivalRadar.find((record) => record.id === "caledonia-fair-entertainment-2026-open").decisionGuide.access.ja, /演技動画/);

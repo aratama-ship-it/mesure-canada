@@ -116,6 +116,8 @@ type FestivalRadar = {
   participation: RadarParticipation;
   status: RadarStatus;
   deadlineDate: string | null;
+  // YYYY-MM-DD, only when the organizer officially gives an exact opening date.
+  openDate?: string;
   deadlineLabel: Localized;
   deadlineTimeZone?: string;
   nextCheckDate: string;
@@ -1211,6 +1213,10 @@ function normalizedRadarStatus(record: FestivalRadar) {
   if (record.status !== "watch" && record.deadlineDate) {
     const deadline = new Date(`${record.deadlineDate}T23:59:59`);
     if (Date.now() > deadline.getTime()) return "watch" as const;
+  }
+  if (record.status === "upcoming" && record.openDate) {
+    const opening = new Date(`${record.openDate}T00:00:00`);
+    if (Date.now() >= opening.getTime()) return "open" as const;
   }
   return record.status;
 }
